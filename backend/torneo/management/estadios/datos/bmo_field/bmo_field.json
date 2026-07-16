@@ -1,0 +1,1314 @@
+{
+  "version": 1,
+  "scraped_at": "2026-05-28T13:40:20.404862+00:00",
+  "fuente": {
+    "sitio": "stadiumdb.com",
+    "indice": "https://stadiumdb.com/tournaments/world_cup/2026",
+    "torneo": "https://stadiumdb.com/tournaments/world_cup/2026/bmo_field",
+    "perfil": "https://stadiumdb.com/stadiums/can/bmo_field"
+  },
+  "slug": "bmo_field",
+  "pais_imagenes_stadiumdb": "can",
+  "indice": {
+    "nombre_torneo": "Toronto Stadium",
+    "slug_torneo": "bmo_field",
+    "url_torneo": "https://stadiumdb.com/tournaments/world_cup/2026/bmo_field",
+    "ciudad": "Toronto",
+    "pais_tabla": "",
+    "codigo_pais_iso": "ca",
+    "capacidad_torneo": 45000
+  },
+  "torneo": {
+    "url": "https://stadiumdb.com/tournaments/world_cup/2026/bmo_field",
+    "nombre_fifa": "Toronto Stadium",
+    "nombre_real_hint": "",
+    "url_perfil": "https://stadiumdb.com/stadiums/can/bmo_field",
+    "resumen_tabla": {
+      "tournament_capacity": "45 000",
+      "country": "Canada",
+      "city": "Toronto",
+      "clubs": "Toronto FC, Toronto Argonauts"
+    },
+    "partidos_en_estadio": [
+      {
+        "fixture": "Canada – Bosnia and Herzegovina",
+        "asistencia": "",
+        "fecha_local": "12 June 3:00 PM UTC−4",
+        "fase": "Group B",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-canada-vs-to-be-defined"
+      },
+      {
+        "fixture": "Ghana – Panama",
+        "asistencia": "",
+        "fecha_local": "17 June 7:00 PM UTC−4",
+        "fase": "Group L",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-ghana-vs-panama"
+      },
+      {
+        "fixture": "Germany – Ivory Coast",
+        "asistencia": "",
+        "fecha_local": "20 June 4:00 PM UTC−4",
+        "fase": "Group E",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-germany-vs-ivory-coast"
+      },
+      {
+        "fixture": "Panama – Croatia",
+        "asistencia": "",
+        "fecha_local": "23 June 7:00 PM UTC−4",
+        "fase": "Group L",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-croatia-vs-panama"
+      },
+      {
+        "fixture": "Senegal – Iraq",
+        "asistencia": "",
+        "fecha_local": "26 June 3:00 PM UTC−4",
+        "fase": "Group I",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-senegal-vs-to-be-defined"
+      },
+      {
+        "fixture": "2K – 2L",
+        "asistencia": "",
+        "fecha_local": "2 July 7:00 PM UTC−4",
+        "fase": "Round of 32",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-round-of-32-toronto-02-07"
+      }
+    ],
+    "introduccion": [],
+    "secciones": [
+      {
+        "titulo": "What matches will take place at Toronto Stadium during the 2026 World Cup?",
+        "parrafos": [],
+        "bloque_h2": "Toronto Stadium – tournament stadium description"
+      },
+      {
+        "titulo": "What will BMO Field be called during the 2026 World Cup?",
+        "parrafos": [
+          "BMO Field will be called Toronto Stadium during the 2026 World Cup. This name change is in line with FIFA's practices, which require the use of neutral stadium names during international tournaments. The purpose of these regulations is to avoid conflicts with official tournament sponsors and to ensure that sports venue names do not promote specific commercial brands unrelated to the event. The name Toronto Stadium refers to the location of the stadium, the city of Toronto."
+        ]
+      },
+      {
+        "titulo": "What changes will need to take place at BMO Field before the 2026 World Cup?",
+        "parrafos": [
+          "Before the 2026 FIFA World Cup, BMO Field in Toronto will undergo significant upgrades. The City of Toronto has approved a $37 million contract to temporarily increase the capacity of BMO Field. The city council voted in favour of the temporary expansion contract to allow the stadium to meet FIFA's capacity requirements of more than 45,000 fans. In addition to the installation of 17,500 seats, which will be dismantled after the games, the work also includes the installation of TV studios, staircases and a lift. The winning bid for the project was submitted by Arena Event Services, a company from the United Arab Emirates, which will work with local suppliers.",
+          "Prior to the start of the World Cup, all stadiums will have to undergo tests to demonstrate whether they meet FIFA's detailed requirements for such a major event. Changes made to the venues as a result may include upgrades to the pitch surface, seating enhancements, improved accessibility and updates to stadium technology and security systems to ensure the arenas meet FIFA's international standards."
+        ]
+      },
+      {
+        "titulo": "How will BMO Field be used for the 2026 World Cup?",
+        "parrafos": [
+          "BMO Field in Toronto, will host six matches during the 2026 FIFA World Cup, with five group stage matches scheduled to be played on June 12, 17, 20, 23 and 26, and one round of 32 match scheduled for July 2."
+        ]
+      },
+      {
+        "titulo": "What hours will the 2026 World Cup games at BMO Field be broadcast?",
+        "parrafos": [
+          "The 2026 World Cup matches at BMO Field in Toronto are likely to be played at 12:00, 15:00, 18:00 and 21:00 local time (Eastern Time). Converting these times to UK time (BST), the matches will be available for viewing at 17:00, 20:00, 23:00 and 02:00 the following day, respectively. In Australia (AEST), they will be available for viewing at 02:00, 05:00, 08:00 and 11:00 the following day."
+        ]
+      },
+      {
+        "titulo": "Where is BMO Field, the 2026 World Cup stadium, located?",
+        "parrafos": [
+          "BMO Field is located in Toronto, Ontario, Canada, within Exhibition Place, near the western shore of Lake Ontario. Toronto is Canada's largest city and the capital of the province of Ontario, as well as an important cultural, financial and sporting centre. The city has a cosmopolitan climate and a diverse population. BMO Field is well connected, with easy access to major thoroughfares, public transport and Toronto Pearson International Airport. Toronto is part of the Golden Horseshoe, a highly urbanised region around the western end of Lake Ontario that is one of the most economically dynamic areas in North America. The city offers numerous tourist attractions, including the CN Tower, Toronto Islands, and a wide range of museums, theatres and restaurants."
+        ]
+      },
+      {
+        "titulo": "What are the features of BMO Field, the 2026 World Cup stadium?",
+        "parrafos": [
+          "Construction of the new arena began in the spring of 2006 and after just one year, the facility with a capacity of around 20,000 spectators was ready. Referred to simply as the National Soccer Stadium in the design phase, the facility had already secured a sponsor, BMO, during the construction phase. The simple prefabricated steel construction was decorated with light-coloured bricks on the outside. With three stands, the facility allowed for quick and relatively cheap expansion, which Toronto FC took advantage of as early as 2010 by adding a sector to the north of the venue. In 2014, a two-phase upgrade began, which saw the stadium exceed its capacity of 30,000 as of 2015 after the completion of the upper level in the east.",
+          "This website is not affiliated with or endorsed by the tournament organizers or FIFA. Tickets are sold through our ticket marketplace which feeds from integrations with ticket aggregators",
+          "You can learn more about BMO Field from the presentation of this stadium on our site"
+        ]
+      }
+    ]
+  },
+  "perfil": {
+    "url": "https://stadiumdb.com/stadiums/can/bmo_field",
+    "nombre": "BMO Field",
+    "resumen_tabla": {
+      "capacity": "45 000",
+      "country": "Canada",
+      "city": "Toronto",
+      "clubs": "Toronto FC, Toronto Argonauts",
+      "inauguration": "28/04/2007 (Toronto FC – Kansas Wizards 0–1)",
+      "construction": "2006–2007",
+      "renovations": "2010, 2014–2016, 2024–2026",
+      "cost": "C$62.9 M ($56.3 M)",
+      "design": "Brisbin Brook Beynon Architects",
+      "contractor": "PCL Constructors Canada Inc.",
+      "address": "170 Princes Boulevard, Toronto, Ontario M6K 3C3"
+    },
+    "secciones": [
+      {
+        "titulo": "How can BMO Field be summarized?",
+        "parrafos": [
+          "The construction of a new stadium in Toronto was initiated by the Canadian Soccer Association. The venue was originally planned for the 2007 FIFA U-20 World Cup, and when Canada was awarded the tournament, the project received financial support at all levels – from the city of Toronto, the province of Ontario, and the federal government.",
+          "Initially planned as the National Soccer Stadium, it was intended primarily for the Canadian national team. However, before construction began, a new club became part of the project – Toronto FC. The team was the first from outside the USA to join Major League Soccer and became the permanent host of the stadium, inaugurated in spring 2007.",
+          "Between 2014 and 2016, the stadium underwent its first major expansion. A second tier was added to the east stand, and three sides of the seating area were covered by a roof supported by four corner pylons.",
+          "The configuration of the stands behind the goals was also modified so that, after removing the temporary sections, the field could accommodate Canadian football. As a result of these changes, the Toronto Argonauts – the team with the most Grey Cup wins in history – became the stadium’s second tenant in 2016.",
+          "While its architecture is rather functional than flashy, the stadium has hosted numerous major sporting events. Its most important event, however, will be the 2026 FIFA World Cup, when it will be one of only two Canadian venues for the tournament. For the World Cup, temporary stands behind the goals will boost capacity to 45,000."
+        ],
+        "bloque_h2": "BMO Field –\n\t\t\tstadium description"
+      },
+      {
+        "titulo": "How was BMO Field created?",
+        "parrafos": [
+          "The idea to build a new soccer stadium in Toronto was sparked by the 2007 FIFA U-20 World Cup. The first plans for the venue were presented in July 2003 by the Canadian Soccer Association, at a time when Canada was still bidding to host the tournament.",
+          "The stadium was intended to serve as one of the tournament venues and later as a premier soccer facility in Canada, primarily for the national team – which is why the project was initially named the National Soccer Stadium.",
+          "In August 2004, FIFA awarded Canada the right to host the U-20 World Cup, so the decision was made to move forward with the stadium project. The plans received backing from all three levels of government – with the city of Toronto, the province of Ontario, and the federal government contributing funding.",
+          "The decorated Canadian football team, the Toronto Argonauts, also wanted to participate in the stadium project. In 2004, a preliminary agreement was reached with the Canadian Soccer Association, and the new stadium was planned to replace Varsity Stadium on the University of Toronto campus, rather than the site originally planned at Exhibition Place.",
+          "However, the agreement was ultimately abandoned. The Toronto Argonauts then announced plans to build a new stadium at York University , before finally deciding to extend their lease at Rogers Centre .",
+          "At the same time, the private entity Maple Leaf Sports & Entertainment (MLSE), which owns teams including the Toronto Maple Leafs (NHL) and Toronto Raptors (NBA), was interested in creating a new soccer club in Toronto to join the Major League Soccer (MLS) in the U.S.",
+          "The plan envisioned the team using the new stadium – as a result, Maple Leaf Sports & Entertainment also joined the project as one of the partners. Plans for building at Exhibition Place were revisited as well.",
+          "In October 2005, Major League Soccer granted the new Toronto team a license to join the league starting with the 2007 season. This led to the creation of Toronto FC, the first Canadian team in MLS – and from the very beginning, the new stadium had a permanent tenant.",
+          "The new stadium was ultimately constructed at Exhibition Place – a sprawling trade and exhibition complex located on the shores of Lake Ontario, about 3 km west of downtown Toronto.",
+          "Exhibition Place is well known for hosting the annual Canadian National Exhibition, a major fair held since 1879 and one of the largest events of its kind in North America.",
+          "From the very beginning, Exhibition Place included a grandstand used for various shows and sporting events. Over the years, there were a total of four grandstands, each replacing an older structure, with the last one built in 1949.",
+          "In 1959, a second grandstand was added on the opposite (south) side, and the Canadian football team Toronto Argonauts moved in.",
+          "Between 1974 and 1976, the south stand was replaced with a new L-shaped structure adapted for a baseball field, allowing the new MLB team, the Toronto Blue Jays, to play there starting in 1977.",
+          "The venue was originally known as the CNE Grandstand or CNE Stadium, but after the new 1970s stand gave it a distinctive triangular shape, it became more commonly known as Exhibition Stadium.",
+          "In 1989, both the Argonauts and the Blue Jays relocated to the newly opened SkyDome (renamed Rogers Centre in 2005). After the SkyDome opened, Exhibition Stadium hosted fewer events and was eventually demolished in 1999.",
+          "Following the demolition, parking lots were built on the site. Plans for the area’s future development were also considered – and ultimately, the new soccer stadium was built (at least partly) in place of the former Exhibition Stadium.",
+          "The construction of the new stadium cost CAD 62.9 million. Funding came from the federal government (CAD 27 million), the province of Ontario (CAD 8 million), the city of Toronto (CAD 9.8 million), and Maple Leaf Sports & Entertainment, which covered the remaining costs.",
+          "Additionally, the city provided the land for the stadium free of charge – and became the owner of the facility. Maple Leaf Sports & Entertainment obtained the rights to manage the stadium and its naming rights.",
+          "The project was initially referred to as the National Soccer Stadium. Naming rights were held by Maple Leaf Sports & Entertainment and were purchased by the Bank of Montreal (BMO) – the agreement was announced in September 2006, a few months after construction began.",
+          "Under the agreement, the stadium was named BMO Field. The contract was initially set for 10 years and was renewed in 2016 for another decade.",
+          "During major sporting events, such as FIFA World Cup matches, the name BMO Field is sometimes replaced with a non-commercial designation: National Soccer Stadium, Exhibition Stadium, or Toronto Stadium.",
+          "The new stadium was designed by Brisbin Brook Beynon Architects, with PCL Constructors Canada Inc. serving as the main contractor. Construction began in March 2006 and lasted for more than a year.",
+          "At the start of construction, it was necessary to demolish the building of the Canada’s Sports Hall of Fame, which had occupied the site of the future north stand. (A new Canada’s Sports Hall of Fame was later built in Calgary and officially opened in July 2011.)",
+          "Toronto FC began their debut MLS season in 2007 with three away matches, and their first game at the new BMO Field took place on April 28, 2007, where the hosts lost 0–1 to the Kansas City Wizards. The winning goal was scored by Eddie Johnson in the 81st minute.",
+          "However, the official opening celebrations were held two weeks later, on May 11–12, 2007, during an “Inaugural Weekend.”",
+          "On Friday, May 11, 2007, the stadium hosted a match between Canada’s and Argentina’s (the reigning world champions at the time) U-20 national teams, preparing for the upcoming U-20 World Cup. Argentina won 2–1, scoring the decisive goal in the final minutes of the match.",
+          "The next day, May 12, 2007, Toronto FC played their second MLS home game against Chicago Fire FC. This time, the hosts won 3–1, marking Toronto FC’s first victory in MLS.",
+          "The first goal of the match was scored in the 24th minute by English striker Danny Dichio, the first goal in Toronto FC’s MLS history. Fans celebrated by throwing the seat cushions they had received onto the field.",
+          "It later became a tradition at Toronto FC matches to cheer for Dichio’s name in the 24th minute. Interestingly, in the same match, Danny Dichio also received Toronto FC’s first-ever red card."
+        ]
+      },
+      {
+        "titulo": "How has BMO Field changed?",
+        "parrafos": [
+          "The stadium initially had a capacity of just over 20,000, with stands designed to fit the dimensions of a soccer field. The seating layout was asymmetrical – only the west stand had a second tier, while behind the north goal there were just a few rows of seats, along with a large video screen and the so-called “Carlsberg Patio.”",
+          "BMO Field originally featured a synthetic turf pitch. In 2010, it was replaced with natural grass, and since 2019 the stadium has had a hybrid playing surface.",
+          "From February to April 2010, the lowest section of the north stand was expanded with an additional upper segment in the central part, adding space for 1,400 spectators.",
+          "Between 2014 and 2016, the stadium underwent a second, much larger expansion, carried out in two phases. As a result, the east stand was raised with a second tier, the stands behind the goals were rebuilt to accommodate a Canadian football field, three stands were covered with a roof, and the overall capacity increased to around 30,000.",
+          "The first phase began in September 2014 and was completed in May 2015. During this stage, the east stand was expanded with a second tier, adding 8,400 seats, bringing the total stadium capacity to approximately 30,000.",
+          "Construction for the second phase started in November 2015 and lasted until May 2016. This phase included the installation of a roof over three stands (east, west, and south), supported by four corner pylons, as well as the reconstruction of the stands behind the goals.",
+          "The redesign of the stands behind the goals created additional space to fit a Canadian football field. As part of these changes, the existing north stand was removed (with temporary structures used there only for soccer matches), while on the south side the lower rows were converted into retractable, removable seating. This allowed the Toronto Argonauts to move in for the 2016 season after leaving Rogers Centre.",
+          "The design of the 2014–2016 BMO Field renovation and a construction report can be viewed on separate pages",
+          "Another modernization of BMO Field was closely linked to the 2026 FIFA World Cup. In 2018, Canada, the United States and Mexico were selected as hosts of the tournament, and in 2022 the host cities were announced.",
+          "Toronto was among them, with matches scheduled to be played at BMO Field. It was one of only two Canadian host cities (alongside Vancouver, where games will be held at BC Place ).",
+          "BMO Field appeared to be the least prepared venue among all World Cup stadiums. It was clearly too small and had to be expanded to meet the requirements of a major international tournament.",
+          "The increase in capacity was achieved by adding temporary stands – something the stadium had already been designed for, with a similar solution previously used when hosting the Grey Cup and an NHL outdoor game in 2016–2017.",
+          "The modernization works also included a number of additional upgrades intended to benefit the stadium in the long term. The project was carried out in two phases: from December 2024 to August 2025, and from December 2025 to March 2026.",
+          "Temporary stands were installed behind the goals, increasing the stadium’s capacity to 45,000 for the World Cup (a total of 17,000 additional seats – 10,000 in the north and 7,000 in the south).",
+          "Among the permanent additions, the stadium gained a hospitality building with suites behind the north goal, four corner video boards replacing the previous north-end screen, as well as renovated locker rooms and other facilities, and upgraded technical infrastructure.",
+          "The design of the 2024–2026 BMO Field modernization can be viewed on a separate page"
+        ]
+      },
+      {
+        "titulo": "What does BMO Field look like?",
+        "parrafos": [
+          "BMO Field is a stadium designed primarily for soccer, but thanks to the introduction of removable seating sections behind the goals, it has also been able to host Canadian football since 2016.",
+          "Along the sidelines, the stadium features tall, two-tier stands equipped with VIP suites. Behind the south goal there is a single-tier stand with retractable lower rows.",
+          "Behind the north end, fully mobile stands are used, which are removed for Canadian football games to extend the playing field. The north side also includes a two-level suite building.",
+          "Red seats dominate the stands (with the exception of lettering and graphic patterns), and the stadium’s capacity without temporary structures is approximately 28,000. For the 2026 FIFA World Cup, large temporary structures have been erected behind the goals, increasing capacity to around 45,000.",
+          "The east, west, and south stands are fully covered. The roof structure is largely supported by four corner pylons, which carry longitudinal trusses holding the roof covering. Four video boards are also mounted on these pylons.",
+          "The roof above the west and south stands is suspended relatively high, which makes it appear as a separate structure distinct from the rest of the stadium. However, the elevated roof on the south side allows for the installation of additional temporary seating without obstructing views of the field.",
+          "The structural frame of the stands remains largely exposed on the exterior. At ground level, the building is finished with light brick walls.",
+          "The stadium is located within Exhibition Place, near the shores of Lake Ontario, about 3 km west of downtown Toronto."
+        ]
+      },
+      {
+        "titulo": "What events are held at BMO Field?",
+        "parrafos": [
+          "The primary tenant of BMO Field is Toronto FC, a soccer club competing in Major League Soccer (MLS). The team debuted in the 2007 season, alongside the opening of the stadium, and became the first MLS club from outside the United States.",
+          "Toronto FC’s greatest achievement is winning the MLS Cup in 2017. In 2018, the team also reached the CONCACAF Champions League final, where they lost on penalties to CD Guadalajara.",
+          "Since 2016, following their move from Rogers Centre, the Toronto Argonauts have been the stadium’s second tenant. The team competes in the Canadian Football League (CFL) and is the most successful franchise in the history of Canadian football.",
+          "The stadium was built at the initiative of the Canadian Soccer Association and was originally intended to serve as a national soccer stadium, primarily for the national team, before Toronto FC was secured as a permanent tenant.",
+          "It remains one of the main venues for Canada’s national team, hosting many important matches.",
+          "In the 2009 season, BMO Field was home to the first Canadian team in Major League Lacrosse – the Toronto Nationals. The team moved to Lamport Stadium after just one season, relocated to Hamilton in 2011, and folded after the 2013 season.",
+          "In 2018, Toronto FC II, the reserve team of Toronto FC, also played at BMO Field while competing in the United Soccer League (USL).",
+          "The stadium has also hosted matches of the Canada national rugby union team.",
+          "The construction of the stadium was driven by Canada’s hosting of the FIFA U-20 World Cup. The venue was completed shortly before the tournament, which took place from July 1 to July 22, 2007, and marked the first major event held at BMO Field.",
+          "The stadium was one of six venues for the tournament. A total of 12 matches were played there, including the final, in which Argentina successfully defended their title by defeating the Czech Republic 2–1.",
+          "Another major international event was the FIFA U-20 Women’s World Cup, held in Canada in August 2014. BMO Field was one of four venues and hosted seven matches, including one of the quarter-finals.",
+          "The stadium has twice hosted matches in the CONCACAF Gold Cup – in 2015 (two group-stage matches) and in 2023 (one group-stage match).",
+          "Following their MLS Cup triumph in 2017, Toronto FC hosted the inaugural Campeones Cup on September 19, 2018 – a match between the champions of MLS and Liga MX. The game at BMO Field ended in a 3–1 victory for the visitors, Tigres UANL.",
+          "BMO Field has hosted the MLS Cup – the championship match of Major League Soccer (MLS) – three times, in 2010, 2016, and 2017. In 2010, it became the first Canadian stadium selected to host the event.",
+          "The hosting of the MLS Cup in 2016 and 2017 was the result of Toronto FC reaching the final – since 2012, the league has followed the practice of awarding home-field advantage to the finalist with the better regular-season record.",
+          "List of MLS Cup matches held at BMO Field:",
+          "Following the 2014–2016 expansion, BMO Field gained the ability to host the Grey Cup – the championship game of the Canadian Football League (CFL).",
+          "The match took place on November 27, 2016, marking the 104th Grey Cup. In the game, the Ottawa Redblacks defeated the favored Calgary Stampeders 39–33 after overtime, winning their first championship in just their third season of existence.",
+          "For the event, the south stand was temporarily expanded, increasing the stadium’s capacity to approximately 34,000.",
+          "On New Year’s Day, January 1, 2017, BMO Field hosted a National Hockey League (NHL) regular-season game known as the NHL Centennial Classic, celebrating both the Toronto Maple Leafs’ 100th season in the NHL and the league’s own centennial year.",
+          "In the outdoor game, the Toronto Maple Leafs defeated the Detroit Red Wings 5–4 after overtime. With temporary seating added on the north and south sides, the match was attended by over 40,000 spectators.",
+          "The day before, BMO Field also hosted an alumni game featuring former players from the same teams. The Detroit side won 4–3.",
+          "During the 2015 Pan American Games, held in Toronto in July 2015, BMO Field hosted all rugby sevens matches in both the men’s and women’s tournaments.",
+          "BMO Field has been selected as a venue for the 2026 FIFA World Cup, which will be held in Canada, the United States, and Mexico. It will be one of 16 stadiums used for the tournament and one of only two in Canada (alongside BC Place in Vancouver).",
+          "The World Cup will be the largest event in BMO Field’s history. Ahead of the tournament, the stadium underwent modernization and was expanded with temporary stands behind the goals, increasing its capacity to 45,000.",
+          "During the tournament, BMO Field is set to host six matches – five in the group stage (including Canada’s first game) and one in the Round of 32."
+        ]
+      }
+    ]
+  },
+  "imagenes": [
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field46.jpg",
+      "archivo": "imagenes/bmo_field46.jpg",
+      "fecha": "24.03.2026",
+      "atribucion": "© City of Toronto",
+      "alt": "BMO Field: 1000x1500px, 157 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field46m.jpg",
+      "archivo": "imagenes/bmo_field46m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field47.jpg",
+      "archivo": "imagenes/bmo_field47.jpg",
+      "fecha": "24.03.2026",
+      "atribucion": "© City of Toronto",
+      "alt": "BMO Field: 1000x1500px, 165 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field47m.jpg",
+      "archivo": "imagenes/bmo_field47m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field48.jpg",
+      "archivo": "imagenes/bmo_field48.jpg",
+      "fecha": "24.03.2026",
+      "atribucion": "© City of Toronto",
+      "alt": "BMO Field: 1000x1500px, 155 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field48m.jpg",
+      "archivo": "imagenes/bmo_field48m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field41.jpg",
+      "archivo": "imagenes/bmo_field41.jpg",
+      "fecha": "",
+      "atribucion": "03.2026 © FIFA World Cup 26 Toronto",
+      "alt": "BMO Field: 1000x1497px, 185 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field41m.jpg",
+      "archivo": "imagenes/bmo_field41m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field42.jpg",
+      "archivo": "imagenes/bmo_field42.jpg",
+      "fecha": "24.03.2026",
+      "atribucion": "© City of Toronto",
+      "alt": "BMO Field: 1000x1497px, 160 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field42m.jpg",
+      "archivo": "imagenes/bmo_field42m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field44.jpg",
+      "archivo": "imagenes/bmo_field44.jpg",
+      "fecha": "",
+      "atribucion": "03.2026 © FIFA World Cup 26 Toronto",
+      "alt": "BMO Field: 1000x1497px, 160 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field44m.jpg",
+      "archivo": "imagenes/bmo_field44m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field45.jpg",
+      "archivo": "imagenes/bmo_field45.jpg",
+      "fecha": "",
+      "atribucion": "03.2026 © FIFA World Cup 26 Toronto",
+      "alt": "BMO Field: 1000x1497px, 198 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field45m.jpg",
+      "archivo": "imagenes/bmo_field45m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field43.jpg",
+      "archivo": "imagenes/bmo_field43.jpg",
+      "fecha": "24.03.2026",
+      "atribucion": "© City of Toronto",
+      "alt": "BMO Field: 1000x1497px, 164 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field43m.jpg",
+      "archivo": "imagenes/bmo_field43m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field25.jpg",
+      "archivo": "imagenes/bmo_field25.jpg",
+      "fecha": "15.05.2019",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "BMO Field: 600x800px, 86 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field25m.jpg",
+      "archivo": "imagenes/bmo_field25m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field26.jpg",
+      "archivo": "imagenes/bmo_field26.jpg",
+      "fecha": "15.05.2019",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "BMO Field: 600x800px, 115 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field26m.jpg",
+      "archivo": "imagenes/bmo_field26m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field36.jpg",
+      "archivo": "imagenes/bmo_field36.jpg",
+      "fecha": "19.06.2024",
+      "atribucion": "© mosi - always on tour",
+      "alt": "BMO Field: 810x1080px, 280 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field36m.jpg",
+      "archivo": "imagenes/bmo_field36m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field37.jpg",
+      "archivo": "imagenes/bmo_field37.jpg",
+      "fecha": "19.06.2024",
+      "atribucion": "© mosi - always on tour",
+      "alt": "BMO Field: 810x1080px, 187 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field37m.jpg",
+      "archivo": "imagenes/bmo_field37m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field38.jpg",
+      "archivo": "imagenes/bmo_field38.jpg",
+      "fecha": "19.06.2024",
+      "atribucion": "© mosi - always on tour",
+      "alt": "BMO Field: 810x1080px, 249 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field38m.jpg",
+      "archivo": "imagenes/bmo_field38m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field39.jpg",
+      "archivo": "imagenes/bmo_field39.jpg",
+      "fecha": "19.06.2024",
+      "atribucion": "© mosi - always on tour",
+      "alt": "BMO Field: 810x1080px, 273 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field39m.jpg",
+      "archivo": "imagenes/bmo_field39m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field27.jpg",
+      "archivo": "imagenes/bmo_field27.jpg",
+      "fecha": "15.05.2019",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "BMO Field: 600x800px, 132 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field27m.jpg",
+      "archivo": "imagenes/bmo_field27m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field31.jpg",
+      "archivo": "imagenes/bmo_field31.jpg",
+      "fecha": "15.05.2019",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "BMO Field: 600x800px, 124 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field31m.jpg",
+      "archivo": "imagenes/bmo_field31m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field28.jpg",
+      "archivo": "imagenes/bmo_field28.jpg",
+      "fecha": "15.05.2019",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "BMO Field: 600x800px, 142 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field28m.jpg",
+      "archivo": "imagenes/bmo_field28m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field32.jpg",
+      "archivo": "imagenes/bmo_field32.jpg",
+      "fecha": "15.05.2019",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "BMO Field: 600x800px, 149 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field32m.jpg",
+      "archivo": "imagenes/bmo_field32m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field29.jpg",
+      "archivo": "imagenes/bmo_field29.jpg",
+      "fecha": "15.05.2019",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "BMO Field: 600x800px, 127 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field29m.jpg",
+      "archivo": "imagenes/bmo_field29m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field30.jpg",
+      "archivo": "imagenes/bmo_field30.jpg",
+      "fecha": "15.05.2019",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "BMO Field: 600x800px, 143 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field30m.jpg",
+      "archivo": "imagenes/bmo_field30m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field15.jpg",
+      "archivo": "imagenes/bmo_field15.jpg",
+      "fecha": "05.05.2016",
+      "atribucion": "© Amir Delic (cc: by-nc-sa)",
+      "alt": "BMO Field: 577x1024px, 106 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field15m.jpg",
+      "archivo": "imagenes/bmo_field15m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field16.jpg",
+      "archivo": "imagenes/bmo_field16.jpg",
+      "fecha": "05.05.2016",
+      "atribucion": "© Amir Delic (cc: by-nc-sa)",
+      "alt": "BMO Field: 1066x1600px, 261 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field16m.jpg",
+      "archivo": "imagenes/bmo_field16m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field17.jpg",
+      "archivo": "imagenes/bmo_field17.jpg",
+      "fecha": "07.05.2016",
+      "atribucion": "© Jack Landau",
+      "alt": "BMO Field: 1049x1600px, 269 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field17m.jpg",
+      "archivo": "imagenes/bmo_field17m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field33.jpg",
+      "archivo": "imagenes/bmo_field33.jpg",
+      "fecha": "15.05.2019",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "BMO Field: 600x800px, 126 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field33m.jpg",
+      "archivo": "imagenes/bmo_field33m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field34.jpg",
+      "archivo": "imagenes/bmo_field34.jpg",
+      "fecha": "15.05.2019",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "BMO Field: 600x800px, 112 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field34m.jpg",
+      "archivo": "imagenes/bmo_field34m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field35.jpg",
+      "archivo": "imagenes/bmo_field35.jpg",
+      "fecha": "15.05.2019",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "BMO Field: 600x800px, 138 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field35m.jpg",
+      "archivo": "imagenes/bmo_field35m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field21.jpg",
+      "archivo": "imagenes/bmo_field21.jpg",
+      "fecha": "30.04.2016",
+      "atribucion": "© drum118",
+      "alt": "BMO Field: 971x2048px, 296 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field21m.jpg",
+      "archivo": "imagenes/bmo_field21m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field22.jpg",
+      "archivo": "imagenes/bmo_field22.jpg",
+      "fecha": "07.05.2016",
+      "atribucion": "© PCL Constructors",
+      "alt": "BMO Field: 490x1280px, 124 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field22m.jpg",
+      "archivo": "imagenes/bmo_field22m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field23.jpg",
+      "archivo": "imagenes/bmo_field23.jpg",
+      "fecha": "07.05.2016",
+      "atribucion": "© PCL Constructors",
+      "alt": "BMO Field: 518x1280px, 121 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field23m.jpg",
+      "archivo": "imagenes/bmo_field23m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field40.jpg",
+      "archivo": "imagenes/bmo_field40.jpg",
+      "fecha": "27.07.2011",
+      "atribucion": "© paul bica ( CC BY 2.0 )",
+      "alt": "BMO Field: 1000x1333px, 275 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field40m.jpg",
+      "archivo": "imagenes/bmo_field40m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field51.jpg",
+      "archivo": "imagenes/bmo_field51.jpg",
+      "fecha": "05.09.2009",
+      "atribucion": "© Neal Jennings ( CC BY-SA 2.0 )",
+      "alt": "BMO Field: 1000x1333px, 111 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field51m.jpg",
+      "archivo": "imagenes/bmo_field51m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field49.jpg",
+      "archivo": "imagenes/bmo_field49.jpg",
+      "fecha": "29.07.2007",
+      "atribucion": "© Oliver Mallich ( CC BY-ND 2.0 )",
+      "alt": "BMO Field: 905x1280px, 110 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field49m.jpg",
+      "archivo": "imagenes/bmo_field49m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field50.jpg",
+      "archivo": "imagenes/bmo_field50.jpg",
+      "fecha": "08.05.2009",
+      "atribucion": "© Wladyslaw ( CC BY-SA 3.0 )",
+      "alt": "BMO Field: 1000x1767px, 97 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field50m.jpg",
+      "archivo": "imagenes/bmo_field50m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field46.jpg",
+      "archivo": "imagenes/bmo_field46.jpg",
+      "fecha": "24.03.2026",
+      "atribucion": "© City of Toronto",
+      "alt": "BMO Field: 1000x1500px, 157 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field46m.jpg",
+      "archivo": "imagenes/bmo_field46m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field47.jpg",
+      "archivo": "imagenes/bmo_field47.jpg",
+      "fecha": "24.03.2026",
+      "atribucion": "© City of Toronto",
+      "alt": "BMO Field: 1000x1500px, 165 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field47m.jpg",
+      "archivo": "imagenes/bmo_field47m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field48.jpg",
+      "archivo": "imagenes/bmo_field48.jpg",
+      "fecha": "24.03.2026",
+      "atribucion": "© City of Toronto",
+      "alt": "BMO Field: 1000x1500px, 155 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field48m.jpg",
+      "archivo": "imagenes/bmo_field48m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field41.jpg",
+      "archivo": "imagenes/bmo_field41.jpg",
+      "fecha": "",
+      "atribucion": "03.2026 © FIFA World Cup 26 Toronto",
+      "alt": "BMO Field: 1000x1497px, 185 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field41m.jpg",
+      "archivo": "imagenes/bmo_field41m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field42.jpg",
+      "archivo": "imagenes/bmo_field42.jpg",
+      "fecha": "24.03.2026",
+      "atribucion": "© City of Toronto",
+      "alt": "BMO Field: 1000x1497px, 160 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field42m.jpg",
+      "archivo": "imagenes/bmo_field42m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field44.jpg",
+      "archivo": "imagenes/bmo_field44.jpg",
+      "fecha": "",
+      "atribucion": "03.2026 © FIFA World Cup 26 Toronto",
+      "alt": "BMO Field: 1000x1497px, 160 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field44m.jpg",
+      "archivo": "imagenes/bmo_field44m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field45.jpg",
+      "archivo": "imagenes/bmo_field45.jpg",
+      "fecha": "",
+      "atribucion": "03.2026 © FIFA World Cup 26 Toronto",
+      "alt": "BMO Field: 1000x1497px, 198 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field45m.jpg",
+      "archivo": "imagenes/bmo_field45m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field43.jpg",
+      "archivo": "imagenes/bmo_field43.jpg",
+      "fecha": "24.03.2026",
+      "atribucion": "© City of Toronto",
+      "alt": "BMO Field: 1000x1497px, 164 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field43m.jpg",
+      "archivo": "imagenes/bmo_field43m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field25.jpg",
+      "archivo": "imagenes/bmo_field25.jpg",
+      "fecha": "15.05.2019",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "BMO Field: 600x800px, 86 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field25m.jpg",
+      "archivo": "imagenes/bmo_field25m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field26.jpg",
+      "archivo": "imagenes/bmo_field26.jpg",
+      "fecha": "15.05.2019",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "BMO Field: 600x800px, 115 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field26m.jpg",
+      "archivo": "imagenes/bmo_field26m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field36.jpg",
+      "archivo": "imagenes/bmo_field36.jpg",
+      "fecha": "19.06.2024",
+      "atribucion": "© mosi - always on tour",
+      "alt": "BMO Field: 810x1080px, 280 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field36m.jpg",
+      "archivo": "imagenes/bmo_field36m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field37.jpg",
+      "archivo": "imagenes/bmo_field37.jpg",
+      "fecha": "19.06.2024",
+      "atribucion": "© mosi - always on tour",
+      "alt": "BMO Field: 810x1080px, 187 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field37m.jpg",
+      "archivo": "imagenes/bmo_field37m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field38.jpg",
+      "archivo": "imagenes/bmo_field38.jpg",
+      "fecha": "19.06.2024",
+      "atribucion": "© mosi - always on tour",
+      "alt": "BMO Field: 810x1080px, 249 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field38m.jpg",
+      "archivo": "imagenes/bmo_field38m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field39.jpg",
+      "archivo": "imagenes/bmo_field39.jpg",
+      "fecha": "19.06.2024",
+      "atribucion": "© mosi - always on tour",
+      "alt": "BMO Field: 810x1080px, 273 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field39m.jpg",
+      "archivo": "imagenes/bmo_field39m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field27.jpg",
+      "archivo": "imagenes/bmo_field27.jpg",
+      "fecha": "15.05.2019",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "BMO Field: 600x800px, 132 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field27m.jpg",
+      "archivo": "imagenes/bmo_field27m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field31.jpg",
+      "archivo": "imagenes/bmo_field31.jpg",
+      "fecha": "15.05.2019",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "BMO Field: 600x800px, 124 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field31m.jpg",
+      "archivo": "imagenes/bmo_field31m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field28.jpg",
+      "archivo": "imagenes/bmo_field28.jpg",
+      "fecha": "15.05.2019",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "BMO Field: 600x800px, 142 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field28m.jpg",
+      "archivo": "imagenes/bmo_field28m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field32.jpg",
+      "archivo": "imagenes/bmo_field32.jpg",
+      "fecha": "15.05.2019",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "BMO Field: 600x800px, 149 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field32m.jpg",
+      "archivo": "imagenes/bmo_field32m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field29.jpg",
+      "archivo": "imagenes/bmo_field29.jpg",
+      "fecha": "15.05.2019",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "BMO Field: 600x800px, 127 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field29m.jpg",
+      "archivo": "imagenes/bmo_field29m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field30.jpg",
+      "archivo": "imagenes/bmo_field30.jpg",
+      "fecha": "15.05.2019",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "BMO Field: 600x800px, 143 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field30m.jpg",
+      "archivo": "imagenes/bmo_field30m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field15.jpg",
+      "archivo": "imagenes/bmo_field15.jpg",
+      "fecha": "05.05.2016",
+      "atribucion": "© Amir Delic (cc: by-nc-sa)",
+      "alt": "BMO Field: 577x1024px, 106 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field15m.jpg",
+      "archivo": "imagenes/bmo_field15m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field16.jpg",
+      "archivo": "imagenes/bmo_field16.jpg",
+      "fecha": "05.05.2016",
+      "atribucion": "© Amir Delic (cc: by-nc-sa)",
+      "alt": "BMO Field: 1066x1600px, 261 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field16m.jpg",
+      "archivo": "imagenes/bmo_field16m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field17.jpg",
+      "archivo": "imagenes/bmo_field17.jpg",
+      "fecha": "07.05.2016",
+      "atribucion": "© Jack Landau",
+      "alt": "BMO Field: 1049x1600px, 269 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field17m.jpg",
+      "archivo": "imagenes/bmo_field17m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field33.jpg",
+      "archivo": "imagenes/bmo_field33.jpg",
+      "fecha": "15.05.2019",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "BMO Field: 600x800px, 126 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field33m.jpg",
+      "archivo": "imagenes/bmo_field33m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field34.jpg",
+      "archivo": "imagenes/bmo_field34.jpg",
+      "fecha": "15.05.2019",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "BMO Field: 600x800px, 112 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field34m.jpg",
+      "archivo": "imagenes/bmo_field34m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field35.jpg",
+      "archivo": "imagenes/bmo_field35.jpg",
+      "fecha": "15.05.2019",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "BMO Field: 600x800px, 138 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field35m.jpg",
+      "archivo": "imagenes/bmo_field35m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field21.jpg",
+      "archivo": "imagenes/bmo_field21.jpg",
+      "fecha": "30.04.2016",
+      "atribucion": "© drum118",
+      "alt": "BMO Field: 971x2048px, 296 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field21m.jpg",
+      "archivo": "imagenes/bmo_field21m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field22.jpg",
+      "archivo": "imagenes/bmo_field22.jpg",
+      "fecha": "07.05.2016",
+      "atribucion": "© PCL Constructors",
+      "alt": "BMO Field: 490x1280px, 124 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field22m.jpg",
+      "archivo": "imagenes/bmo_field22m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field23.jpg",
+      "archivo": "imagenes/bmo_field23.jpg",
+      "fecha": "07.05.2016",
+      "atribucion": "© PCL Constructors",
+      "alt": "BMO Field: 518x1280px, 121 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field23m.jpg",
+      "archivo": "imagenes/bmo_field23m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field40.jpg",
+      "archivo": "imagenes/bmo_field40.jpg",
+      "fecha": "27.07.2011",
+      "atribucion": "© paul bica ( CC BY 2.0 )",
+      "alt": "BMO Field: 1000x1333px, 275 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field40m.jpg",
+      "archivo": "imagenes/bmo_field40m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field51.jpg",
+      "archivo": "imagenes/bmo_field51.jpg",
+      "fecha": "05.09.2009",
+      "atribucion": "© Neal Jennings ( CC BY-SA 2.0 )",
+      "alt": "BMO Field: 1000x1333px, 111 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field51m.jpg",
+      "archivo": "imagenes/bmo_field51m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field49.jpg",
+      "archivo": "imagenes/bmo_field49.jpg",
+      "fecha": "29.07.2007",
+      "atribucion": "© Oliver Mallich ( CC BY-ND 2.0 )",
+      "alt": "BMO Field: 905x1280px, 110 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field49m.jpg",
+      "archivo": "imagenes/bmo_field49m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field50.jpg",
+      "archivo": "imagenes/bmo_field50.jpg",
+      "fecha": "08.05.2009",
+      "atribucion": "© Wladyslaw ( CC BY-SA 3.0 )",
+      "alt": "BMO Field: 1000x1767px, 97 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bmo_field/bmo_field50m.jpg",
+      "archivo": "imagenes/bmo_field50m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    }
+  ],
+  "total_imagenes": 132,
+  "noticias_relacionadas": [],
+  "notas_legales": "Textos e imágenes © sus autores / StadiumDB. Revisar licencias antes de publicar. Solo archivo de trabajo interno."
+}

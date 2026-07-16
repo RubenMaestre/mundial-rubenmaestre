@@ -1,0 +1,3139 @@
+{
+  "version": 1,
+  "scraped_at": "2026-05-28T13:39:34.913286+00:00",
+  "fuente": {
+    "sitio": "stadiumdb.com",
+    "indice": "https://stadiumdb.com/tournaments/world_cup/2026",
+    "torneo": "https://stadiumdb.com/tournaments/world_cup/2026/sofi_stadium",
+    "perfil": "https://stadiumdb.com/stadiums/usa/sofi_stadium"
+  },
+  "slug": "sofi_stadium",
+  "pais_imagenes_stadiumdb": "usa",
+  "indice": {
+    "nombre_torneo": "Los Angeles Stadium",
+    "slug_torneo": "sofi_stadium",
+    "url_torneo": "https://stadiumdb.com/tournaments/world_cup/2026/sofi_stadium",
+    "ciudad": "Inglewood",
+    "pais_tabla": "",
+    "codigo_pais_iso": "us",
+    "capacidad_torneo": 70000
+  },
+  "torneo": {
+    "url": "https://stadiumdb.com/tournaments/world_cup/2026/sofi_stadium",
+    "nombre_fifa": "Los Angeles Stadium",
+    "nombre_real_hint": "",
+    "url_perfil": "https://stadiumdb.com/stadiums/usa/sofi_stadium",
+    "resumen_tabla": {
+      "tournament_capacity": "70 000",
+      "country": "United States of America",
+      "city": "Inglewood",
+      "clubs": "Los Angeles Chargers, Los Angeles Rams"
+    },
+    "partidos_en_estadio": [
+      {
+        "fixture": "United States – Paraguay",
+        "asistencia": "",
+        "fecha_local": "12 June 6:00 PM UTC−7",
+        "fase": "Group D",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-usa-vs-paraguay"
+      },
+      {
+        "fixture": "Iran – New Zealand",
+        "asistencia": "",
+        "fecha_local": "15 June 6:00 PM UTC−7",
+        "fase": "Group G",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-iran-vs-new-zealand"
+      },
+      {
+        "fixture": "Switzerland – Bosnia and Herzegovina",
+        "asistencia": "",
+        "fecha_local": "18 June 12:00 PM UTC−7",
+        "fase": "Group B",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-switzerland-vs-to-be-defined"
+      },
+      {
+        "fixture": "Belgium – Iran",
+        "asistencia": "",
+        "fecha_local": "21 June 12:00 PM UTC−7",
+        "fase": "Group G",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-iran-vs-belgium"
+      },
+      {
+        "fixture": "Turkey – United States",
+        "asistencia": "",
+        "fecha_local": "25 June 7:00 PM UTC−7",
+        "fase": "Group D",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-usa-vs-to-be-defined"
+      },
+      {
+        "fixture": "2A – 2B",
+        "asistencia": "",
+        "fecha_local": "28 June 12:00 PM UTC−7",
+        "fase": "Round of 32",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-round-of-32-los-angeles-28-06"
+      },
+      {
+        "fixture": "1H – 2J",
+        "asistencia": "",
+        "fecha_local": "2 July 12:00 PM UTC−7",
+        "fase": "Round of 32",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-round-of-32-los-angeles-02-07"
+      },
+      {
+        "fixture": "–",
+        "asistencia": "",
+        "fecha_local": "10 July 12:00 PM UTC−7",
+        "fase": "Quarterfinal",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-quarterfinal-los-angeles"
+      }
+    ],
+    "introduccion": [],
+    "secciones": [
+      {
+        "titulo": "What matches will take place at Los Angeles Stadium during the 2026 World Cup?",
+        "parrafos": [],
+        "bloque_h2": "Los Angeles Stadium – tournament stadium description"
+      },
+      {
+        "titulo": "What will SoFi Stadium be called during the 2026 World Cup?",
+        "parrafos": [
+          "During the 2026 World Cup, SoFi Stadium will be called Los Angeles Stadium. This name change is in line with FIFA's practices, which require the use of neutral stadium names during international tournaments. The purpose of these regulations is to avoid conflicts with the tournament's official sponsors and ensure that the names of sports venues do not promote specific commercial brands unrelated to the event."
+        ]
+      },
+      {
+        "titulo": "What changes will need to take place at SoFi Stadium before the 2026 World Cup?",
+        "parrafos": [
+          "Before the 2026 FIFA World Cup, SoFi Stadium will undergo modernization. The work will primarily focus on adapting the venue to meet federation requirements. This includes expanding the playing field. The turf will also be replaced to ensure a natural surface. Additionally, the seating system will be modified to accommodate several new rows in each corner, achieving the over 73 meters distance required by FIFA.",
+          "There is also consideration for adding temporary seating if there is a need to increase the venue's capacity. The preparations will proceed in two phases to avoid disrupting the NFL season and other scheduled events at the venue."
+        ]
+      },
+      {
+        "titulo": "How will SoFi Stadium be used for the 2026 World Cup?",
+        "parrafos": [
+          "A total of 8 matches will be held at SoFi Stadium during the 2026 World Cup. Five of these will be group stage matches, taking place on June 12, 15, 18, 21, and 25. Two of these matches will feature the USA national team. Los Angeles will also host two round of 32 matches, scheduled for June 28 and July 2. The stadium will additionally be the venue for a quarterfinal match, which will be played on July 10."
+        ]
+      },
+      {
+        "titulo": "What hours will the 2026 World Cup games at SoFi Stadium be broadcast?",
+        "parrafos": [
+          "The 2026 World Cup matches at SoFi Stadium in California are likely to be played at 12:00, 15:00, 18:00, and 21:00 local time (Pacific Time). Converting these times to UK time (BST), the matches will be available for viewing at 20:00, 23:00, 02:00, and 05:00 the following day. In Australia (AEST), they will be available for viewing at 05:00, 08:00, 11:00, and 14:00 the following day. So fans in the UK will be able to watch the matches in the evening, at night, and early in the morning. Fans in Australia will watch the matches in the morning and early afternoon the following day."
+        ]
+      },
+      {
+        "titulo": "Where is SoFi Stadium, the 2026 World Cup stadium, located?",
+        "parrafos": [
+          "SoFi Stadium is located in the suburbs of Los Angeles in Inglewood, California. It is situated on the site of the former Hollywood Park Racetrack, approximately 4.8 km from Los Angeles International Airport. The stadium and the adjacent Lake Park form the central part of Hollywood Park, an entertainment complex and master-planned neighborhood named after the former horse racing track."
+        ]
+      },
+      {
+        "titulo": "What features SoFi Stadium, the 2026 World Cup stadium?",
+        "parrafos": [
+          "The stadium is covered by a freestanding translucent canopy that shelters the main stadium, adjacent pedestrian plaza, and attached performance venue. The canopy, spanning a million square feet, consists of 302 ETFE panels, 46 of which can open to provide ventilation, supported by a cable net. The canopy has 27,000 embedded LED pucks that can display images and videos, which can also be seen from planes flying into Los Angeles International Airport.",
+          "Another design feature of the stadium is the Samsung Infinity Screen, an oval, double-sided 4K HDR video board, the first of its kind, suspended from the roof over the field. SoFi Stadium has won numerous industry awards for its design, including the 2021 “Outstanding Architectural Engineering Project” award from the American Society of Civil Engineers and the “Stadium of the Year” title awarded by the Stadium.db jury in the same year.",
+          "This website is not affiliated with or endorsed by the tournament organizers or FIFA. Tickets are sold through our ticket marketplace which feeds from integrations with ticket aggregators",
+          "You can learn more about SoFi Stadium from the presentation of this stadium on our site"
+        ]
+      }
+    ]
+  },
+  "perfil": {
+    "url": "https://stadiumdb.com/stadiums/usa/sofi_stadium",
+    "nombre": "SoFi Stadium",
+    "resumen_tabla": {
+      "capacity": "70 240",
+      "capacity_detalle": "13,000 (Business seats)",
+      "country": "United States of America",
+      "city": "Inglewood",
+      "clubs": "Los Angeles Chargers, Los Angeles Rams",
+      "inauguration": "08/09/2020",
+      "construction": "2016–2020",
+      "cost": "$ 3.4 billion",
+      "design": "HKS",
+      "contractor": "Turner Construction, Hunt Construction",
+      "structural_engineer": "Walter P Moore Engineers and Consultants",
+      "address": "1001 South Stadium Drive, Inglewood, California 90301"
+    },
+    "secciones": []
+  },
+  "imagenes": [
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium276.jpg",
+      "archivo": "imagenes/sofi_stadium276.jpg",
+      "fecha": "21.07.2022",
+      "atribucion": "© Benoît Prieur",
+      "alt": "SoFi Stadium: 1000x1499px, 214 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium276m.jpg",
+      "archivo": "imagenes/sofi_stadium276m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium02.jpg",
+      "archivo": "imagenes/sofi_stadium02.jpg",
+      "fecha": "02.07.2020",
+      "atribucion": "© CrispyCream27 (cc: by-sa)",
+      "alt": "SoFi Stadium: 659x988px, 445 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium02m.jpg",
+      "archivo": "imagenes/sofi_stadium02m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium01.jpg",
+      "archivo": "imagenes/sofi_stadium01.jpg",
+      "fecha": "19.10.2020",
+      "atribucion": "© John McAdorey",
+      "alt": "SoFi Stadium: 1250x2398px, 921 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium01m.jpg",
+      "archivo": "imagenes/sofi_stadium01m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium275.jpg",
+      "archivo": "imagenes/sofi_stadium275.jpg",
+      "fecha": "19.04.2022",
+      "atribucion": "© Doc Searls ( CC BY 2.0 )",
+      "alt": "SoFi Stadium: 1000x1979px, 174 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium275m.jpg",
+      "archivo": "imagenes/sofi_stadium275m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium273.jpg",
+      "archivo": "imagenes/sofi_stadium273.jpg",
+      "fecha": "19.04.2022",
+      "atribucion": "© Doc Searls ( CC BY 2.0 )",
+      "alt": "SoFi Stadium: 1000x1980px, 218 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium273m.jpg",
+      "archivo": "imagenes/sofi_stadium273m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium274.jpg",
+      "archivo": "imagenes/sofi_stadium274.jpg",
+      "fecha": "19.04.2022",
+      "atribucion": "© Doc Searls ( CC BY 2.0 )",
+      "alt": "SoFi Stadium: 1000x1979px, 242 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium274m.jpg",
+      "archivo": "imagenes/sofi_stadium274m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium201.jpg",
+      "archivo": "imagenes/sofi_stadium201.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 93 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium201m.jpg",
+      "archivo": "imagenes/sofi_stadium201m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium207.jpg",
+      "archivo": "imagenes/sofi_stadium207.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 139 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium207m.jpg",
+      "archivo": "imagenes/sofi_stadium207m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium203.jpg",
+      "archivo": "imagenes/sofi_stadium203.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 150 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium203m.jpg",
+      "archivo": "imagenes/sofi_stadium203m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium202.jpg",
+      "archivo": "imagenes/sofi_stadium202.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 200 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium202m.jpg",
+      "archivo": "imagenes/sofi_stadium202m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium208.jpg",
+      "archivo": "imagenes/sofi_stadium208.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 186 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium208m.jpg",
+      "archivo": "imagenes/sofi_stadium208m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium209.jpg",
+      "archivo": "imagenes/sofi_stadium209.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 156 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium209m.jpg",
+      "archivo": "imagenes/sofi_stadium209m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium03.jpg",
+      "archivo": "imagenes/sofi_stadium03.jpg",
+      "fecha": "25.08.2020",
+      "atribucion": "© FabriTec Structures LLC",
+      "alt": "SoFi Stadium: 1000x2000px, 610 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium03m.jpg",
+      "archivo": "imagenes/sofi_stadium03m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium16.jpg",
+      "archivo": "imagenes/sofi_stadium16.jpg",
+      "fecha": "14.11.2021",
+      "atribucion": "© Troutfarm27 ( CC BY-SA 4.0 )",
+      "alt": "SoFi Stadium: 1000x1746px, 374 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium16m.jpg",
+      "archivo": "imagenes/sofi_stadium16m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium09.jpg",
+      "archivo": "imagenes/sofi_stadium09.jpg",
+      "fecha": "",
+      "atribucion": "2020 © Kevin C. Korczyk, AECOM",
+      "alt": "SoFi Stadium: 1080x1904px, 708 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium09m.jpg",
+      "archivo": "imagenes/sofi_stadium09m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium205.jpg",
+      "archivo": "imagenes/sofi_stadium205.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 109 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium205m.jpg",
+      "archivo": "imagenes/sofi_stadium205m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium204.jpg",
+      "archivo": "imagenes/sofi_stadium204.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 123 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium204m.jpg",
+      "archivo": "imagenes/sofi_stadium204m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium206.jpg",
+      "archivo": "imagenes/sofi_stadium206.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 170 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium206m.jpg",
+      "archivo": "imagenes/sofi_stadium206m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium216.jpg",
+      "archivo": "imagenes/sofi_stadium216.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 232 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium216m.jpg",
+      "archivo": "imagenes/sofi_stadium216m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium212.jpg",
+      "archivo": "imagenes/sofi_stadium212.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 186 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium212m.jpg",
+      "archivo": "imagenes/sofi_stadium212m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium211.jpg",
+      "archivo": "imagenes/sofi_stadium211.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 197 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium211m.jpg",
+      "archivo": "imagenes/sofi_stadium211m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium05.jpg",
+      "archivo": "imagenes/sofi_stadium05.jpg",
+      "fecha": "",
+      "atribucion": "2020 © Rich Fury",
+      "alt": "SoFi Stadium: 1200x1600px, 747 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium05m.jpg",
+      "archivo": "imagenes/sofi_stadium05m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium04.jpg",
+      "archivo": "imagenes/sofi_stadium04.jpg",
+      "fecha": "14.09.2020",
+      "atribucion": "© Samsung",
+      "alt": "SoFi Stadium: 1600x1600px, 921 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium04m.jpg",
+      "archivo": "imagenes/sofi_stadium04m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium06.jpg",
+      "archivo": "imagenes/sofi_stadium06.jpg",
+      "fecha": "14.09.2020",
+      "atribucion": "© Samsung",
+      "alt": "SoFi Stadium: 1600x1600px, 945 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium06m.jpg",
+      "archivo": "imagenes/sofi_stadium06m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium10.jpg",
+      "archivo": "imagenes/sofi_stadium10.jpg",
+      "fecha": "",
+      "atribucion": "2020 © Rich Fury",
+      "alt": "SoFi Stadium: 1200x1800px, 920 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium10m.jpg",
+      "archivo": "imagenes/sofi_stadium10m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium07.jpg",
+      "archivo": "imagenes/sofi_stadium07.jpg",
+      "fecha": "25.08.2020",
+      "atribucion": "© FabriTec Structures LLC",
+      "alt": "SoFi Stadium: 1066x1599px, 704 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium07m.jpg",
+      "archivo": "imagenes/sofi_stadium07m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium08.jpg",
+      "archivo": "imagenes/sofi_stadium08.jpg",
+      "fecha": "14.09.2020",
+      "atribucion": "© Samsung",
+      "alt": "SoFi Stadium: 1043x2200px, 963 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium08m.jpg",
+      "archivo": "imagenes/sofi_stadium08m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium12.jpg",
+      "archivo": "imagenes/sofi_stadium12.jpg",
+      "fecha": "18.03.2021",
+      "atribucion": "© Thank You (23 Millions+) views ( CC BY 2.0 )",
+      "alt": "SoFi Stadium: 1000x1500px, 413 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium12m.jpg",
+      "archivo": "imagenes/sofi_stadium12m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium23.jpg",
+      "archivo": "imagenes/sofi_stadium23.jpg",
+      "fecha": "18.03.2021",
+      "atribucion": "© Thank You (23 Millions+) views ( CC BY 2.0 )",
+      "alt": "SoFi Stadium: 1000x1616px, 361 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium23m.jpg",
+      "archivo": "imagenes/sofi_stadium23m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium24.jpg",
+      "archivo": "imagenes/sofi_stadium24.jpg",
+      "fecha": "18.03.2021",
+      "atribucion": "© Thank You (23 Millions+) views ( CC BY 2.0 )",
+      "alt": "SoFi Stadium: 1000x1500px, 341 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium24m.jpg",
+      "archivo": "imagenes/sofi_stadium24m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium15.jpg",
+      "archivo": "imagenes/sofi_stadium15.jpg",
+      "fecha": "14.11.2021",
+      "atribucion": "© Troutfarm27 ( CC BY-SA 4.0 )",
+      "alt": "SoFi Stadium: 1000x1333px, 516 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium15m.jpg",
+      "archivo": "imagenes/sofi_stadium15m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium19.jpg",
+      "archivo": "imagenes/sofi_stadium19.jpg",
+      "fecha": "18.09.2022",
+      "atribucion": "© PontiacAurora ( CC BY-SA 4.0 )",
+      "alt": "SoFi Stadium: 1000x1333px, 474 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium19m.jpg",
+      "archivo": "imagenes/sofi_stadium19m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium21.jpg",
+      "archivo": "imagenes/sofi_stadium21.jpg",
+      "fecha": "13.02.2022",
+      "atribucion": "© Redspork02 ( CC BY-SA 4.0 )",
+      "alt": "SoFi Stadium: 1000x1333px, 378 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium21m.jpg",
+      "archivo": "imagenes/sofi_stadium21m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium210.jpg",
+      "archivo": "imagenes/sofi_stadium210.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 208 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium210m.jpg",
+      "archivo": "imagenes/sofi_stadium210m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium215.jpg",
+      "archivo": "imagenes/sofi_stadium215.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 239 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium215m.jpg",
+      "archivo": "imagenes/sofi_stadium215m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium214.jpg",
+      "archivo": "imagenes/sofi_stadium214.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 259 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium214m.jpg",
+      "archivo": "imagenes/sofi_stadium214m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium213.jpg",
+      "archivo": "imagenes/sofi_stadium213.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 126 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium213m.jpg",
+      "archivo": "imagenes/sofi_stadium213m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium217.jpg",
+      "archivo": "imagenes/sofi_stadium217.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 202 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium217m.jpg",
+      "archivo": "imagenes/sofi_stadium217m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium218.jpg",
+      "archivo": "imagenes/sofi_stadium218.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 151 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium218m.jpg",
+      "archivo": "imagenes/sofi_stadium218m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium219.jpg",
+      "archivo": "imagenes/sofi_stadium219.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 324 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium219m.jpg",
+      "archivo": "imagenes/sofi_stadium219m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium220.jpg",
+      "archivo": "imagenes/sofi_stadium220.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1873px, 357 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium220m.jpg",
+      "archivo": "imagenes/sofi_stadium220m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium221.jpg",
+      "archivo": "imagenes/sofi_stadium221.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 317 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium221m.jpg",
+      "archivo": "imagenes/sofi_stadium221m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium222.jpg",
+      "archivo": "imagenes/sofi_stadium222.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 287 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium222m.jpg",
+      "archivo": "imagenes/sofi_stadium222m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium223.jpg",
+      "archivo": "imagenes/sofi_stadium223.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1932px, 299 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium223m.jpg",
+      "archivo": "imagenes/sofi_stadium223m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium224.jpg",
+      "archivo": "imagenes/sofi_stadium224.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 260 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium224m.jpg",
+      "archivo": "imagenes/sofi_stadium224m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium225.jpg",
+      "archivo": "imagenes/sofi_stadium225.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 270 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium225m.jpg",
+      "archivo": "imagenes/sofi_stadium225m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium226.jpg",
+      "archivo": "imagenes/sofi_stadium226.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 298 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium226m.jpg",
+      "archivo": "imagenes/sofi_stadium226m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium227.jpg",
+      "archivo": "imagenes/sofi_stadium227.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1852px, 292 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium227m.jpg",
+      "archivo": "imagenes/sofi_stadium227m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium228.jpg",
+      "archivo": "imagenes/sofi_stadium228.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 270 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium228m.jpg",
+      "archivo": "imagenes/sofi_stadium228m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium229.jpg",
+      "archivo": "imagenes/sofi_stadium229.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 263 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium229m.jpg",
+      "archivo": "imagenes/sofi_stadium229m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium230.jpg",
+      "archivo": "imagenes/sofi_stadium230.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 273 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium230m.jpg",
+      "archivo": "imagenes/sofi_stadium230m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium231.jpg",
+      "archivo": "imagenes/sofi_stadium231.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 286 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium231m.jpg",
+      "archivo": "imagenes/sofi_stadium231m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium232.jpg",
+      "archivo": "imagenes/sofi_stadium232.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 281 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium232m.jpg",
+      "archivo": "imagenes/sofi_stadium232m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium233.jpg",
+      "archivo": "imagenes/sofi_stadium233.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 271 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium233m.jpg",
+      "archivo": "imagenes/sofi_stadium233m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium234.jpg",
+      "archivo": "imagenes/sofi_stadium234.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 272 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium234m.jpg",
+      "archivo": "imagenes/sofi_stadium234m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium235.jpg",
+      "archivo": "imagenes/sofi_stadium235.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 278 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium235m.jpg",
+      "archivo": "imagenes/sofi_stadium235m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium236.jpg",
+      "archivo": "imagenes/sofi_stadium236.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 276 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium236m.jpg",
+      "archivo": "imagenes/sofi_stadium236m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium237.jpg",
+      "archivo": "imagenes/sofi_stadium237.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 267 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium237m.jpg",
+      "archivo": "imagenes/sofi_stadium237m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium238.jpg",
+      "archivo": "imagenes/sofi_stadium238.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 251 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium238m.jpg",
+      "archivo": "imagenes/sofi_stadium238m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium239.jpg",
+      "archivo": "imagenes/sofi_stadium239.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 277 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium239m.jpg",
+      "archivo": "imagenes/sofi_stadium239m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium240.jpg",
+      "archivo": "imagenes/sofi_stadium240.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1823px, 297 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium240m.jpg",
+      "archivo": "imagenes/sofi_stadium240m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium241.jpg",
+      "archivo": "imagenes/sofi_stadium241.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 319 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium241m.jpg",
+      "archivo": "imagenes/sofi_stadium241m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium242.jpg",
+      "archivo": "imagenes/sofi_stadium242.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 280 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium242m.jpg",
+      "archivo": "imagenes/sofi_stadium242m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium243.jpg",
+      "archivo": "imagenes/sofi_stadium243.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 307 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium243m.jpg",
+      "archivo": "imagenes/sofi_stadium243m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium244.jpg",
+      "archivo": "imagenes/sofi_stadium244.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 330 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium244m.jpg",
+      "archivo": "imagenes/sofi_stadium244m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium245.jpg",
+      "archivo": "imagenes/sofi_stadium245.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1639px, 284 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium245m.jpg",
+      "archivo": "imagenes/sofi_stadium245m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium246.jpg",
+      "archivo": "imagenes/sofi_stadium246.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 347 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium246m.jpg",
+      "archivo": "imagenes/sofi_stadium246m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium247.jpg",
+      "archivo": "imagenes/sofi_stadium247.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1705px, 318 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium247m.jpg",
+      "archivo": "imagenes/sofi_stadium247m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium248.jpg",
+      "archivo": "imagenes/sofi_stadium248.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 295 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium248m.jpg",
+      "archivo": "imagenes/sofi_stadium248m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium249.jpg",
+      "archivo": "imagenes/sofi_stadium249.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 308 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium249m.jpg",
+      "archivo": "imagenes/sofi_stadium249m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium250.jpg",
+      "archivo": "imagenes/sofi_stadium250.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 321 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium250m.jpg",
+      "archivo": "imagenes/sofi_stadium250m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium251.jpg",
+      "archivo": "imagenes/sofi_stadium251.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 339 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium251m.jpg",
+      "archivo": "imagenes/sofi_stadium251m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium252.jpg",
+      "archivo": "imagenes/sofi_stadium252.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 297 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium252m.jpg",
+      "archivo": "imagenes/sofi_stadium252m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium253.jpg",
+      "archivo": "imagenes/sofi_stadium253.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 340 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium253m.jpg",
+      "archivo": "imagenes/sofi_stadium253m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium254.jpg",
+      "archivo": "imagenes/sofi_stadium254.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 320 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium254m.jpg",
+      "archivo": "imagenes/sofi_stadium254m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium255.jpg",
+      "archivo": "imagenes/sofi_stadium255.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 303 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium255m.jpg",
+      "archivo": "imagenes/sofi_stadium255m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium256.jpg",
+      "archivo": "imagenes/sofi_stadium256.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 297 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium256m.jpg",
+      "archivo": "imagenes/sofi_stadium256m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium257.jpg",
+      "archivo": "imagenes/sofi_stadium257.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 337 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium257m.jpg",
+      "archivo": "imagenes/sofi_stadium257m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium258.jpg",
+      "archivo": "imagenes/sofi_stadium258.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 335 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium258m.jpg",
+      "archivo": "imagenes/sofi_stadium258m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium259.jpg",
+      "archivo": "imagenes/sofi_stadium259.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 365 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium259m.jpg",
+      "archivo": "imagenes/sofi_stadium259m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium260.jpg",
+      "archivo": "imagenes/sofi_stadium260.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1786px, 360 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium260m.jpg",
+      "archivo": "imagenes/sofi_stadium260m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium261.jpg",
+      "archivo": "imagenes/sofi_stadium261.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 365 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium261m.jpg",
+      "archivo": "imagenes/sofi_stadium261m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium262.jpg",
+      "archivo": "imagenes/sofi_stadium262.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 350 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium262m.jpg",
+      "archivo": "imagenes/sofi_stadium262m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium263.jpg",
+      "archivo": "imagenes/sofi_stadium263.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 364 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium263m.jpg",
+      "archivo": "imagenes/sofi_stadium263m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium264.jpg",
+      "archivo": "imagenes/sofi_stadium264.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1998px, 360 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium264m.jpg",
+      "archivo": "imagenes/sofi_stadium264m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium265.jpg",
+      "archivo": "imagenes/sofi_stadium265.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 328 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium265m.jpg",
+      "archivo": "imagenes/sofi_stadium265m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium266.jpg",
+      "archivo": "imagenes/sofi_stadium266.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 261 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium266m.jpg",
+      "archivo": "imagenes/sofi_stadium266m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium267.jpg",
+      "archivo": "imagenes/sofi_stadium267.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 305 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium267m.jpg",
+      "archivo": "imagenes/sofi_stadium267m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium268.jpg",
+      "archivo": "imagenes/sofi_stadium268.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 297 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium268m.jpg",
+      "archivo": "imagenes/sofi_stadium268m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium269.jpg",
+      "archivo": "imagenes/sofi_stadium269.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 295 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium269m.jpg",
+      "archivo": "imagenes/sofi_stadium269m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium270.jpg",
+      "archivo": "imagenes/sofi_stadium270.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 271 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium270m.jpg",
+      "archivo": "imagenes/sofi_stadium270m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium271.jpg",
+      "archivo": "imagenes/sofi_stadium271.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 337 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium271m.jpg",
+      "archivo": "imagenes/sofi_stadium271m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium272.jpg",
+      "archivo": "imagenes/sofi_stadium272.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 290 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium272m.jpg",
+      "archivo": "imagenes/sofi_stadium272m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium276.jpg",
+      "archivo": "imagenes/sofi_stadium276.jpg",
+      "fecha": "21.07.2022",
+      "atribucion": "© Benoît Prieur",
+      "alt": "SoFi Stadium: 1000x1499px, 214 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium276m.jpg",
+      "archivo": "imagenes/sofi_stadium276m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium02.jpg",
+      "archivo": "imagenes/sofi_stadium02.jpg",
+      "fecha": "02.07.2020",
+      "atribucion": "© CrispyCream27 (cc: by-sa)",
+      "alt": "SoFi Stadium: 659x988px, 445 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium02m.jpg",
+      "archivo": "imagenes/sofi_stadium02m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium01.jpg",
+      "archivo": "imagenes/sofi_stadium01.jpg",
+      "fecha": "19.10.2020",
+      "atribucion": "© John McAdorey",
+      "alt": "SoFi Stadium: 1250x2398px, 921 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium01m.jpg",
+      "archivo": "imagenes/sofi_stadium01m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium275.jpg",
+      "archivo": "imagenes/sofi_stadium275.jpg",
+      "fecha": "19.04.2022",
+      "atribucion": "© Doc Searls ( CC BY 2.0 )",
+      "alt": "SoFi Stadium: 1000x1979px, 174 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium275m.jpg",
+      "archivo": "imagenes/sofi_stadium275m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium273.jpg",
+      "archivo": "imagenes/sofi_stadium273.jpg",
+      "fecha": "19.04.2022",
+      "atribucion": "© Doc Searls ( CC BY 2.0 )",
+      "alt": "SoFi Stadium: 1000x1980px, 218 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium273m.jpg",
+      "archivo": "imagenes/sofi_stadium273m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium274.jpg",
+      "archivo": "imagenes/sofi_stadium274.jpg",
+      "fecha": "19.04.2022",
+      "atribucion": "© Doc Searls ( CC BY 2.0 )",
+      "alt": "SoFi Stadium: 1000x1979px, 242 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium274m.jpg",
+      "archivo": "imagenes/sofi_stadium274m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium201.jpg",
+      "archivo": "imagenes/sofi_stadium201.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 93 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium201m.jpg",
+      "archivo": "imagenes/sofi_stadium201m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium207.jpg",
+      "archivo": "imagenes/sofi_stadium207.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 139 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium207m.jpg",
+      "archivo": "imagenes/sofi_stadium207m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium203.jpg",
+      "archivo": "imagenes/sofi_stadium203.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 150 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium203m.jpg",
+      "archivo": "imagenes/sofi_stadium203m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium202.jpg",
+      "archivo": "imagenes/sofi_stadium202.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 200 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium202m.jpg",
+      "archivo": "imagenes/sofi_stadium202m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium208.jpg",
+      "archivo": "imagenes/sofi_stadium208.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 186 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium208m.jpg",
+      "archivo": "imagenes/sofi_stadium208m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium209.jpg",
+      "archivo": "imagenes/sofi_stadium209.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 156 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium209m.jpg",
+      "archivo": "imagenes/sofi_stadium209m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium03.jpg",
+      "archivo": "imagenes/sofi_stadium03.jpg",
+      "fecha": "25.08.2020",
+      "atribucion": "© FabriTec Structures LLC",
+      "alt": "SoFi Stadium: 1000x2000px, 610 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium03m.jpg",
+      "archivo": "imagenes/sofi_stadium03m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium16.jpg",
+      "archivo": "imagenes/sofi_stadium16.jpg",
+      "fecha": "14.11.2021",
+      "atribucion": "© Troutfarm27 ( CC BY-SA 4.0 )",
+      "alt": "SoFi Stadium: 1000x1746px, 374 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium16m.jpg",
+      "archivo": "imagenes/sofi_stadium16m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium09.jpg",
+      "archivo": "imagenes/sofi_stadium09.jpg",
+      "fecha": "",
+      "atribucion": "2020 © Kevin C. Korczyk, AECOM",
+      "alt": "SoFi Stadium: 1080x1904px, 708 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium09m.jpg",
+      "archivo": "imagenes/sofi_stadium09m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium205.jpg",
+      "archivo": "imagenes/sofi_stadium205.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 109 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium205m.jpg",
+      "archivo": "imagenes/sofi_stadium205m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium204.jpg",
+      "archivo": "imagenes/sofi_stadium204.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 123 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium204m.jpg",
+      "archivo": "imagenes/sofi_stadium204m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium206.jpg",
+      "archivo": "imagenes/sofi_stadium206.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 170 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium206m.jpg",
+      "archivo": "imagenes/sofi_stadium206m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium216.jpg",
+      "archivo": "imagenes/sofi_stadium216.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 232 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium216m.jpg",
+      "archivo": "imagenes/sofi_stadium216m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium212.jpg",
+      "archivo": "imagenes/sofi_stadium212.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 186 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium212m.jpg",
+      "archivo": "imagenes/sofi_stadium212m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium211.jpg",
+      "archivo": "imagenes/sofi_stadium211.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 197 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium211m.jpg",
+      "archivo": "imagenes/sofi_stadium211m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium05.jpg",
+      "archivo": "imagenes/sofi_stadium05.jpg",
+      "fecha": "",
+      "atribucion": "2020 © Rich Fury",
+      "alt": "SoFi Stadium: 1200x1600px, 747 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium05m.jpg",
+      "archivo": "imagenes/sofi_stadium05m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium04.jpg",
+      "archivo": "imagenes/sofi_stadium04.jpg",
+      "fecha": "14.09.2020",
+      "atribucion": "© Samsung",
+      "alt": "SoFi Stadium: 1600x1600px, 921 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium04m.jpg",
+      "archivo": "imagenes/sofi_stadium04m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium06.jpg",
+      "archivo": "imagenes/sofi_stadium06.jpg",
+      "fecha": "14.09.2020",
+      "atribucion": "© Samsung",
+      "alt": "SoFi Stadium: 1600x1600px, 945 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium06m.jpg",
+      "archivo": "imagenes/sofi_stadium06m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium10.jpg",
+      "archivo": "imagenes/sofi_stadium10.jpg",
+      "fecha": "",
+      "atribucion": "2020 © Rich Fury",
+      "alt": "SoFi Stadium: 1200x1800px, 920 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium10m.jpg",
+      "archivo": "imagenes/sofi_stadium10m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium07.jpg",
+      "archivo": "imagenes/sofi_stadium07.jpg",
+      "fecha": "25.08.2020",
+      "atribucion": "© FabriTec Structures LLC",
+      "alt": "SoFi Stadium: 1066x1599px, 704 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium07m.jpg",
+      "archivo": "imagenes/sofi_stadium07m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium08.jpg",
+      "archivo": "imagenes/sofi_stadium08.jpg",
+      "fecha": "14.09.2020",
+      "atribucion": "© Samsung",
+      "alt": "SoFi Stadium: 1043x2200px, 963 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium08m.jpg",
+      "archivo": "imagenes/sofi_stadium08m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium12.jpg",
+      "archivo": "imagenes/sofi_stadium12.jpg",
+      "fecha": "18.03.2021",
+      "atribucion": "© Thank You (23 Millions+) views ( CC BY 2.0 )",
+      "alt": "SoFi Stadium: 1000x1500px, 413 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium12m.jpg",
+      "archivo": "imagenes/sofi_stadium12m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium23.jpg",
+      "archivo": "imagenes/sofi_stadium23.jpg",
+      "fecha": "18.03.2021",
+      "atribucion": "© Thank You (23 Millions+) views ( CC BY 2.0 )",
+      "alt": "SoFi Stadium: 1000x1616px, 361 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium23m.jpg",
+      "archivo": "imagenes/sofi_stadium23m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium24.jpg",
+      "archivo": "imagenes/sofi_stadium24.jpg",
+      "fecha": "18.03.2021",
+      "atribucion": "© Thank You (23 Millions+) views ( CC BY 2.0 )",
+      "alt": "SoFi Stadium: 1000x1500px, 341 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium24m.jpg",
+      "archivo": "imagenes/sofi_stadium24m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium15.jpg",
+      "archivo": "imagenes/sofi_stadium15.jpg",
+      "fecha": "14.11.2021",
+      "atribucion": "© Troutfarm27 ( CC BY-SA 4.0 )",
+      "alt": "SoFi Stadium: 1000x1333px, 516 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium15m.jpg",
+      "archivo": "imagenes/sofi_stadium15m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium19.jpg",
+      "archivo": "imagenes/sofi_stadium19.jpg",
+      "fecha": "18.09.2022",
+      "atribucion": "© PontiacAurora ( CC BY-SA 4.0 )",
+      "alt": "SoFi Stadium: 1000x1333px, 474 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium19m.jpg",
+      "archivo": "imagenes/sofi_stadium19m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium21.jpg",
+      "archivo": "imagenes/sofi_stadium21.jpg",
+      "fecha": "13.02.2022",
+      "atribucion": "© Redspork02 ( CC BY-SA 4.0 )",
+      "alt": "SoFi Stadium: 1000x1333px, 378 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium21m.jpg",
+      "archivo": "imagenes/sofi_stadium21m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium210.jpg",
+      "archivo": "imagenes/sofi_stadium210.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 208 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium210m.jpg",
+      "archivo": "imagenes/sofi_stadium210m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium215.jpg",
+      "archivo": "imagenes/sofi_stadium215.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 239 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium215m.jpg",
+      "archivo": "imagenes/sofi_stadium215m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium214.jpg",
+      "archivo": "imagenes/sofi_stadium214.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 259 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium214m.jpg",
+      "archivo": "imagenes/sofi_stadium214m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium213.jpg",
+      "archivo": "imagenes/sofi_stadium213.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 126 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium213m.jpg",
+      "archivo": "imagenes/sofi_stadium213m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium217.jpg",
+      "archivo": "imagenes/sofi_stadium217.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 202 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium217m.jpg",
+      "archivo": "imagenes/sofi_stadium217m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium218.jpg",
+      "archivo": "imagenes/sofi_stadium218.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 151 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium218m.jpg",
+      "archivo": "imagenes/sofi_stadium218m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium219.jpg",
+      "archivo": "imagenes/sofi_stadium219.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 324 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium219m.jpg",
+      "archivo": "imagenes/sofi_stadium219m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium220.jpg",
+      "archivo": "imagenes/sofi_stadium220.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1873px, 357 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium220m.jpg",
+      "archivo": "imagenes/sofi_stadium220m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium221.jpg",
+      "archivo": "imagenes/sofi_stadium221.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 317 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium221m.jpg",
+      "archivo": "imagenes/sofi_stadium221m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium222.jpg",
+      "archivo": "imagenes/sofi_stadium222.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 287 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium222m.jpg",
+      "archivo": "imagenes/sofi_stadium222m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium223.jpg",
+      "archivo": "imagenes/sofi_stadium223.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1932px, 299 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium223m.jpg",
+      "archivo": "imagenes/sofi_stadium223m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium224.jpg",
+      "archivo": "imagenes/sofi_stadium224.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 260 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium224m.jpg",
+      "archivo": "imagenes/sofi_stadium224m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium225.jpg",
+      "archivo": "imagenes/sofi_stadium225.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 270 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium225m.jpg",
+      "archivo": "imagenes/sofi_stadium225m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium226.jpg",
+      "archivo": "imagenes/sofi_stadium226.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 298 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium226m.jpg",
+      "archivo": "imagenes/sofi_stadium226m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium227.jpg",
+      "archivo": "imagenes/sofi_stadium227.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1852px, 292 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium227m.jpg",
+      "archivo": "imagenes/sofi_stadium227m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium228.jpg",
+      "archivo": "imagenes/sofi_stadium228.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 270 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium228m.jpg",
+      "archivo": "imagenes/sofi_stadium228m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium229.jpg",
+      "archivo": "imagenes/sofi_stadium229.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 263 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium229m.jpg",
+      "archivo": "imagenes/sofi_stadium229m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium230.jpg",
+      "archivo": "imagenes/sofi_stadium230.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 273 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium230m.jpg",
+      "archivo": "imagenes/sofi_stadium230m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium231.jpg",
+      "archivo": "imagenes/sofi_stadium231.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 286 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium231m.jpg",
+      "archivo": "imagenes/sofi_stadium231m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium232.jpg",
+      "archivo": "imagenes/sofi_stadium232.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 281 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium232m.jpg",
+      "archivo": "imagenes/sofi_stadium232m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium233.jpg",
+      "archivo": "imagenes/sofi_stadium233.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 271 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium233m.jpg",
+      "archivo": "imagenes/sofi_stadium233m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium234.jpg",
+      "archivo": "imagenes/sofi_stadium234.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 272 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium234m.jpg",
+      "archivo": "imagenes/sofi_stadium234m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium235.jpg",
+      "archivo": "imagenes/sofi_stadium235.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 278 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium235m.jpg",
+      "archivo": "imagenes/sofi_stadium235m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium236.jpg",
+      "archivo": "imagenes/sofi_stadium236.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 276 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium236m.jpg",
+      "archivo": "imagenes/sofi_stadium236m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium237.jpg",
+      "archivo": "imagenes/sofi_stadium237.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 267 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium237m.jpg",
+      "archivo": "imagenes/sofi_stadium237m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium238.jpg",
+      "archivo": "imagenes/sofi_stadium238.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 251 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium238m.jpg",
+      "archivo": "imagenes/sofi_stadium238m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium239.jpg",
+      "archivo": "imagenes/sofi_stadium239.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 277 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium239m.jpg",
+      "archivo": "imagenes/sofi_stadium239m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium240.jpg",
+      "archivo": "imagenes/sofi_stadium240.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1823px, 297 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium240m.jpg",
+      "archivo": "imagenes/sofi_stadium240m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium241.jpg",
+      "archivo": "imagenes/sofi_stadium241.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 319 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium241m.jpg",
+      "archivo": "imagenes/sofi_stadium241m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium242.jpg",
+      "archivo": "imagenes/sofi_stadium242.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 280 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium242m.jpg",
+      "archivo": "imagenes/sofi_stadium242m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium243.jpg",
+      "archivo": "imagenes/sofi_stadium243.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 307 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium243m.jpg",
+      "archivo": "imagenes/sofi_stadium243m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium244.jpg",
+      "archivo": "imagenes/sofi_stadium244.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 330 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium244m.jpg",
+      "archivo": "imagenes/sofi_stadium244m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium245.jpg",
+      "archivo": "imagenes/sofi_stadium245.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1639px, 284 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium245m.jpg",
+      "archivo": "imagenes/sofi_stadium245m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium246.jpg",
+      "archivo": "imagenes/sofi_stadium246.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 347 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium246m.jpg",
+      "archivo": "imagenes/sofi_stadium246m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium247.jpg",
+      "archivo": "imagenes/sofi_stadium247.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1705px, 318 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium247m.jpg",
+      "archivo": "imagenes/sofi_stadium247m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium248.jpg",
+      "archivo": "imagenes/sofi_stadium248.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 295 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium248m.jpg",
+      "archivo": "imagenes/sofi_stadium248m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium249.jpg",
+      "archivo": "imagenes/sofi_stadium249.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 308 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium249m.jpg",
+      "archivo": "imagenes/sofi_stadium249m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium250.jpg",
+      "archivo": "imagenes/sofi_stadium250.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 321 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium250m.jpg",
+      "archivo": "imagenes/sofi_stadium250m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium251.jpg",
+      "archivo": "imagenes/sofi_stadium251.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 339 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium251m.jpg",
+      "archivo": "imagenes/sofi_stadium251m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium252.jpg",
+      "archivo": "imagenes/sofi_stadium252.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 297 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium252m.jpg",
+      "archivo": "imagenes/sofi_stadium252m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium253.jpg",
+      "archivo": "imagenes/sofi_stadium253.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 340 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium253m.jpg",
+      "archivo": "imagenes/sofi_stadium253m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium254.jpg",
+      "archivo": "imagenes/sofi_stadium254.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 320 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium254m.jpg",
+      "archivo": "imagenes/sofi_stadium254m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium255.jpg",
+      "archivo": "imagenes/sofi_stadium255.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 303 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium255m.jpg",
+      "archivo": "imagenes/sofi_stadium255m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium256.jpg",
+      "archivo": "imagenes/sofi_stadium256.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 297 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium256m.jpg",
+      "archivo": "imagenes/sofi_stadium256m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium257.jpg",
+      "archivo": "imagenes/sofi_stadium257.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 337 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium257m.jpg",
+      "archivo": "imagenes/sofi_stadium257m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium258.jpg",
+      "archivo": "imagenes/sofi_stadium258.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 335 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium258m.jpg",
+      "archivo": "imagenes/sofi_stadium258m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium259.jpg",
+      "archivo": "imagenes/sofi_stadium259.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 365 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium259m.jpg",
+      "archivo": "imagenes/sofi_stadium259m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium260.jpg",
+      "archivo": "imagenes/sofi_stadium260.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1786px, 360 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium260m.jpg",
+      "archivo": "imagenes/sofi_stadium260m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium261.jpg",
+      "archivo": "imagenes/sofi_stadium261.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 365 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium261m.jpg",
+      "archivo": "imagenes/sofi_stadium261m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium262.jpg",
+      "archivo": "imagenes/sofi_stadium262.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 350 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium262m.jpg",
+      "archivo": "imagenes/sofi_stadium262m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium263.jpg",
+      "archivo": "imagenes/sofi_stadium263.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 364 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium263m.jpg",
+      "archivo": "imagenes/sofi_stadium263m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium264.jpg",
+      "archivo": "imagenes/sofi_stadium264.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1998px, 360 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium264m.jpg",
+      "archivo": "imagenes/sofi_stadium264m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium265.jpg",
+      "archivo": "imagenes/sofi_stadium265.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 328 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium265m.jpg",
+      "archivo": "imagenes/sofi_stadium265m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium266.jpg",
+      "archivo": "imagenes/sofi_stadium266.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 261 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium266m.jpg",
+      "archivo": "imagenes/sofi_stadium266m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium267.jpg",
+      "archivo": "imagenes/sofi_stadium267.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 305 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium267m.jpg",
+      "archivo": "imagenes/sofi_stadium267m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium268.jpg",
+      "archivo": "imagenes/sofi_stadium268.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 297 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium268m.jpg",
+      "archivo": "imagenes/sofi_stadium268m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium269.jpg",
+      "archivo": "imagenes/sofi_stadium269.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 295 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium269m.jpg",
+      "archivo": "imagenes/sofi_stadium269m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium270.jpg",
+      "archivo": "imagenes/sofi_stadium270.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 271 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium270m.jpg",
+      "archivo": "imagenes/sofi_stadium270m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium271.jpg",
+      "archivo": "imagenes/sofi_stadium271.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 337 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium271m.jpg",
+      "archivo": "imagenes/sofi_stadium271m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium272.jpg",
+      "archivo": "imagenes/sofi_stadium272.jpg",
+      "fecha": "24.06.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "SoFi Stadium: 1000x1778px, 290 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/sofi_stadium/sofi_stadium272m.jpg",
+      "archivo": "imagenes/sofi_stadium272m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    }
+  ],
+  "total_imagenes": 372,
+  "noticias_relacionadas": [],
+  "notas_legales": "Textos e imágenes © sus autores / StadiumDB. Revisar licencias antes de publicar. Solo archivo de trabajo interno."
+}

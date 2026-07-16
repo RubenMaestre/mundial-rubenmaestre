@@ -1,0 +1,725 @@
+{
+  "version": 1,
+  "scraped_at": "2026-05-28T13:39:44.514580+00:00",
+  "fuente": {
+    "sitio": "stadiumdb.com",
+    "indice": "https://stadiumdb.com/tournaments/world_cup/2026",
+    "torneo": "https://stadiumdb.com/tournaments/world_cup/2026/lincoln_financial_field",
+    "perfil": "https://stadiumdb.com/stadiums/usa/lincoln_financial_field"
+  },
+  "slug": "lincoln_financial_field",
+  "pais_imagenes_stadiumdb": "usa",
+  "indice": {
+    "nombre_torneo": "Philadelphia Stadium",
+    "slug_torneo": "lincoln_financial_field",
+    "url_torneo": "https://stadiumdb.com/tournaments/world_cup/2026/lincoln_financial_field",
+    "ciudad": "Philadelphia",
+    "pais_tabla": "",
+    "codigo_pais_iso": "us",
+    "capacidad_torneo": 69000
+  },
+  "torneo": {
+    "url": "https://stadiumdb.com/tournaments/world_cup/2026/lincoln_financial_field",
+    "nombre_fifa": "Philadelphia Stadium",
+    "nombre_real_hint": "",
+    "url_perfil": "https://stadiumdb.com/stadiums/usa/lincoln_financial_field",
+    "resumen_tabla": {
+      "tournament_capacity": "69 000",
+      "country": "United States of America",
+      "city": "Philadelphia",
+      "clubs": "Philadelphia Eagles"
+    },
+    "partidos_en_estadio": [
+      {
+        "fixture": "Ivory Coast – Ecuador",
+        "asistencia": "",
+        "fecha_local": "14 June 7:00 PM UTC−4",
+        "fase": "Group E",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-ecuador-vs-ivory-coast"
+      },
+      {
+        "fixture": "Brazil – Haiti",
+        "asistencia": "",
+        "fecha_local": "19 June 9:00 PM UTC−4",
+        "fase": "Group C",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-brazil-vs-haiti"
+      },
+      {
+        "fixture": "France – Iraq",
+        "asistencia": "",
+        "fecha_local": "22 June 5:00 PM UTC−4",
+        "fase": "Group I",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-france-vs-to-be-defined"
+      },
+      {
+        "fixture": "Curaçao – Ivory Coast",
+        "asistencia": "",
+        "fecha_local": "25 June 4:00 PM UTC−4",
+        "fase": "Group E",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-ivory-coast-vs-curacao"
+      },
+      {
+        "fixture": "Croatia – Ghana",
+        "asistencia": "",
+        "fecha_local": "27 June 5:00 PM UTC−4",
+        "fase": "Group L",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-ghana-vs-croatia"
+      },
+      {
+        "fixture": "–",
+        "asistencia": "",
+        "fecha_local": "4 July 5:00 PM UTC−4",
+        "fase": "Round of 16",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-round-of-16-philadelphia-04-07"
+      }
+    ],
+    "introduccion": [],
+    "secciones": [
+      {
+        "titulo": "What matches will take place at Philadelphia Stadium during the 2026 World Cup?",
+        "parrafos": [],
+        "bloque_h2": "Philadelphia Stadium – tournament stadium description"
+      },
+      {
+        "titulo": "What will be called Lincoln Financial Field during the 2026 World Cup?",
+        "parrafos": [
+          "During the 2026 World Cup, Lincoln Financial Field will be called Philadelphia Stadium. This name change is in line with FIFA's practices, which require the use of neutral stadium names during international tournaments. The purpose of these regulations is to avoid conflicts with the tournament's official sponsors and ensure that the names of sports venues do not promote specific commercial brands unrelated to the event."
+        ]
+      },
+      {
+        "titulo": "What changes will need to take place at Lincoln Financial Field before the 2026 World Cup?",
+        "parrafos": [
+          "Before the start of the World Cup, all stadiums will need to undergo tests to ensure they meet FIFA's detailed requirements for such a major event. The city authorities are already preparing detailed plans for improving logistics, with a particular focus on security, protection, transport, and mobility. Changes will certainly also include the modernization of the playing field surface and seating upgrades."
+        ]
+      },
+      {
+        "titulo": "How will Lincoln Financial Field be used for the 2026 World Cup?",
+        "parrafos": [
+          "Lincoln Financial Field will host five group stage matches scheduled for June 14, 19, 22, 25, and 27. Additionally, a round of 16 match will be held there on July 4."
+        ]
+      },
+      {
+        "titulo": "What hours will the 2026 World Cup games at Lincoln Financial Field be broadcast?",
+        "parrafos": [
+          "The 2026 World Cup matches at Lincoln Financial Field in Pennsylvania are likely to be played at 12:00, 15:00, 18:00, and 21:00 local time (Eastern Time). Converting these times to UK time (BST), the matches will be available for viewing at 17:00, 20:00, 23:00, and 02:00 the following day. In Australia (AEST), they will be available for viewing at 02:00, 05:00, 08:00, and 11:00 the following day."
+        ]
+      },
+      {
+        "titulo": "Where is Lincoln Financial Field, the 2026 World Cup stadium, located?",
+        "parrafos": [
+          "Lincoln Financial Field is located in Philadelphia, Pennsylvania. The stadium is situated in South Philadelphia on Pattison Avenue between 11th and South Darien Streets along I-95. It is part of the South Philadelphia Sports Complex."
+        ]
+      },
+      {
+        "titulo": "What features Lincoln Financial Field, the 2026 World Cup stadium?",
+        "parrafos": [
+          "The stadium's design is meant to resemble an eagle, the team's mascot, with wing-like canopies over the east and west stands and the Eagle's Nest balcony behind the north end zone. The three open corners of the stadium provide fans with views of the Philadelphia skyline and the field. The exterior of the stadium uses a brick facade to reference the historic brick architecture present throughout Philadelphia, while the exposed steel structure evokes the city's bridges and future. Lincoln Financial Field features 172 luxury suites. Renting one for a single game costs between $75,000 and $300,000 per year or $20,000 per game.",
+          "In 2013, Lincoln Financial Field was recognized as one of the \"greenest\" stadiums in the NFL. Energy-efficient additions include 11,000 solar panels and 14 wind turbines on the outside and atop the stadium, respectively. These installations account for 30% of the electricity used to power the facility.",
+          "This website is not affiliated with or endorsed by the tournament organizers or FIFA. Tickets are sold through our ticket marketplace which feeds from integrations with ticket aggregators",
+          "You can learn more about Lincoln Financial Field from the presentation of this stadium on our site"
+        ]
+      }
+    ]
+  },
+  "perfil": {
+    "url": "https://stadiumdb.com/stadiums/usa/lincoln_financial_field",
+    "nombre": "Lincoln Financial Field",
+    "resumen_tabla": {
+      "capacity": "69 879",
+      "capacity_detalle": "3,040 (in 172 skyboxes) (VIP seats)",
+      "capacity_detalle_detalle": "10,828 (Business seats)",
+      "country": "United States of America",
+      "city": "Philadelphia",
+      "clubs": "Philadelphia Eagles",
+      "inauguration": "08/09/2003",
+      "construction": "07/05/2001 - 08/2003",
+      "renovations": "2013",
+      "cost": "$512 million (2003), $125 million (2013)",
+      "design": "NBBJ",
+      "contractor": "Turner Construction",
+      "address": "1020 Pattison Avenue, Philadelphia, Pennsylvania, 19148 USA"
+    },
+    "secciones": []
+  },
+  "imagenes": [
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field13.jpg",
+      "archivo": "imagenes/lincoln_financial_field13.jpg",
+      "fecha": "12.07.2014",
+      "atribucion": "© stevesheriw",
+      "alt": "Lincoln Financial Field: 1063x1600px, 473 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field13m.jpg",
+      "archivo": "imagenes/lincoln_financial_field13m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field20.jpg",
+      "archivo": "imagenes/lincoln_financial_field20.jpg",
+      "fecha": "15.09.2011",
+      "atribucion": "© Groupe Canam (cc: by-sa)",
+      "alt": "Lincoln Financial Field: 530x800px, 141 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field20m.jpg",
+      "archivo": "imagenes/lincoln_financial_field20m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field14.jpg",
+      "archivo": "imagenes/lincoln_financial_field14.jpg",
+      "fecha": "20.10.2013",
+      "atribucion": "© Chuck Stanley (cc: by-nc-nd)",
+      "alt": "Lincoln Financial Field: 1200x1600px, 231 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field14m.jpg",
+      "archivo": "imagenes/lincoln_financial_field14m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field15.jpg",
+      "archivo": "imagenes/lincoln_financial_field15.jpg",
+      "fecha": "30.05.2015",
+      "atribucion": "© Kim",
+      "alt": "Lincoln Financial Field: 563x1000px, 141 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field15m.jpg",
+      "archivo": "imagenes/lincoln_financial_field15m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field16.jpg",
+      "archivo": "imagenes/lincoln_financial_field16.jpg",
+      "fecha": "09.08.2015",
+      "atribucion": "© Felicito Rustique (cc: by)",
+      "alt": "Lincoln Financial Field: 1068x1600px, 416 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field16m.jpg",
+      "archivo": "imagenes/lincoln_financial_field16m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field17.jpg",
+      "archivo": "imagenes/lincoln_financial_field17.jpg",
+      "fecha": "20.12.2013",
+      "atribucion": "© Rodney",
+      "alt": "Lincoln Financial Field: 750x1000px, 112 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field17m.jpg",
+      "archivo": "imagenes/lincoln_financial_field17m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field18.jpg",
+      "archivo": "imagenes/lincoln_financial_field18.jpg",
+      "fecha": "11.09.2015",
+      "atribucion": "© oscarpetefan",
+      "alt": "Lincoln Financial Field: 901x1600px, 380 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field18m.jpg",
+      "archivo": "imagenes/lincoln_financial_field18m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field19.jpg",
+      "archivo": "imagenes/lincoln_financial_field19.jpg",
+      "fecha": "07.11.2014",
+      "atribucion": "© Jerry Emens",
+      "alt": "Lincoln Financial Field: 1066x1600px, 448 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field19m.jpg",
+      "archivo": "imagenes/lincoln_financial_field19m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field21.jpg",
+      "archivo": "imagenes/lincoln_financial_field21.jpg",
+      "fecha": "18.10.2014",
+      "atribucion": "© Spike Brennan",
+      "alt": "Lincoln Financial Field: 1200x1600px, 325 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field21m.jpg",
+      "archivo": "imagenes/lincoln_financial_field21m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field22.jpg",
+      "archivo": "imagenes/lincoln_financial_field22.jpg",
+      "fecha": "18.10.2014",
+      "atribucion": "© Spike Brennan",
+      "alt": "Lincoln Financial Field: 1200x1600px, 401 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field22m.jpg",
+      "archivo": "imagenes/lincoln_financial_field22m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field23.jpg",
+      "archivo": "imagenes/lincoln_financial_field23.jpg",
+      "fecha": "15.05.2010",
+      "atribucion": "© Steve Wood",
+      "alt": "Lincoln Financial Field: 1000x1600px, 316 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field23m.jpg",
+      "archivo": "imagenes/lincoln_financial_field23m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field24.jpg",
+      "archivo": "imagenes/lincoln_financial_field24.jpg",
+      "fecha": "15.05.2010",
+      "atribucion": "© Steve Wood",
+      "alt": "Lincoln Financial Field: 1041x1600px, 346 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field24m.jpg",
+      "archivo": "imagenes/lincoln_financial_field24m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field25.jpg",
+      "archivo": "imagenes/lincoln_financial_field25.jpg",
+      "fecha": "09.08.2015",
+      "atribucion": "© Felicito Rustique (cc: by)",
+      "alt": "Lincoln Financial Field: 1068x1600px, 538 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field25m.jpg",
+      "archivo": "imagenes/lincoln_financial_field25m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field26.jpg",
+      "archivo": "imagenes/lincoln_financial_field26.jpg",
+      "fecha": "09.08.2015",
+      "atribucion": "© Felicito Rustique (cc: by)",
+      "alt": "Lincoln Financial Field: 1068x1600px, 493 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field26m.jpg",
+      "archivo": "imagenes/lincoln_financial_field26m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field27.jpg",
+      "archivo": "imagenes/lincoln_financial_field27.jpg",
+      "fecha": "11.08.2011",
+      "atribucion": "© houtexusa",
+      "alt": "Lincoln Financial Field: 1200x1600px, 478 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field27m.jpg",
+      "archivo": "imagenes/lincoln_financial_field27m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field28.jpg",
+      "archivo": "imagenes/lincoln_financial_field28.jpg",
+      "fecha": "08.12.2012",
+      "atribucion": "© West Point - The US Military Academy (cc: by-nc-nd)",
+      "alt": "Lincoln Financial Field: 1067x1600px, 467 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field28m.jpg",
+      "archivo": "imagenes/lincoln_financial_field28m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field29.jpg",
+      "archivo": "imagenes/lincoln_financial_field29.jpg",
+      "fecha": "26.07.2015",
+      "atribucion": "© John R",
+      "alt": "Lincoln Financial Field: 900x1600px, 273 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field29m.jpg",
+      "archivo": "imagenes/lincoln_financial_field29m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field30.jpg",
+      "archivo": "imagenes/lincoln_financial_field30.jpg",
+      "fecha": "18.10.2014",
+      "atribucion": "© Spike Brennan",
+      "alt": "Lincoln Financial Field: 473x2048px, 162 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field30m.jpg",
+      "archivo": "imagenes/lincoln_financial_field30m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field13.jpg",
+      "archivo": "imagenes/lincoln_financial_field13.jpg",
+      "fecha": "12.07.2014",
+      "atribucion": "© stevesheriw",
+      "alt": "Lincoln Financial Field: 1063x1600px, 473 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field13m.jpg",
+      "archivo": "imagenes/lincoln_financial_field13m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field20.jpg",
+      "archivo": "imagenes/lincoln_financial_field20.jpg",
+      "fecha": "15.09.2011",
+      "atribucion": "© Groupe Canam (cc: by-sa)",
+      "alt": "Lincoln Financial Field: 530x800px, 141 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field20m.jpg",
+      "archivo": "imagenes/lincoln_financial_field20m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field14.jpg",
+      "archivo": "imagenes/lincoln_financial_field14.jpg",
+      "fecha": "20.10.2013",
+      "atribucion": "© Chuck Stanley (cc: by-nc-nd)",
+      "alt": "Lincoln Financial Field: 1200x1600px, 231 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field14m.jpg",
+      "archivo": "imagenes/lincoln_financial_field14m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field15.jpg",
+      "archivo": "imagenes/lincoln_financial_field15.jpg",
+      "fecha": "30.05.2015",
+      "atribucion": "© Kim",
+      "alt": "Lincoln Financial Field: 563x1000px, 141 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field15m.jpg",
+      "archivo": "imagenes/lincoln_financial_field15m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field16.jpg",
+      "archivo": "imagenes/lincoln_financial_field16.jpg",
+      "fecha": "09.08.2015",
+      "atribucion": "© Felicito Rustique (cc: by)",
+      "alt": "Lincoln Financial Field: 1068x1600px, 416 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field16m.jpg",
+      "archivo": "imagenes/lincoln_financial_field16m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field17.jpg",
+      "archivo": "imagenes/lincoln_financial_field17.jpg",
+      "fecha": "20.12.2013",
+      "atribucion": "© Rodney",
+      "alt": "Lincoln Financial Field: 750x1000px, 112 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field17m.jpg",
+      "archivo": "imagenes/lincoln_financial_field17m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field18.jpg",
+      "archivo": "imagenes/lincoln_financial_field18.jpg",
+      "fecha": "11.09.2015",
+      "atribucion": "© oscarpetefan",
+      "alt": "Lincoln Financial Field: 901x1600px, 380 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field18m.jpg",
+      "archivo": "imagenes/lincoln_financial_field18m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field19.jpg",
+      "archivo": "imagenes/lincoln_financial_field19.jpg",
+      "fecha": "07.11.2014",
+      "atribucion": "© Jerry Emens",
+      "alt": "Lincoln Financial Field: 1066x1600px, 448 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field19m.jpg",
+      "archivo": "imagenes/lincoln_financial_field19m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field21.jpg",
+      "archivo": "imagenes/lincoln_financial_field21.jpg",
+      "fecha": "18.10.2014",
+      "atribucion": "© Spike Brennan",
+      "alt": "Lincoln Financial Field: 1200x1600px, 325 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field21m.jpg",
+      "archivo": "imagenes/lincoln_financial_field21m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field22.jpg",
+      "archivo": "imagenes/lincoln_financial_field22.jpg",
+      "fecha": "18.10.2014",
+      "atribucion": "© Spike Brennan",
+      "alt": "Lincoln Financial Field: 1200x1600px, 401 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field22m.jpg",
+      "archivo": "imagenes/lincoln_financial_field22m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field23.jpg",
+      "archivo": "imagenes/lincoln_financial_field23.jpg",
+      "fecha": "15.05.2010",
+      "atribucion": "© Steve Wood",
+      "alt": "Lincoln Financial Field: 1000x1600px, 316 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field23m.jpg",
+      "archivo": "imagenes/lincoln_financial_field23m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field24.jpg",
+      "archivo": "imagenes/lincoln_financial_field24.jpg",
+      "fecha": "15.05.2010",
+      "atribucion": "© Steve Wood",
+      "alt": "Lincoln Financial Field: 1041x1600px, 346 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field24m.jpg",
+      "archivo": "imagenes/lincoln_financial_field24m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field25.jpg",
+      "archivo": "imagenes/lincoln_financial_field25.jpg",
+      "fecha": "09.08.2015",
+      "atribucion": "© Felicito Rustique (cc: by)",
+      "alt": "Lincoln Financial Field: 1068x1600px, 538 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field25m.jpg",
+      "archivo": "imagenes/lincoln_financial_field25m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field26.jpg",
+      "archivo": "imagenes/lincoln_financial_field26.jpg",
+      "fecha": "09.08.2015",
+      "atribucion": "© Felicito Rustique (cc: by)",
+      "alt": "Lincoln Financial Field: 1068x1600px, 493 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field26m.jpg",
+      "archivo": "imagenes/lincoln_financial_field26m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field27.jpg",
+      "archivo": "imagenes/lincoln_financial_field27.jpg",
+      "fecha": "11.08.2011",
+      "atribucion": "© houtexusa",
+      "alt": "Lincoln Financial Field: 1200x1600px, 478 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field27m.jpg",
+      "archivo": "imagenes/lincoln_financial_field27m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field28.jpg",
+      "archivo": "imagenes/lincoln_financial_field28.jpg",
+      "fecha": "08.12.2012",
+      "atribucion": "© West Point - The US Military Academy (cc: by-nc-nd)",
+      "alt": "Lincoln Financial Field: 1067x1600px, 467 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field28m.jpg",
+      "archivo": "imagenes/lincoln_financial_field28m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field29.jpg",
+      "archivo": "imagenes/lincoln_financial_field29.jpg",
+      "fecha": "26.07.2015",
+      "atribucion": "© John R",
+      "alt": "Lincoln Financial Field: 900x1600px, 273 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field29m.jpg",
+      "archivo": "imagenes/lincoln_financial_field29m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field30.jpg",
+      "archivo": "imagenes/lincoln_financial_field30.jpg",
+      "fecha": "18.10.2014",
+      "atribucion": "© Spike Brennan",
+      "alt": "Lincoln Financial Field: 473x2048px, 162 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/lincoln_financial_field/lincoln_financial_field30m.jpg",
+      "archivo": "imagenes/lincoln_financial_field30m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    }
+  ],
+  "total_imagenes": 72,
+  "noticias_relacionadas": [],
+  "notas_legales": "Textos e imágenes © sus autores / StadiumDB. Revisar licencias antes de publicar. Solo archivo de trabajo interno."
+}

@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "modelo": "torneo.Sede",
+  "generado_at": "2026-05-28T14:00:57.567927+00:00",
+  "fuente_stadiumdb": "mercedes_benz_stadium",
+  "nombre": "Atlanta",
+  "slug": "atlanta",
+  "ciudad_principal": "Atlanta",
+  "ciudad_estadio": "Atlanta",
+  "region_estado": "Georgia",
+  "codigo_pais": "US",
+  "latitud": 33.749,
+  "longitud": -84.388,
+  "zona_horaria": "America/New_York",
+  "descripcion": "Atlanta es una ciudad vibrante y multicultural situada en el sureste de los Estados Unidos, conocida por ser uno de los principales centros culturales y económicos de la región. Su rica historia, museos y diversidad gastronómica la convierten en un destino turístico destacado.",
+  "contexto_mundialista": "Atlanta es una de las sedes del Mundial de 2026 y albergará varios partidos, incluyendo una semifinal. Su ubicación estratégica y moderna infraestructura la hacen ideal para un evento de tal magnitud. Además, la ciudad ha sido anfitriona de importantes eventos deportivos a lo largo de los años, consolidándose como un centro de entretenimiento y deporte.",
+  "clima_general": "Atlanta tiene un clima subtropical húmedo, con veranos cálidos y húmedos e inviernos frescos. Durante el verano, las temperaturas pueden superar los 30°C, con lluvias ocasionales.",
+  "activa": true,
+  "imagen_principal": "/sedes/atlanta.jpg"
+}

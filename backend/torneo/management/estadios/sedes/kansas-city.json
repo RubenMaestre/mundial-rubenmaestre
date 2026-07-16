@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "modelo": "torneo.Sede",
+  "generado_at": "2026-05-28T13:58:38.808407+00:00",
+  "fuente_stadiumdb": "arrowhead_stadium",
+  "nombre": "Kansas City",
+  "slug": "kansas-city",
+  "ciudad_principal": "Kansas City",
+  "ciudad_estadio": "Kansas City",
+  "region_estado": "Missouri",
+  "codigo_pais": "US",
+  "latitud": 39.0997,
+  "longitud": -94.5786,
+  "zona_horaria": "America/Chicago",
+  "descripcion": "Kansas City es una ciudad vibrante ubicada en el corazón del Medio Oeste de los Estados Unidos, famosa por su escena cultural dinámica, especialmente en la música jazz, y reconocida por su deliciosa barbacoa. Es también un importante centro industrial y comercial.",
+  "contexto_mundialista": "Durante el Mundial 2026, Kansas City será una sede crucial, albergando varios partidos importantes, incluyendo enfrentamientos de las fases finales, gracias a su conocido Arrowhead Stadium, que es uno de los estadios más ruidosos del fútbol americano.",
+  "clima_general": "El clima en Kansas City en junio y julio es típicamente cálido y húmedo, con temperaturas promedio que oscilan entre los 21°C y 32°C, ideal para disfrutar de los partidos al aire libre.",
+  "activa": true,
+  "imagen_principal": "/sedes/kansas_city.jpg"
+}

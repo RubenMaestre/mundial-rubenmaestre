@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "modelo": "torneo.Sede",
+  "generado_at": "2026-05-28T14:01:30.307026+00:00",
+  "fuente_stadiumdb": "sofi_stadium",
+  "nombre": "Los Ángeles",
+  "slug": "los-angeles",
+  "ciudad_principal": "Los Ángeles",
+  "ciudad_estadio": "Inglewood",
+  "region_estado": "California",
+  "codigo_pais": "US",
+  "latitud": 34.0522,
+  "longitud": -118.2437,
+  "zona_horaria": "America/Los_Angeles",
+  "descripcion": "Los Ángeles es conocida por su vibrante cultura, siendo el hogar de Hollywood y una de las ciudades más reconocidas a nivel mundial. Esta sede ofrece una combinación única de playas, montañas y un sinfín de actividades culturales, siendo un destino ideal para los aficionados al fútbol que visiten el Mundial 2026.",
+  "contexto_mundialista": "Para el Mundial 2026, Los Ángeles será una de las ciudades anfitrionas clave, dada su capacidad de albergar a miles de fanáticos y sus avanzadas instalaciones deportivas. La ciudad goza de una infraestructura mundial que sostendrá eficazmente los eventos del torneo.",
+  "clima_general": "Durante el verano, el clima en Los Ángeles es cálido y seco, con temperaturas que oscilan entre los 20°C y 30°C, lo que permite disfrutar de sus diversas actividades al aire libre.",
+  "activa": true,
+  "imagen_principal": "/sedes/los_angeles.jpg"
+}

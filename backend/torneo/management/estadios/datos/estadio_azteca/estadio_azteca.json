@@ -1,0 +1,2152 @@
+{
+  "version": 1,
+  "scraped_at": "2026-05-28T13:39:00.575447+00:00",
+  "fuente": {
+    "sitio": "stadiumdb.com",
+    "indice": "https://stadiumdb.com/tournaments/world_cup/2026",
+    "torneo": "https://stadiumdb.com/tournaments/world_cup/2026/estadio_azteca",
+    "perfil": "https://stadiumdb.com/stadiums/mex/estadio_azteca"
+  },
+  "slug": "estadio_azteca",
+  "pais_imagenes_stadiumdb": "mex",
+  "indice": {
+    "nombre_torneo": "Mexico City Stadium",
+    "slug_torneo": "estadio_azteca",
+    "url_torneo": "https://stadiumdb.com/tournaments/world_cup/2026/estadio_azteca",
+    "ciudad": "Mexico City",
+    "pais_tabla": "",
+    "codigo_pais_iso": "mx",
+    "capacidad_torneo": 83000
+  },
+  "torneo": {
+    "url": "https://stadiumdb.com/tournaments/world_cup/2026/estadio_azteca",
+    "nombre_fifa": "Mexico City Stadium",
+    "nombre_real_hint": "",
+    "url_perfil": "https://stadiumdb.com/stadiums/mex/estadio_azteca",
+    "resumen_tabla": {
+      "tournament_capacity": "83 000",
+      "country": "Mexico",
+      "city": "Mexico City",
+      "clubs": "Club América"
+    },
+    "partidos_en_estadio": [
+      {
+        "fixture": "Mexico – South Africa",
+        "asistencia": "",
+        "fecha_local": "11 June 1:00 PM UTC−6",
+        "fase": "Group A (opening game)",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-mexico-vs-south-africa"
+      },
+      {
+        "fixture": "Uzbekistan – Colombia",
+        "asistencia": "",
+        "fecha_local": "17 June 8:00 PM UTC−6",
+        "fase": "Group K",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-colombia-vs-uzbekistan"
+      },
+      {
+        "fixture": "Czech Republic – Mexico",
+        "asistencia": "",
+        "fecha_local": "24 June 7:00 PM UTC−6",
+        "fase": "Group A",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-mexico-vs-to-be-defined"
+      },
+      {
+        "fixture": "1A – 3C/E/F/H/I",
+        "asistencia": "",
+        "fecha_local": "30 June 7:00 PM UTC−6",
+        "fase": "Round of 32",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-round-of-32-mexico-city-30-06"
+      },
+      {
+        "fixture": "–",
+        "asistencia": "",
+        "fecha_local": "5 July 6:00 PM UTC−6",
+        "fase": "Round of 16",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-round-of-16-mexico-city-05-07"
+      }
+    ],
+    "introduccion": [],
+    "secciones": [
+      {
+        "titulo": "What matches will take place at Mexico City Stadium during the 2026 World Cup?",
+        "parrafos": [],
+        "bloque_h2": "Mexico City Stadium – tournament stadium description"
+      },
+      {
+        "titulo": "What will Estadio Azteca be called during the 2026 World Cup?",
+        "parrafos": [
+          "During the 2026 FIFA World Cup, the venue will be referred to as Mexico City Stadium. Its traditional name, Estadio Azteca, pays tribute to the Aztec heritage of Mexico City. Recently, the stadium also acquired a title sponsor and is officially known (outside the World Cup) as Estadio Banorte."
+        ]
+      },
+      {
+        "titulo": "What changes will have to take place at Estadio Azteca before the 2026 World Cup?",
+        "parrafos": [
+          "Ahead of the 2026 FIFA World Cup, Estadio Azteca in Mexico will undergo significant upgrades. Renovations will include the restoration of the stadium's facade and the installation of LED lighting. The interior of the venue will also be changed: new changing rooms under the boxes and a tunnel for the players will be created. High-resolution LED screens will be installed throughout the stadium, and the seats in the stands will be replaced. The redevelopment of Estadio Azteca will cost around 2 billion Mexican pesos (around €110 million).",
+          "Before the start of the championships, all stadiums will have to undergo tests to show whether they meet FIFA's detailed requirements for such a major event. Changes made to the venues as a result may include upgrades to the pitch surface, seating enhancements, improved accessibility and updates to stadium technology and security systems to ensure the arenas meet FIFA's international standards."
+        ]
+      },
+      {
+        "titulo": "How will Estadio Azteca be used for the 2026 World Cup?",
+        "parrafos": [
+          "Estadio Azteca in Mexico City, will host five matches during the 2026 FIFA World Cup. The plan is to play three group stage matches, including two Mexico matches, which will take place on June 11, 17, and 24, and one round of 32 match scheduled for June 30 and a round of 16 match scheduled for July 5."
+        ]
+      },
+      {
+        "titulo": "What hours will the 2026 World Cup games at Estadio Azteca be broadcast?",
+        "parrafos": [
+          "The 2026 World Cup matches at Estadio Azteca in Mexico City are likely to be played at 12:00, 15:00, 18:00 and 21:00 local time (Central Time). Converting these times to UK time (BST), the matches will be available for viewing at 18:00 and 21:00 and 00:00 and 03:00 the following day, respectively. In Australia (AEST), they will be available for viewing at 03:00, 06:00, 09:00 and 12:00 the following day. So fans in the UK will be able to watch the matches in the evening, and at night the following day. Fans in Australia will watch the matches at night, in the morning and early afternoon the following day."
+        ]
+      },
+      {
+        "titulo": "Where is Estadio Azteca, the 2026 World Cup stadium, located?",
+        "parrafos": [
+          "Estadio Azteca is located in the southern part of Mexico City, in the district of Coyoacán, which is one of the 16 administrative districts of the country's capital, Mexico City. The district is known for its rich history and culture, historical monuments and green spaces. The surroundings of the Estadio Azteca stadium include not only urban areas, but also surrounding parks, plazas and urban infrastructure. The region of Mexico where the stadium is located is one of the most densely populated areas in the country, as well as in the whole world."
+        ]
+      },
+      {
+        "titulo": "What are the characteristics of Estadio Azteca, the 2026 World Cup stadium?",
+        "parrafos": [
+          "Construction in the suburban district of Santa Ursula began in August 1962, but the roof was not ready until the second half of 1967. Mexico's national stadium, although it does not have a long history, is one of the most important arenas in world sport. Two World Cups (1970, 1986) and their finals have been held here, as well as many other tournaments: the Olympic Games (1968), the Pan-American Games (1975), the FIFA Confederations Cup (1999).",
+          "This website is not affiliated with or endorsed by the tournament organizers or FIFA. Tickets are sold through our ticket marketplace which feeds from integrations with ticket aggregators",
+          "You can learn more about Estadio Azteca from the presentation of this stadium on our site"
+        ]
+      }
+    ]
+  },
+  "perfil": {
+    "url": "https://stadiumdb.com/stadiums/mex/estadio_azteca",
+    "nombre": "Estadio Banorte (Estadio Azteca)",
+    "resumen_tabla": {
+      "capacity": "87 000",
+      "country": "Mexico",
+      "city": "Mexico City",
+      "clubs": "Club América",
+      "other_names": "Estadio Guillermo Cañedo",
+      "nicknames": "Coloso de Santa Úrsula",
+      "inauguration": "29/05/1966",
+      "construction": "08/1962 – 1967",
+      "renovations": "2024–2026",
+      "record_attendance": "132,274 (Julio César Chávez – Greg Haugen, boxing, 20/02/1993)",
+      "design": "Pedro Ramírez Vázquez, Rafael Mijares Alcérreca",
+      "address": "Calzada de Tlalpan 3465, Santa Úrsula Coapa, Coyoacán, 04650 Ciudad de México"
+    },
+    "secciones": [
+      {
+        "titulo": "What is Estadio Azteca like in a nutshell?",
+        "parrafos": [
+          "Estadio Azteca is the largest and most important stadium in Mexico, de facto serving as the national stadium, although it is in private hands. The stadium was inaugurated in 1966 and has not changed significantly since its creation. During its construction, mammoth remains were encountered, and after its opening it was able to survive earthquakes and had a hand in popularizing the so-called “Mexican wave”.",
+          "The stadium once had a capacity of over 100,000 spectators; today it holds around 87,000, which still places it among the largest football stadiums in the world. Thanks to its high capacity, Estadio Azteca has frequently hosted record-breaking attendances across various sporting events.",
+          "Although a number of clubs have played host at Estadio Azteca, the only permanent host from the very beginning until today is Club América. In addition, the Mexican national team also plays here regularly. The facility has had the opportunity to host an extraordinary number of major international events, which has given it global recognition and makes it one of the most famous stadiums in the world.",
+          "Its greatest fame came with the two World Cups held in Mexico in 1970 and 1986, with the Estadio Azteca hosting, among others, the opening matches and finals. The World Cup was won here by Pelé and Maradona, two football players considered among the greatest of their time. In particular, Diego Maradona's exploits at the packed Estadio Azteca and his “Hand of God” and “Goal of the Century” have gone down in the annals of football history.",
+          "In 2026, the World Cup will be hosted by Mexico, the United States and Canada. The Estadio Azteca will host the World Cup matches for the third time, although this time the grand final is to be held elsewhere.",
+          "In 2025, one of Mexico's largest banks, Banorte, became the stadium's title sponsor, and the facility was given the commercial name Estadio Banorte."
+        ],
+        "bloque_h2": "Estadio Banorte –\n\t\t\tstadium description"
+      },
+      {
+        "titulo": "How did the Estadio Azteca come to be?",
+        "parrafos": [
+          "In 1956, Mexico hosted the Pan-American football championship. The tournament's matches were played in the country's largest stadium, the Estadio Olímpico Universitario , but even so, tickets were in short supply for many fans, and it was decided to broadcast the matches on television.",
+          "The success of the competition caught the attention of Emilio Azcárraga Milmo, son of Emilio Azcárraga Vidaurreta, owner of the Telesistema Mexicano (later Televisa) television network. Azcárraga saw the potential in football and decided to invest in it, and in 1959 he became the owner of Club América, the most popular football club in the Mexican capital.",
+          "In early 1961 Azcárraga recruited Guillermo Cañedo de la Bárcena as president of Club América (since 1960 he also served as president of the Mexican Football Federation). Under Cañedo's influence, Azcárraga decided to build a new stadium for Club América (which until then had played at Estadio Olímpico Universitario).",
+          "The new stadium was to become one of the largest in the world and, in the process, was also to help Mexico receive the hosting of the World Cup. Making such a huge investment, however, required partners, so Azcárraga joined forces with the owners of the Atlante and Necaxa clubs, which were to become co-hosts of the new venue.",
+          "The company Fútbol del Distrito Federal, S.A de C.V. was thus created to handle the investment. Azcárraga became its president.",
+          "An architectural competition was held to build the stadium. Three bids were submitted, by architects Pedro Ramírez Vázquez (together with Rafael Mijares Alcérreca), Félix Candela and Enrique de la Mora.",
+          "Enrique de la Mora's design was rejected earliest, and the winning concept was that of Pedro Ramírez Vázquez, whose main advantage over Félix Candela's vision was the lack of supports to hold up the roof from the inside. The jury's decision was announced on July 3, 1961.",
+          "In the original version of the design, the stadium was to be more rectangular, with stands stretching parallel along the end lines of the pitch and rounded only at the corners. Later, however, it was decided to go for a more oval, contoured variant, intended to provide the best possible view from every seat in the stadium.",
+          "The selection of the site for the stadium was also an important consideration. Of the many locations within the capital's metropolitan area, the choice fell on a plot of land located in Santa Úrsula, 16 kilometers south of the city center.",
+          "The plot had the advantage of a low price and relatively good transport links to the center. As it later turned out, it also had numerous disadvantages, such as high groundwater levels and rocky ground that was a remnant of the Xitle volcano eruption.",
+          "The landowner kept a section of the plot for himself, which later turned out to be very important, as the main esplanade in front of the stadium was to be located there. When it was realized that the area would be in great demand, efforts were made to buy it, but the owner was aware of its commercial potential and refused to sell.",
+          "At that time, the authorities, headed by Federal District Department Regent (de facto mayor of Mexico City) Ernesto P. Uruchurtu, stepped in and expropriated the land, as well as evicted the more than 3,000 people living there and demolished existing buildings. The controversial decision to expropriate and evict led to protests that later influenced Uruchurtu to resign from his position.",
+          "The name of the planned stadium was decided through a nationwide competition organized by the Mexican postal service. Suggestions were sent by letter, and the name that fell most often was to become the name of the stadium.",
+          "Thus, the name Estadio Azteca was adopted, referring to Mexico's Aztec heritage. The first person who sent in a proposal with this name received the right to use two seats in the stadium free of charge for 99 years.",
+          "In January 1997, Guillermo Cañedo de la Bárcena, longtime president of Club América and the Mexican Football Federation, as well as a prominent FIFA official who was instrumental in the creation of Estadio Azteca, died. Soon after Cañedo's death, the stadium's owner, Grupo Televisa, decided to name the facility after him (Estadio Guillermo Cañedo).",
+          "Despite Cañedo's undoubted merits, the name caught on poorly, with Estadio Azteca still in common use, so Grupo Televisa soon reversed its decision to give the stadium a patron.",
+          "The stadium is also colloquially known as Coloso de Santa Úrsula (Colossus of Santa Úrsula), in reference to its monumental size and the name of the neighborhood in which it is located.",
+          "On March 14, 2025, a partnership was announced with Banorte, one of Mexico's largest banks. In exchange for a 12-year loan of 2.1 billion pesos, which secured financing for the stadium's redevelopment ahead of the 2026 World Cup, Banorte became the title sponsor of the facility, which was renamed Estadio Banorte."
+        ]
+      },
+      {
+        "titulo": "When was the Estadio Azteca built?",
+        "parrafos": [
+          "Construction of the Estadio Azteca was initiated in August 1962, and work began by blasting away the rocky ground that was created by the eruption of the Xitle volcano, probably around the 3rd century AD. Initial plans called for the work to be completed in November 1964, with an expected cost of less than 100 million pesos.",
+          "However, construction encountered difficulties, one of which was the high groundwater level, which prevented the digging of a basin as deep as was planned. As a result, a larger portion of the stands than anticipated had to be built using an above-ground, reinforced concrete structure, which raised the cost significantly.",
+          "Another problem was the issue of ownership of the land near the stadium where the main esplanade was to be located. The land was obtained only through forcible expropriation and eviction of residents. The design of the stadium was also changed during the project, giving it a more oval shape, which posed a greater challenge for architects and builders.",
+          "The cost of the investment eventually totaled more than 200 million pesos. A large part of this amount was covered by the sale of private boxes, which the owners bought out for a period of 99 years. During the construction of the stadium, probably 12 workers have died. Mammoth remains were also encountered during the work.",
+          "The grand opening of the new stadium took place on May 29, 1966. For the inauguration, Club América played a friendly against Italy's Torino FC, which ended in a 2–2 draw. Guests at the ceremony included Mexican President Gustavo Díaz Ordaz, FIFA President Stanley Rous and the presidents of the three resident clubs (Club América, Atlante and Necaxa).",
+          "The country's president decided to arrive at the ceremony by car, making him more than an hour late, which delayed the entire inauguration. When he finally arrived at the stadium, he was whistled at by an impatient crowd.",
+          "Over the next few days, a series of consecutive inaugural friendly matches were played with host clubs and invited teams from Europe (Torino FC and Valencia CF). On July 17, 1966, the stadium hosted its first major sporting event: the Copa México final (Club León Club – Deportivo Guadalajara 2–1).",
+          "At the time of its opening, the stadium did not have a roof. It still took just over a year to build it.",
+          "The stadium underwent its first major modernization before the 1986 World Cup. At that time, the facility was adapted to FIFA requirements, the number of spectator seats was increased and new VIP boxes and seats for journalists were added.",
+          "Prior to the visit of Pope John Paul II in 1999, two video screens were installed in the stadium, which at the time were the largest in the world. In 2015, the screens were replaced with new ones, featuring LED technology.",
+          "In the 21st century, the stadium underwent a series of upgrades, which included renovating the locker rooms, installing new seats, increasing the number of boxes, improving the lighting and replacing the sound system. In 2016, the stadium's capacity was reduced well below 100,000 spectators, to around 83,000.",
+          "Following the conclusion of the Clausura tournament in May 2024, renovation works began as part of preparations for the 2026 World Cup. The project lasted nearly two years and was completed in March 2026. During this period, the stadium remained closed to the public. It was the most extensive renovation Estadio Azteca has undergone to date.",
+          "The works included, among other things, a reorganisation of parts of the luxury suites, the reconstruction of sections of the lower tiers, and an increase in capacity to around 87,000 seats. The stadium’s aesthetics were also significantly improved through the installation of new seating, the refurbishment of reinforced concrete structural elements, and the addition of LED perimeter boards as well as dynamic event lighting.",
+          "Despite these modifications, Estadio Azteca has largely retained its original form since its construction and continues to preserve its historic appearance."
+        ]
+      },
+      {
+        "titulo": "What kind of events are taking place at Estadio Azteca?",
+        "parrafos": [
+          "As the largest stadium in Mexico, Estadio Azteca naturally attracts a number of major events, not only sports, but also cultural or religious ones. Some of the most important events that have taken place at the stadium include the football World Cup, which was held here twice, in 1970 and 1986.",
+          "One of the main goals of Emilio Azcárraga and Guillermo Cañedo, the prime initiators of the construction of Estadio Azteca, was to bring the football World Cup to Mexico.",
+          "On October 8, 1964, at the 34th FIFA Congress in Tokyo, Mexico was chosen to host the 1970 World Cup, beating its main rival, Argentina. FIFA officials were impressed by the model of the new Estadio Azteca that Cañedo presented during the congress. The Estadio Azteca was the most important venue of the event, hosting the opening match and the final, among others.",
+          "Even before the 1970 World Cup took place, another huge sporting event took place in Mexico: the 1968 Olympic Games. At that time, part of the games (including the final) of the Olympic football tournament were played at Estadio Azteca.",
+          "The 1986 World Cup was originally to be hosted by Colombia, but in 1982 the country withdrew from staging the tournament because it was unable to meet the requirements for an organizer. In this situation, on May 20, 1983, Mexico was announced as the new host, becoming the first country to host the World Cup for a second time, and in relatively short order.",
+          "The main venue for the tournament was again the monumental Estadio Azteca. It is the first and so far only stadium in the world where the World Cup final has been played twice, taking into account the fact that the 1950 World Cup did not have a final, and the championship-deciding match, which took place at the Maracanã and is often referred to as the final, was de facto a last-leg group stage encounter.",
+          "On June 13, 2018, at the 68th FIFA Congress in Moscow, the joint candidacy of Mexico, the United States and Canada was selected to host the 2026 World Cup. One of the venues for this championship is to be the Estadio Azteca, for which this will be the third World Cup. Although the final is scheduled to be played elsewhere this time (at MetLife Stadium in the New York metropolitan area), Estadio Azteca is set to host the opening match for the third time.",
+          "In addition to the World Cup and the Olympic tournament, Estadio Azteca has hosted an extraordinary number of other major football competitions over the years, including the CONCACAF Championship (1977) and CONCACAF Gold Cup (1993, 2003), the Confederations Cup (1999), the Under-20 (1983) and Under-17 World Cup (2011), and the unofficial Women's World Cup (1971).",
+          "For most of the international football competitions whose matches were held at the Estadio Azteca, it was also the venue of the final.",
+          "In 1975, Estadio Azteca was the venue for the opening and closing ceremonies, as well as part of the football tournament matches at the VII Pan-American Games. It is interesting to note that in the final at the Estadio Azteca, in which the national teams of Mexico and Brazil played each other, there was a power failure during overtime and the match could not continue. The encounter was intended to be repeated four days later, but since the Brazilian national team had an earlier scheduled return, the gold medals were eventually awarded to both teams.",
+          "In June 1969, the national teams of El Salvador and Honduras played each other in a World Cup qualifier. Since Honduras won the first match and El Salvador was the winner of the second game, an additional match was played on a neutral ground to decide who would advance to the next round.",
+          "The game took place on June 27, 1969 at the Estadio Azteca and ended with El Salvador winning 3–2 (after extra time). These matches are considered one of the causes of the brief armed conflict between El Salvador and Honduras that occurred in July 1969 (the so-called “Football War”).",
+          "The stadium also serves the Mexican national team as the main venue where it usually plays its matches, making it the de facto national stadium. The national team achieved its greatest success at this facility, winning the Confederations Cup in 1999. El Tri also won the CONCACAF Championship (1977) and CONCACAF Gold Cup (1993, 2003) here.",
+          "At the 1986 World Cup, the Mexican national team won the Round of 16 match (2–0 against Bulgaria) at Estadio Azteca, the only time they ever qualified for the World Cup quarterfinals.",
+          "The stadium was initially hosted by three football clubs: Club América, whose owner was the main initiator of the construction of the facility, as well as Necaxa and Atlante clubs, which entered into a partnership with Club América.",
+          "Necaxa (from 1971 to 1982 as Atlético Español) left Estadio Azteca after moving to Aguascalientes in 2003. Atlante moved out as early as 1983, relocating to its former facility ( Estadio de la Ciudad de los Deportes ), although the club later still periodically returned to Estadio Azteca.",
+          "The facility was temporarily used by other clubs, such as Pumas UNAM and Cruz Azul. Estadio Azteca sometimes also serves Mexican teams to play matches in international competitions (even a team from distant Guadalajara used it for this purpose).",
+          "The only team that has continuously played its matches here since 1966 is Club América. It is one of the founding clubs of the Mexican league, as well as the most successful and one of the most popular football clubs in Mexico.",
+          "The facility has witnessed many important matches in club competitions, both at the national and international level. It has hosted the finals of domestic league and the Copa México, as well as matches for the Copa Interamericana in addition to the finals of the CONCACAF Champions Cup and Copa Libertadores, among others.",
+          "The Estadio Azteca occasionally hosts American football games featuring NFL teams. On October 2, 2005, the stadium hosted the first-ever NFL regular season game played outside the United States (San Francisco 49ers – Arizona Cardinals 14–31), which in addition set a regular season attendance record (103,467 spectators) – broken less than four years later, on September 20, 2009, on the occasion of the first NFL game at the new AT&T Stadium .",
+          "The game is considered a precursor to the later NFL International Series, a series of NFL games played outside the United States (some NFL International Series games also take place at Estadio Azteca).",
+          "Estadio Azteca has also been the scene of prestigious boxing galas. On February 20, 1993, it hosted a bout between Mexican Julio César Chávez and American Greg Haugen (won by Chávez by technical knockout in the 5th round), with the WBC Federation junior welterweight world title at stake.",
+          "The duel gathered 132,274 spectators in the stadium, which is a world record in attendance at a boxing gala, taking into account the events for which tickets were sold – a larger audience (135,132 spectators) was gathered only by the Tony Zale vs. Billy Pryor fight on August 16, 1941 in Milwaukee, for which admission was free.",
+          "Estadio Azteca also hosts a number of non-sporting events, whether cultural, political or religious.",
+          "The stadium has hosted many major concerts by well-known music artists. One of the first world stars to visit Estadio Azteca was Michael Jackson, who in a series of five spectacular concerts in October/November 1993, held as part of the Dangerous World Tour, gathered a total of an extraordinary 550,000 spectators.",
+          "This concert is considered a landmark, after which foreign stars began to come to Mexico with increasing frequency. Subsequently, Gloria Estefan, Luis Miguel, U2, Paul McCartney and Shakira, among others, performed at the Estadio Azteca, although none of the concerts ever again topped Michael Jackson's score in attendance.",
+          "Huge crowds also gathered at Estadio Azteca when Pope John Paul II celebrated Mass at the stadium on January 25, 1999. The facility has also hosted Jehovah's Witness meetings and other religious events. On November 30, 2014, the public funeral of popular comedian Chespirito attracted 40,000 people to the stadium.",
+          "As one of the largest football stadiums in the world, actively used for many prestigious competitions, Estadio Azteca has often recorded very high attendances, formerly exceeding even 100,000 spectators, which in many cases broke records of various competitions.",
+          "The stadium has achieved record numbers of spectators for matches of the Olympic football tournament, the Confederations Cup, the Under-17 World Cup, the CONCACAF Gold Cup, as well as the Copa Libertadores, Copa Sudamericana and the CONCACAF Champions Cup, among others.",
+          "The Estadio Azteca also recorded some of the highest attendances in the world for football World Cup matches, American football games and a boxing fight.",
+          "The very fact that Estadio Azteca is one of the largest football stadiums in the world, located in Mexico's capital, home to the national team and one of the country's most successful and popular clubs, Club América, makes the facility extremely important to Mexican football.",
+          "However, the stadium stands out above mediocrity, and its worldwide fame was created primarily by the two World Cups that were played in 1970 and 1986. The thrilling performances, the Mexican wave and the great heroes led by Pelé and Maradona, whose legends are linked to the history of the Estadio Azteca, have been in the memory of fans for a long time.",
+          "The 1970 World Cup was unquestionably triumphed by the Brazilian national team, which won every game at the tournament (as well as in the qualifiers preceding it). The Canarinhos with Pelé, Gérson, Carlos Alberto, Jairzinho, Rivellino or Tostão in the lineup is considered by some to be the best team of all time.",
+          "Brazil's legendary striker Pelé triumphed at this World Cup for the third time, making him the only footballer in history to do so (a feat somehow repeated later by another Brazilian, Mário Zagallo, although he won two titles as a player and one as a coach). One of the most frequently recalled images from these championships is the photo of Pelé rejoicing after winning the final at the Estadio Azteca.",
+          "Also of particular note during the 1970 World Cup was the Italy vs. West Germany semifinal match, played at the Estadio Azteca, which was later dubbed the “Match of the Century”.",
+          "The game started well for the Italians, who went into the lead as early as the 8th minute after a shot by Roberto Boninsegna. Despite a number of situations, Germany failed to equalize until the added time, when Karl-Heinz Schnellinger scored his only goal in the history of his national team appearances.",
+          "Franz Beckenbauer suffered a serious injury in the second half of the match, with his shoulder knocked out after one of the fouls. Since the Germans had already used up all the substitutions, he played on, and in the break before extra time the medics bandaged his shoulder. As many as five goals were scored in extra time, with the Italians ultimately winning 4–3.",
+          "Thanks to Colombia's withdrawal from hosting the 1986 World Cup, Mexico was given the opportunity to host the event for the second time in history and in relatively short order, and the Estadio Azteca was once again at the center of events, focusing the attention of the entire world.",
+          "The 1986 World Cup brought the popularization of a specific type of cheering, the “wave”, which appeared in Mexican stadiums, including the Estadio Azteca, as early as during the opening ceremony. Although this cheering originated earlier in the United States, it was the television broadcasts from Mexico that went around the world and popularized the wave, which is thus known in many countries as the “Mexican wave”.",
+          "The absolute star of the tournament was Diego Maradona, captain of the Argentine national team, which took the gold. The quarterfinal against England, which was a true display by Maradona, went down in history, although it was not without great controversy either.",
+          "There was a goalless draw until the break, but in the 51st minute Argentina came out on top. The goal was scored by Maradona, who preceded the English goalkeeper in the struggle for the top ball... playing with his hand. Angry Englishmen protested to the referee, but the latter did not see the hand and recognized the goal.",
+          "After the match Maradona stated that the goal was scored a little with the head and a little with the hand of God, hence the goal went down in history as “Hand of God”. It was only years later that the footballer admitted to scoring the goal with his hand, although he also justified the whole situation as a kind of revenge for the Falklands War.",
+          "While the first goal stirred up a lot of controversy, the second goal, scored four minutes later, was already a display of great mastery by the Argentine player. Maradona received the ball in his own half and, after freeing himself from the assistance of two Englishmen, headed toward the goal, passing more opponents on the way, including the goalkeeper, before heading the ball into the net.",
+          "Maradona's 68-meter rally became known as the “Goal of the Century” and is considered one of the most beautiful goals in football history. At the end of the match, Gary Lineker scored a contact goal, but the game eventually ended in a 2–1 victory for Argentina.",
+          "Although Maradona was a star before, the thrilling quarterfinal against England at the packed Estadio Azteca and Argentina's subsequent road to gold took the footballer's fame to a sky-high level and is part of the legend of the great player, who presented to the whole world at the time his unparalleled skills, but also distinguished himself with a bit of on-field cunning."
+        ]
+      },
+      {
+        "titulo": "What are the characteristics of Estadio Azteca?",
+        "parrafos": [
+          "Estadio Azteca is a football-specific facility. Its stands are divided into two tiers, which are punctuated by a strip of balconies with boxes. The stadium is partially dug into the ground: the pitch is 9.5 meters below ground level, and the lower tier of the auditorium rests against the slopes. The spectator seats are mostly covered by a canopy, with floodlights placed on the edge of the roof.",
+          "The stands of Estadio Azteca have an oval, gently contoured shape, ensuring comfort and optimal sightlines from every seat in the stadium. They are fitted with plastic seats (mostly red in the lower section and grey in the upper tier), while a moat separates the spectators from the pitch. Two large video screens are installed behind the goals. The stadium also provides designated seating for wheelchair users.",
+          "One of the seats in the Estadio Azteca stands is replaced by a sculpture of Ignacio Villanueva, better known as Nachito. The sculpture was the result of a competition held in 2001 to honor Club América's most dedicated fan. Nachito won after he presented the jury with a box full of match tickets from the past 10 years.",
+          "The stadium can be visited on guided tours, which are available seven days a week.",
+          "The stadium's capacity was initially 105,000 spectators, and later increased even more, reaching 115,000 at its peak, before the 1986 World Cup. It was gradually reduced thereafter, and the 2016 modernization, when the aisles were widened, fan comfort was increased and new VIP seats were added, reduced it well below the 100,000 level, to about 83,000 spectators. Ahead of the 2026 World Cup, the capacity was slightly increased to around 87,000 seats.",
+          "Even despite the capacity reduction, the stadium still ranks among the largest football stadiums in the world.",
+          "From the outside, the bare, reinforced concrete structure of the stands is visible, along with 66 slightly sloping columns that curve outward at the top. The stadium and its surroundings are enhanced by commemorative plaques and murals.",
+          "The facility by its appearance may resemble a volcano. More metaphorically, due to its monumentalism, it can also be seen as a new, modern Templo Mayor. However, the stadium, especially from the outside, has a rather austere, functional form.",
+          "Since Estadio Azteca is located in a seismically active area, its architects took care to minimize the effects of possible earthquakes. To this end, the stadium's stands are divided into four sections, between which, at the corners, there are narrow gaps in the reinforced concrete structure.",
+          "Estadio Azteca has so far already survived two major earthquakes unscathed, which occurred in 1985 and 2017.",
+          "On the main esplanade, in front of the east stand, there is a 25.8-meter tall steel sculpture “El Sol Rojo” (“The Red Sun”) by the famous American abstract artist Alexander Calder. It is one of a series of sculptures that were created to adorn the Olympic venues before the 1968 Games.",
+          "In front of the main esplanade is a station of the urban light rail. On the other side, behind the stadium's west stand are parking lots, of which there are more than 5,000 in the venue's surroundings. The stadium is located 16 kilometers south of the center of the Mexico City, in an area called Santa Úrsula, which is part of the Coyoacán district.",
+          "The stadium was built on the initiative of Emilio Azcárraga Milmo, later owner of the media company Televisa (then Telesistema Mexicano), hence the stadium is owned by Grupo Televisa. At the beginning of 2024, Grupo Ollamani was spun off from Grupo Televisa, whose charge included Estadio Azteca."
+        ]
+      }
+    ]
+  },
+  "imagenes": [
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca80.jpg",
+      "archivo": "imagenes/estadio_azteca80.jpg",
+      "fecha": "26.03.2026",
+      "atribucion": "© Selección Nacional de México",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x800px, 70 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca80m.jpg",
+      "archivo": "imagenes/estadio_azteca80m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca81.jpg",
+      "archivo": "imagenes/estadio_azteca81.jpg",
+      "fecha": "26.03.2026",
+      "atribucion": "© Selección Nacional de México",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x800px, 75 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca81m.jpg",
+      "archivo": "imagenes/estadio_azteca81m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca82.jpg",
+      "archivo": "imagenes/estadio_azteca82.jpg",
+      "fecha": "26.03.2026",
+      "atribucion": "© Selección Nacional de México",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x800px, 74 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca82m.jpg",
+      "archivo": "imagenes/estadio_azteca82m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca78.jpg",
+      "archivo": "imagenes/estadio_azteca78.jpg",
+      "fecha": "",
+      "atribucion": "2026 © Ciudad de Mexico",
+      "alt": "Estadio Banorte (Estadio Azteca): 862x1436px, 95 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca78m.jpg",
+      "archivo": "imagenes/estadio_azteca78m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca83.jpg",
+      "archivo": "imagenes/estadio_azteca83.jpg",
+      "fecha": "28.03.2026",
+      "atribucion": "© Grupo Ollamani",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1000px, 109 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca83m.jpg",
+      "archivo": "imagenes/estadio_azteca83m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca79.jpg",
+      "archivo": "imagenes/estadio_azteca79.jpg",
+      "fecha": "29.03.2026",
+      "atribucion": "© Secretaría de Turismo de la Ciudad de México",
+      "alt": "Estadio Banorte (Estadio Azteca): 810x1440px, 164 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca79m.jpg",
+      "archivo": "imagenes/estadio_azteca79m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca72.jpg",
+      "archivo": "imagenes/estadio_azteca72.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 268 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca72m.jpg",
+      "archivo": "imagenes/estadio_azteca72m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca73.jpg",
+      "archivo": "imagenes/estadio_azteca73.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 244 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca73m.jpg",
+      "archivo": "imagenes/estadio_azteca73m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca61.jpg",
+      "archivo": "imagenes/estadio_azteca61.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 213 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca61m.jpg",
+      "archivo": "imagenes/estadio_azteca61m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca77.jpg",
+      "archivo": "imagenes/estadio_azteca77.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 222 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca77m.jpg",
+      "archivo": "imagenes/estadio_azteca77m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca68.jpg",
+      "archivo": "imagenes/estadio_azteca68.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 218 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca68m.jpg",
+      "archivo": "imagenes/estadio_azteca68m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca67.jpg",
+      "archivo": "imagenes/estadio_azteca67.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 177 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca67m.jpg",
+      "archivo": "imagenes/estadio_azteca67m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca75.jpg",
+      "archivo": "imagenes/estadio_azteca75.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 233 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca75m.jpg",
+      "archivo": "imagenes/estadio_azteca75m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca76.jpg",
+      "archivo": "imagenes/estadio_azteca76.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 265 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca76m.jpg",
+      "archivo": "imagenes/estadio_azteca76m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca71.jpg",
+      "archivo": "imagenes/estadio_azteca71.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 244 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca71m.jpg",
+      "archivo": "imagenes/estadio_azteca71m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca58.jpg",
+      "archivo": "imagenes/estadio_azteca58.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 155 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca58m.jpg",
+      "archivo": "imagenes/estadio_azteca58m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca59.jpg",
+      "archivo": "imagenes/estadio_azteca59.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 163 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca59m.jpg",
+      "archivo": "imagenes/estadio_azteca59m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca65.jpg",
+      "archivo": "imagenes/estadio_azteca65.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 155 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca65m.jpg",
+      "archivo": "imagenes/estadio_azteca65m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca66.jpg",
+      "archivo": "imagenes/estadio_azteca66.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 173 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca66m.jpg",
+      "archivo": "imagenes/estadio_azteca66m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca60.jpg",
+      "archivo": "imagenes/estadio_azteca60.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 185 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca60m.jpg",
+      "archivo": "imagenes/estadio_azteca60m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca63.jpg",
+      "archivo": "imagenes/estadio_azteca63.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 236 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca63m.jpg",
+      "archivo": "imagenes/estadio_azteca63m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca62.jpg",
+      "archivo": "imagenes/estadio_azteca62.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 246 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca62m.jpg",
+      "archivo": "imagenes/estadio_azteca62m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca69.jpg",
+      "archivo": "imagenes/estadio_azteca69.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 229 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca69m.jpg",
+      "archivo": "imagenes/estadio_azteca69m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca70.jpg",
+      "archivo": "imagenes/estadio_azteca70.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 253 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca70m.jpg",
+      "archivo": "imagenes/estadio_azteca70m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca55.jpg",
+      "archivo": "imagenes/estadio_azteca55.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 237 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca55m.jpg",
+      "archivo": "imagenes/estadio_azteca55m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca54.jpg",
+      "archivo": "imagenes/estadio_azteca54.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 203 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca54m.jpg",
+      "archivo": "imagenes/estadio_azteca54m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca53.jpg",
+      "archivo": "imagenes/estadio_azteca53.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 195 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca53m.jpg",
+      "archivo": "imagenes/estadio_azteca53m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca74.jpg",
+      "archivo": "imagenes/estadio_azteca74.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 159 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca74m.jpg",
+      "archivo": "imagenes/estadio_azteca74m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca56.jpg",
+      "archivo": "imagenes/estadio_azteca56.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 165 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca56m.jpg",
+      "archivo": "imagenes/estadio_azteca56m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca57.jpg",
+      "archivo": "imagenes/estadio_azteca57.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 164 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca57m.jpg",
+      "archivo": "imagenes/estadio_azteca57m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca64.jpg",
+      "archivo": "imagenes/estadio_azteca64.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 127 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca64m.jpg",
+      "archivo": "imagenes/estadio_azteca64m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca52.jpg",
+      "archivo": "imagenes/estadio_azteca52.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 151 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca52m.jpg",
+      "archivo": "imagenes/estadio_azteca52m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca51.jpg",
+      "archivo": "imagenes/estadio_azteca51.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 161 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca51m.jpg",
+      "archivo": "imagenes/estadio_azteca51m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca04.jpg",
+      "archivo": "imagenes/estadio_azteca04.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 683x1024px, 109 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca04m.jpg",
+      "archivo": "imagenes/estadio_azteca04m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca05.jpg",
+      "archivo": "imagenes/estadio_azteca05.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 678x1024px, 118 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca05m.jpg",
+      "archivo": "imagenes/estadio_azteca05m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca06.jpg",
+      "archivo": "imagenes/estadio_azteca06.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 678x1024px, 151 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca06m.jpg",
+      "archivo": "imagenes/estadio_azteca06m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca07.jpg",
+      "archivo": "imagenes/estadio_azteca07.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 678x1024px, 115 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca07m.jpg",
+      "archivo": "imagenes/estadio_azteca07m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca08.jpg",
+      "archivo": "imagenes/estadio_azteca08.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 678x1024px, 105 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca08m.jpg",
+      "archivo": "imagenes/estadio_azteca08m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca09.jpg",
+      "archivo": "imagenes/estadio_azteca09.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 1200x1600px, 239 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca09m.jpg",
+      "archivo": "imagenes/estadio_azteca09m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca21.jpg",
+      "archivo": "imagenes/estadio_azteca21.jpg",
+      "fecha": "13.02.2018",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "Estadio Banorte (Estadio Azteca): 600x1066px, 88 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca21m.jpg",
+      "archivo": "imagenes/estadio_azteca21m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca22.jpg",
+      "archivo": "imagenes/estadio_azteca22.jpg",
+      "fecha": "13.02.2018",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "Estadio Banorte (Estadio Azteca): 600x1066px, 89 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca22m.jpg",
+      "archivo": "imagenes/estadio_azteca22m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca23.jpg",
+      "archivo": "imagenes/estadio_azteca23.jpg",
+      "fecha": "13.02.2018",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "Estadio Banorte (Estadio Azteca): 600x1066px, 83 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca23m.jpg",
+      "archivo": "imagenes/estadio_azteca23m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca10.jpg",
+      "archivo": "imagenes/estadio_azteca10.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 678x1024px, 195 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca10m.jpg",
+      "archivo": "imagenes/estadio_azteca10m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca11.jpg",
+      "archivo": "imagenes/estadio_azteca11.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 678x1024px, 150 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca11m.jpg",
+      "archivo": "imagenes/estadio_azteca11m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca12.jpg",
+      "archivo": "imagenes/estadio_azteca12.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 683x1024px, 236 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca12m.jpg",
+      "archivo": "imagenes/estadio_azteca12m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca13.jpg",
+      "archivo": "imagenes/estadio_azteca13.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 678x1024px, 220 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca13m.jpg",
+      "archivo": "imagenes/estadio_azteca13m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca14.jpg",
+      "archivo": "imagenes/estadio_azteca14.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 683x1024px, 222 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca14m.jpg",
+      "archivo": "imagenes/estadio_azteca14m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca15.jpg",
+      "archivo": "imagenes/estadio_azteca15.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 678x1024px, 199 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca15m.jpg",
+      "archivo": "imagenes/estadio_azteca15m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca16.jpg",
+      "archivo": "imagenes/estadio_azteca16.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 678x1024px, 256 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca16m.jpg",
+      "archivo": "imagenes/estadio_azteca16m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca17.jpg",
+      "archivo": "imagenes/estadio_azteca17.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 683x1024px, 224 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca17m.jpg",
+      "archivo": "imagenes/estadio_azteca17m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca18.jpg",
+      "archivo": "imagenes/estadio_azteca18.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 678x1024px, 197 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca18m.jpg",
+      "archivo": "imagenes/estadio_azteca18m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca25.jpg",
+      "archivo": "imagenes/estadio_azteca25.jpg",
+      "fecha": "13.02.2018",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "Estadio Banorte (Estadio Azteca): 600x1066px, 125 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca25m.jpg",
+      "archivo": "imagenes/estadio_azteca25m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca26.jpg",
+      "archivo": "imagenes/estadio_azteca26.jpg",
+      "fecha": "13.02.2018",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "Estadio Banorte (Estadio Azteca): 600x1066px, 140 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca26m.jpg",
+      "archivo": "imagenes/estadio_azteca26m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca28.jpg",
+      "archivo": "imagenes/estadio_azteca28.jpg",
+      "fecha": "13.02.2018",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "Estadio Banorte (Estadio Azteca): 600x1066px, 150 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca28m.jpg",
+      "archivo": "imagenes/estadio_azteca28m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca24.jpg",
+      "archivo": "imagenes/estadio_azteca24.jpg",
+      "fecha": "13.02.2018",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "Estadio Banorte (Estadio Azteca): 600x1066px, 168 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca24m.jpg",
+      "archivo": "imagenes/estadio_azteca24m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca27.jpg",
+      "archivo": "imagenes/estadio_azteca27.jpg",
+      "fecha": "13.02.2018",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "Estadio Banorte (Estadio Azteca): 600x1066px, 148 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca27m.jpg",
+      "archivo": "imagenes/estadio_azteca27m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca29.jpg",
+      "archivo": "imagenes/estadio_azteca29.jpg",
+      "fecha": "13.02.2018",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "Estadio Banorte (Estadio Azteca): 600x1066px, 143 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca29m.jpg",
+      "archivo": "imagenes/estadio_azteca29m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca19.jpg",
+      "archivo": "imagenes/estadio_azteca19.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 741x2000px, 299 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca19m.jpg",
+      "archivo": "imagenes/estadio_azteca19m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca20.jpg",
+      "archivo": "imagenes/estadio_azteca20.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 703x2000px, 318 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca20m.jpg",
+      "archivo": "imagenes/estadio_azteca20m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca80.jpg",
+      "archivo": "imagenes/estadio_azteca80.jpg",
+      "fecha": "26.03.2026",
+      "atribucion": "© Selección Nacional de México",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x800px, 70 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca80m.jpg",
+      "archivo": "imagenes/estadio_azteca80m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca81.jpg",
+      "archivo": "imagenes/estadio_azteca81.jpg",
+      "fecha": "26.03.2026",
+      "atribucion": "© Selección Nacional de México",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x800px, 75 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca81m.jpg",
+      "archivo": "imagenes/estadio_azteca81m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca82.jpg",
+      "archivo": "imagenes/estadio_azteca82.jpg",
+      "fecha": "26.03.2026",
+      "atribucion": "© Selección Nacional de México",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x800px, 74 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca82m.jpg",
+      "archivo": "imagenes/estadio_azteca82m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca78.jpg",
+      "archivo": "imagenes/estadio_azteca78.jpg",
+      "fecha": "",
+      "atribucion": "2026 © Ciudad de Mexico",
+      "alt": "Estadio Banorte (Estadio Azteca): 862x1436px, 95 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca78m.jpg",
+      "archivo": "imagenes/estadio_azteca78m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca83.jpg",
+      "archivo": "imagenes/estadio_azteca83.jpg",
+      "fecha": "28.03.2026",
+      "atribucion": "© Grupo Ollamani",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1000px, 109 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca83m.jpg",
+      "archivo": "imagenes/estadio_azteca83m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca79.jpg",
+      "archivo": "imagenes/estadio_azteca79.jpg",
+      "fecha": "29.03.2026",
+      "atribucion": "© Secretaría de Turismo de la Ciudad de México",
+      "alt": "Estadio Banorte (Estadio Azteca): 810x1440px, 164 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca79m.jpg",
+      "archivo": "imagenes/estadio_azteca79m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca72.jpg",
+      "archivo": "imagenes/estadio_azteca72.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 268 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca72m.jpg",
+      "archivo": "imagenes/estadio_azteca72m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca73.jpg",
+      "archivo": "imagenes/estadio_azteca73.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 244 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca73m.jpg",
+      "archivo": "imagenes/estadio_azteca73m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca61.jpg",
+      "archivo": "imagenes/estadio_azteca61.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 213 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca61m.jpg",
+      "archivo": "imagenes/estadio_azteca61m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca77.jpg",
+      "archivo": "imagenes/estadio_azteca77.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 222 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca77m.jpg",
+      "archivo": "imagenes/estadio_azteca77m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca68.jpg",
+      "archivo": "imagenes/estadio_azteca68.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 218 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca68m.jpg",
+      "archivo": "imagenes/estadio_azteca68m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca67.jpg",
+      "archivo": "imagenes/estadio_azteca67.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 177 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca67m.jpg",
+      "archivo": "imagenes/estadio_azteca67m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca75.jpg",
+      "archivo": "imagenes/estadio_azteca75.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 233 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca75m.jpg",
+      "archivo": "imagenes/estadio_azteca75m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca76.jpg",
+      "archivo": "imagenes/estadio_azteca76.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 265 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca76m.jpg",
+      "archivo": "imagenes/estadio_azteca76m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca71.jpg",
+      "archivo": "imagenes/estadio_azteca71.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 244 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca71m.jpg",
+      "archivo": "imagenes/estadio_azteca71m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca58.jpg",
+      "archivo": "imagenes/estadio_azteca58.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 155 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca58m.jpg",
+      "archivo": "imagenes/estadio_azteca58m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca59.jpg",
+      "archivo": "imagenes/estadio_azteca59.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 163 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca59m.jpg",
+      "archivo": "imagenes/estadio_azteca59m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca65.jpg",
+      "archivo": "imagenes/estadio_azteca65.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 155 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca65m.jpg",
+      "archivo": "imagenes/estadio_azteca65m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca66.jpg",
+      "archivo": "imagenes/estadio_azteca66.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 173 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca66m.jpg",
+      "archivo": "imagenes/estadio_azteca66m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca60.jpg",
+      "archivo": "imagenes/estadio_azteca60.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 185 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca60m.jpg",
+      "archivo": "imagenes/estadio_azteca60m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca63.jpg",
+      "archivo": "imagenes/estadio_azteca63.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 236 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca63m.jpg",
+      "archivo": "imagenes/estadio_azteca63m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca62.jpg",
+      "archivo": "imagenes/estadio_azteca62.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 246 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca62m.jpg",
+      "archivo": "imagenes/estadio_azteca62m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca69.jpg",
+      "archivo": "imagenes/estadio_azteca69.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 229 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca69m.jpg",
+      "archivo": "imagenes/estadio_azteca69m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca70.jpg",
+      "archivo": "imagenes/estadio_azteca70.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 253 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca70m.jpg",
+      "archivo": "imagenes/estadio_azteca70m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca55.jpg",
+      "archivo": "imagenes/estadio_azteca55.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 237 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca55m.jpg",
+      "archivo": "imagenes/estadio_azteca55m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca54.jpg",
+      "archivo": "imagenes/estadio_azteca54.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 203 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca54m.jpg",
+      "archivo": "imagenes/estadio_azteca54m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca53.jpg",
+      "archivo": "imagenes/estadio_azteca53.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 195 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca53m.jpg",
+      "archivo": "imagenes/estadio_azteca53m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca74.jpg",
+      "archivo": "imagenes/estadio_azteca74.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 159 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca74m.jpg",
+      "archivo": "imagenes/estadio_azteca74m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca56.jpg",
+      "archivo": "imagenes/estadio_azteca56.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 165 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca56m.jpg",
+      "archivo": "imagenes/estadio_azteca56m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca57.jpg",
+      "archivo": "imagenes/estadio_azteca57.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 164 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca57m.jpg",
+      "archivo": "imagenes/estadio_azteca57m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca64.jpg",
+      "archivo": "imagenes/estadio_azteca64.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 127 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca64m.jpg",
+      "archivo": "imagenes/estadio_azteca64m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca52.jpg",
+      "archivo": "imagenes/estadio_azteca52.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 151 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca52m.jpg",
+      "archivo": "imagenes/estadio_azteca52m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca51.jpg",
+      "archivo": "imagenes/estadio_azteca51.jpg",
+      "fecha": "08.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Banorte (Estadio Azteca): 1000x1778px, 161 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca51m.jpg",
+      "archivo": "imagenes/estadio_azteca51m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca04.jpg",
+      "archivo": "imagenes/estadio_azteca04.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 683x1024px, 109 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca04m.jpg",
+      "archivo": "imagenes/estadio_azteca04m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca05.jpg",
+      "archivo": "imagenes/estadio_azteca05.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 678x1024px, 118 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca05m.jpg",
+      "archivo": "imagenes/estadio_azteca05m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca06.jpg",
+      "archivo": "imagenes/estadio_azteca06.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 678x1024px, 151 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca06m.jpg",
+      "archivo": "imagenes/estadio_azteca06m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca07.jpg",
+      "archivo": "imagenes/estadio_azteca07.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 678x1024px, 115 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca07m.jpg",
+      "archivo": "imagenes/estadio_azteca07m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca08.jpg",
+      "archivo": "imagenes/estadio_azteca08.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 678x1024px, 105 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca08m.jpg",
+      "archivo": "imagenes/estadio_azteca08m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca09.jpg",
+      "archivo": "imagenes/estadio_azteca09.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 1200x1600px, 239 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca09m.jpg",
+      "archivo": "imagenes/estadio_azteca09m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca21.jpg",
+      "archivo": "imagenes/estadio_azteca21.jpg",
+      "fecha": "13.02.2018",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "Estadio Banorte (Estadio Azteca): 600x1066px, 88 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca21m.jpg",
+      "archivo": "imagenes/estadio_azteca21m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca22.jpg",
+      "archivo": "imagenes/estadio_azteca22.jpg",
+      "fecha": "13.02.2018",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "Estadio Banorte (Estadio Azteca): 600x1066px, 89 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca22m.jpg",
+      "archivo": "imagenes/estadio_azteca22m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca23.jpg",
+      "archivo": "imagenes/estadio_azteca23.jpg",
+      "fecha": "13.02.2018",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "Estadio Banorte (Estadio Azteca): 600x1066px, 83 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca23m.jpg",
+      "archivo": "imagenes/estadio_azteca23m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca10.jpg",
+      "archivo": "imagenes/estadio_azteca10.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 678x1024px, 195 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca10m.jpg",
+      "archivo": "imagenes/estadio_azteca10m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca11.jpg",
+      "archivo": "imagenes/estadio_azteca11.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 678x1024px, 150 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca11m.jpg",
+      "archivo": "imagenes/estadio_azteca11m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca12.jpg",
+      "archivo": "imagenes/estadio_azteca12.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 683x1024px, 236 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca12m.jpg",
+      "archivo": "imagenes/estadio_azteca12m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca13.jpg",
+      "archivo": "imagenes/estadio_azteca13.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 678x1024px, 220 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca13m.jpg",
+      "archivo": "imagenes/estadio_azteca13m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca14.jpg",
+      "archivo": "imagenes/estadio_azteca14.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 683x1024px, 222 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca14m.jpg",
+      "archivo": "imagenes/estadio_azteca14m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca15.jpg",
+      "archivo": "imagenes/estadio_azteca15.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 678x1024px, 199 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca15m.jpg",
+      "archivo": "imagenes/estadio_azteca15m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca16.jpg",
+      "archivo": "imagenes/estadio_azteca16.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 678x1024px, 256 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca16m.jpg",
+      "archivo": "imagenes/estadio_azteca16m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca17.jpg",
+      "archivo": "imagenes/estadio_azteca17.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 683x1024px, 224 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca17m.jpg",
+      "archivo": "imagenes/estadio_azteca17m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca18.jpg",
+      "archivo": "imagenes/estadio_azteca18.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 678x1024px, 197 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca18m.jpg",
+      "archivo": "imagenes/estadio_azteca18m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca25.jpg",
+      "archivo": "imagenes/estadio_azteca25.jpg",
+      "fecha": "13.02.2018",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "Estadio Banorte (Estadio Azteca): 600x1066px, 125 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca25m.jpg",
+      "archivo": "imagenes/estadio_azteca25m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca26.jpg",
+      "archivo": "imagenes/estadio_azteca26.jpg",
+      "fecha": "13.02.2018",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "Estadio Banorte (Estadio Azteca): 600x1066px, 140 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca26m.jpg",
+      "archivo": "imagenes/estadio_azteca26m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca28.jpg",
+      "archivo": "imagenes/estadio_azteca28.jpg",
+      "fecha": "13.02.2018",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "Estadio Banorte (Estadio Azteca): 600x1066px, 150 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca28m.jpg",
+      "archivo": "imagenes/estadio_azteca28m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca24.jpg",
+      "archivo": "imagenes/estadio_azteca24.jpg",
+      "fecha": "13.02.2018",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "Estadio Banorte (Estadio Azteca): 600x1066px, 168 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca24m.jpg",
+      "archivo": "imagenes/estadio_azteca24m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca27.jpg",
+      "archivo": "imagenes/estadio_azteca27.jpg",
+      "fecha": "13.02.2018",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "Estadio Banorte (Estadio Azteca): 600x1066px, 148 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca27m.jpg",
+      "archivo": "imagenes/estadio_azteca27m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca29.jpg",
+      "archivo": "imagenes/estadio_azteca29.jpg",
+      "fecha": "13.02.2018",
+      "atribucion": "© Frank Jasperneite",
+      "alt": "Estadio Banorte (Estadio Azteca): 600x1066px, 143 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca29m.jpg",
+      "archivo": "imagenes/estadio_azteca29m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca19.jpg",
+      "archivo": "imagenes/estadio_azteca19.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 741x2000px, 299 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca19m.jpg",
+      "archivo": "imagenes/estadio_azteca19m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca20.jpg",
+      "archivo": "imagenes/estadio_azteca20.jpg",
+      "fecha": "28.02.2014",
+      "atribucion": "© Stadiony.net",
+      "alt": "Estadio Banorte (Estadio Azteca): 703x2000px, 318 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_azteca/estadio_azteca20m.jpg",
+      "archivo": "imagenes/estadio_azteca20m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    }
+  ],
+  "total_imagenes": 236,
+  "noticias_relacionadas": [],
+  "notas_legales": "Textos e imágenes © sus autores / StadiumDB. Revisar licencias antes de publicar. Solo archivo de trabajo interno."
+}

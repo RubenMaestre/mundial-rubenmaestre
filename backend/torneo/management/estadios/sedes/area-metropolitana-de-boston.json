@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "modelo": "torneo.Sede",
+  "generado_at": "2026-05-28T14:00:04.473282+00:00",
+  "fuente_stadiumdb": "gillette_stadium",
+  "nombre": "Área Metropolitana de Boston",
+  "slug": "area-metropolitana-de-boston",
+  "ciudad_principal": "Boston",
+  "ciudad_estadio": "Foxborough",
+  "region_estado": "Massachusetts",
+  "codigo_pais": "US",
+  "latitud": 42.3601,
+  "longitud": -71.0589,
+  "zona_horaria": "America/New_York",
+  "descripcion": "El Área Metropolitana de Boston es una región dinámica que combina historia y modernidad. Conocida por sus universidades de prestigio, su vibrante cultura y su rica historia colonial, Boston es un destino atractivo para turistas de todo el mundo. Durante el Mundial de 2026, el enfoque estará en el Gillette Stadium ubicado en las cercanías de Foxborough, que será una de las sedes del evento.",
+  "contexto_mundialista": "El Gillette Stadium, conocido durante el torneo como 'Boston Stadium', será sede de siete partidos, incluyendo una fase de dieciseisavos y un cuarto de final. Este estadio ha sido recientemente renovado, preparándose para el evento deportivo más importante del mundo.",
+  "clima_general": "Boston en verano tiene un clima cálido y húmedo, con temperaturas promedio que varían entre 20 y 28 °C en junio y julio. Es recomendable llevar ropa cómoda y ligera para disfrutar de los partidos al aire libre.",
+  "activa": true,
+  "imagen_principal": "/sedes/boston.jpg"
+}

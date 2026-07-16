@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "descripcion": "Contrato de salida por pareja sede + estadio (1:1). Ver rellenar_con_openai.py y MODELO_SEDE.md.",
+  "fuente_stadiumdb": "meadowlands_stadium",
+  "sede": {
+    "nombre": "Nueva York / Nueva Jersey",
+    "slug": "nueva-york-nueva-jersey",
+    "ciudad_principal": "Nueva York",
+    "ciudad_estadio": "East Rutherford",
+    "region_estado": "Nueva Jersey",
+    "codigo_pais": "US",
+    "latitud": 40.7128,
+    "longitud": -74.006,
+    "zona_horaria": "America/New_York",
+    "descripcion": "La región metropolitana de Nueva York concentra una de las mayores aglomeraciones urbanas del mundo…",
+    "contexto_mundialista": "Sede de la final del Mundial 2026; epicentro mediático y logístico del torneo en la costa este.",
+    "clima_general": "Verano húmedo y caluroso (junio–julio), con posibles tormentas.",
+    "imagen_principal": "",
+    "activa": true
+  },
+  "estadio": {
+    "nombre": "MetLife Stadium",
+    "slug": "metlife-stadium",
+    "nombre_fifa": "New York New Jersey Stadium",
+    "sede_slug": "nueva-york-nueva-jersey",
+    "ciudad": "East Rutherford",
+    "direccion": "50 State Highway 120, East Rutherford, NJ 07073",
+    "capacidad": 82500,
+    "latitud": 40.8135,
+    "longitud": -74.0745,
+    "anio_inauguracion": 2010,
+    "superficie": "Césped natural",
+    "equipo_local": "New York Giants, New York Jets",
+    "descripcion": "Inaugurado en 2010, es uno de los estadios más grandes de la NFL…",
+    "curiosidades": "Comparte instalación entre dos franquicias de la NFL; fachada de lamas iluminadas.",
+    "es_sede_inaugural": false,
+    "es_sede_final": true,
+    "fase_maxima": "final",
+    "imagen_principal": "",
+    "activo": true
+  },
+  "notas_verificacion": "Capacidad y coords contrastadas con StadiumDB y web."
+}

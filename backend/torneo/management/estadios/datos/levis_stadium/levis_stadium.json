@@ -1,0 +1,1012 @@
+{
+  "version": 1,
+  "scraped_at": "2026-05-28T13:39:26.710931+00:00",
+  "fuente": {
+    "sitio": "stadiumdb.com",
+    "indice": "https://stadiumdb.com/tournaments/world_cup/2026",
+    "torneo": "https://stadiumdb.com/tournaments/world_cup/2026/levis_stadium",
+    "perfil": "https://stadiumdb.com/stadiums/usa/levis_stadium"
+  },
+  "slug": "levis_stadium",
+  "pais_imagenes_stadiumdb": "usa",
+  "indice": {
+    "nombre_torneo": "San Francisco Bay Area Stadium",
+    "slug_torneo": "levis_stadium",
+    "url_torneo": "https://stadiumdb.com/tournaments/world_cup/2026/levis_stadium",
+    "ciudad": "Santa Clara",
+    "pais_tabla": "",
+    "codigo_pais_iso": "us",
+    "capacidad_torneo": 71000
+  },
+  "torneo": {
+    "url": "https://stadiumdb.com/tournaments/world_cup/2026/levis_stadium",
+    "nombre_fifa": "San Francisco Bay Area Stadium",
+    "nombre_real_hint": "",
+    "url_perfil": "https://stadiumdb.com/stadiums/usa/levis_stadium",
+    "resumen_tabla": {
+      "tournament_capacity": "71 000",
+      "country": "United States of America",
+      "city": "Santa Clara",
+      "clubs": "San Francisco 49ers"
+    },
+    "partidos_en_estadio": [
+      {
+        "fixture": "Qatar – Switzerland",
+        "asistencia": "",
+        "fecha_local": "13 June 12:00 PM UTC−7",
+        "fase": "Group B",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-switzerland-vs-qatar"
+      },
+      {
+        "fixture": "Austria – Jordan",
+        "asistencia": "",
+        "fecha_local": "16 June 9:00 PM UTC−7",
+        "fase": "Group J",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-austria-vs-jordan"
+      },
+      {
+        "fixture": "Turkey – Paraguay",
+        "asistencia": "",
+        "fecha_local": "19 June 9:00 PM UTC−7",
+        "fase": "Group D",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-paraguay-vs-to-be-defined"
+      },
+      {
+        "fixture": "Jordan – Algeria",
+        "asistencia": "",
+        "fecha_local": "22 June 8:00 PM UTC−7",
+        "fase": "Group J",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-algeria-vs-jordan"
+      },
+      {
+        "fixture": "Paraguay – Australia",
+        "asistencia": "",
+        "fecha_local": "25 June 7:00 PM UTC−7",
+        "fase": "Group D",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-paraguay-vs-australia"
+      },
+      {
+        "fixture": "1D – 3B/E/F/I/J",
+        "asistencia": "",
+        "fecha_local": "1 July 5:00 PM UTC−7",
+        "fase": "Round of 32",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-round-of-32-san-francisco-01-07"
+      }
+    ],
+    "introduccion": [],
+    "secciones": [
+      {
+        "titulo": "What matches will take place at San Fancisco Bay Area Stadium during the 2026 World Cup?",
+        "parrafos": [],
+        "bloque_h2": "San Francisco Bay Area Stadium – tournament stadium description"
+      },
+      {
+        "titulo": "What will Levi's Stadium be called during the 2026 World Cup?",
+        "parrafos": [
+          "During the 2026 World Cup, Levi's Stadium will be called San Francisco Bay Area Stadium. This name change is in line with FIFA's practices, which require the use of neutral stadium names during international tournaments. The purpose of these regulations is to avoid conflicts with official tournament sponsors and to ensure that sports venue names do not promote specific commercial brands unrelated to the event. The name San Francisco Bay Area Stadium refers to the stadium's location in the San Francisco Bay Area region."
+        ]
+      },
+      {
+        "titulo": "What changes will need to take place at Levi's Stadium before the 2026 World Cup?",
+        "parrafos": [
+          "Levi's Stadium in Santa Clara will undergo significant upgrades ahead of the 2026 FIFA World Cup. The San Francisco 49ers plan to invest $120 million to improve the stadium's infrastructure. Major changes include premium seating improvements and scoreboard upgrades. These investments are aimed at ensuring that the stadium will meet the FIFA standards required to host such a major sporting event.",
+          "Prior to the start of the championship, all stadiums will have to undergo tests that will show whether they meet FIFA's detailed requirements for such a large event. Changes made to the venues as a result may include upgrades to the field surface, seating improvements, improved accessibility, and updates to stadium technology and security systems to ensure that the arenas meet FIFA's international standards."
+        ]
+      },
+      {
+        "titulo": "How will Levi's Stadium be used for the 2026 World Cup?",
+        "parrafos": [
+          "Levi's Stadium in Santa Clara, California, will host six games during the 2026 FIFA World Cup, with five group stage matches scheduled for June 13, 16, 19, 22 and 25, and one round of 32 match scheduled for July 1."
+        ]
+      },
+      {
+        "titulo": "What hours will the 2026 World Cup games at Levi's Stadium be broadcast?",
+        "parrafos": [
+          "The 2026 World Cup matches at Levi's Stadium in California are likely to be played at 12:00, 15:00, 18:00 and 21:00 local time (Pacific Time). Converting these times to UK time (BST), the matches will be available for viewing at 20:00 and 23:00 and 02:00 and 05:00 the following day, respectively. In Australia (AEST), they will be available for viewing at 05:00, 08:00, 11:00 and 14:00 the following day. So fans in the UK will be able to watch the matches in the evening, at night and early in the morning. Fans in Australia will watch the matches in the morning and early afternoon the following day."
+        ]
+      },
+      {
+        "titulo": "Where is Levi's Stadium, the 2026 World Cup stadium, located?",
+        "parrafos": [
+          "Levi's Stadium is located in Santa Clara, California, in the United States. Santa Clara is located in Silicon Valley, a region known as a global center of technology and innovation. The city is part of the San Francisco Bay Area metropolitan area, located south of San Francisco and west of San Jose. Thanks to its location, the stadium is easily accessible to both regional residents and tourists, making it an ideal venue for international sporting events such as the 2026 World Cup."
+        ]
+      },
+      {
+        "titulo": "What features Levi's Stadium, the 2026 World Cup stadium?",
+        "parrafos": [
+          "Plans to build a new stadium for the San Francisco 49ers appeared as early as 1997, but it wasn't until 2010 that Santa Clara residents approved the project. The HNTB studio created a concept for a stadium with an exposed steel structure, a rooftop garden and a solar power plant. The stadium has three main levels of stands, offering more than 68,500 seats with the possibility of expanding to 75,000. The high construction costs of $1.27 billion were covered mainly by the city. The facility is green, LEED-certified, and has extensive amenities, including 800 retail outlets. The stadium is named after a $200 million sponsorship deal with Levi's.",
+          "This website is not affiliated with or endorsed by the tournament organizers or FIFA. Tickets are sold through our ticket marketplace which feeds from integrations with ticket aggregators",
+          "You can learn more about Levi's Stadium from the presentation of this stadium on our site"
+        ]
+      }
+    ]
+  },
+  "perfil": {
+    "url": "https://stadiumdb.com/stadiums/usa/levis_stadium",
+    "nombre": "Levi's Stadium",
+    "resumen_tabla": {
+      "capacity": "68 500",
+      "capacity_detalle": "9000 (Business seats)",
+      "country": "United States of America",
+      "city": "Santa Clara",
+      "clubs": "San Francisco 49ers",
+      "inauguration": "17/07/2014",
+      "opening_game": "San Jose Earthquakes - Seattle Sounders FC (02/08/2014)",
+      "construction": "19/04/2012 – 07/2014",
+      "cost": "$1.27 billion",
+      "design": "HNTB",
+      "contractor": "Turner / Devcon JV",
+      "address": "4900 Marie P. DeBartolo Way, Santa Clara, CA 95054"
+    },
+    "secciones": []
+  },
+  "imagenes": [
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium34.jpg",
+      "archivo": "imagenes/levis_stadium34.jpg",
+      "fecha": "01.02.2016",
+      "atribucion": "© U.S. Customs and Border Protection",
+      "alt": "Levi's Stadium: 1000x1777px, 547 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium34m.jpg",
+      "archivo": "imagenes/levis_stadium34m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium36.jpg",
+      "archivo": "imagenes/levis_stadium36.jpg",
+      "fecha": "02.01.2016",
+      "atribucion": "© Glenn Fawcett , U.S. Customs and Border Protection Office of Public Affairs - Visual Communications Division",
+      "alt": "Levi's Stadium: 553x999px, 214 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium36m.jpg",
+      "archivo": "imagenes/levis_stadium36m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium39.jpg",
+      "archivo": "imagenes/levis_stadium39.jpg",
+      "fecha": "",
+      "atribucion": "07.2019 © Drone World",
+      "alt": "Levi's Stadium: 1000x1778px, 155 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium39m.jpg",
+      "archivo": "imagenes/levis_stadium39m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium40.jpg",
+      "archivo": "imagenes/levis_stadium40.jpg",
+      "fecha": "",
+      "atribucion": "07.2019 © Drone World",
+      "alt": "Levi's Stadium: 1000x1778px, 228 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium40m.jpg",
+      "archivo": "imagenes/levis_stadium40m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium41.jpg",
+      "archivo": "imagenes/levis_stadium41.jpg",
+      "fecha": "",
+      "atribucion": "07.2019 © Drone World",
+      "alt": "Levi's Stadium: 1000x1778px, 202 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium41m.jpg",
+      "archivo": "imagenes/levis_stadium41m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium42.jpg",
+      "archivo": "imagenes/levis_stadium42.jpg",
+      "fecha": "",
+      "atribucion": "07.2019 © Drone World",
+      "alt": "Levi's Stadium: 1000x1778px, 244 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium42m.jpg",
+      "archivo": "imagenes/levis_stadium42m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium60.jpg",
+      "archivo": "imagenes/levis_stadium60.jpg",
+      "fecha": "",
+      "atribucion": "© CONMEBOL Copa América",
+      "alt": "Levi's Stadium: 1000x1498px, 246 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium60m.jpg",
+      "archivo": "imagenes/levis_stadium60m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium49.jpg",
+      "archivo": "imagenes/levis_stadium49.jpg",
+      "fecha": "",
+      "atribucion": "© Tyler Caisse, San Francisco 49ers",
+      "alt": "Levi's Stadium: 1000x1778px, 181 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium49m.jpg",
+      "archivo": "imagenes/levis_stadium49m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium61.jpg",
+      "archivo": "imagenes/levis_stadium61.jpg",
+      "fecha": "17.08.2014",
+      "atribucion": "© Wilhelm Y",
+      "alt": "Levi's Stadium: 1000x1499px, 128 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium61m.jpg",
+      "archivo": "imagenes/levis_stadium61m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium50.jpg",
+      "archivo": "imagenes/levis_stadium50.jpg",
+      "fecha": "",
+      "atribucion": "© Tyler Caisse, San Francisco 49ers",
+      "alt": "Levi's Stadium: 1000x1778px, 206 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium50m.jpg",
+      "archivo": "imagenes/levis_stadium50m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium51.jpg",
+      "archivo": "imagenes/levis_stadium51.jpg",
+      "fecha": "",
+      "atribucion": "© Tyler Caisse, San Francisco 49ers",
+      "alt": "Levi's Stadium: 1000x1778px, 258 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium51m.jpg",
+      "archivo": "imagenes/levis_stadium51m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium52.jpg",
+      "archivo": "imagenes/levis_stadium52.jpg",
+      "fecha": "",
+      "atribucion": "© Tyler Caisse, San Francisco 49ers",
+      "alt": "Levi's Stadium: 1000x1778px, 295 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium52m.jpg",
+      "archivo": "imagenes/levis_stadium52m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium53.jpg",
+      "archivo": "imagenes/levis_stadium53.jpg",
+      "fecha": "",
+      "atribucion": "© Tyler Caisse, San Francisco 49ers",
+      "alt": "Levi's Stadium: 1000x1778px, 214 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium53m.jpg",
+      "archivo": "imagenes/levis_stadium53m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium54.jpg",
+      "archivo": "imagenes/levis_stadium54.jpg",
+      "fecha": "",
+      "atribucion": "© Tyler Caisse, San Francisco 49ers",
+      "alt": "Levi's Stadium: 1000x1778px, 269 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium54m.jpg",
+      "archivo": "imagenes/levis_stadium54m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium55.jpg",
+      "archivo": "imagenes/levis_stadium55.jpg",
+      "fecha": "",
+      "atribucion": "© Tyler Caisse, San Francisco 49ers",
+      "alt": "Levi's Stadium: 1000x1778px, 236 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium55m.jpg",
+      "archivo": "imagenes/levis_stadium55m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium59.jpg",
+      "archivo": "imagenes/levis_stadium59.jpg",
+      "fecha": "",
+      "atribucion": "© Tyler Caisse, San Francisco 49ers",
+      "alt": "Levi's Stadium: 1000x1778px, 232 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium59m.jpg",
+      "archivo": "imagenes/levis_stadium59m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium43.jpg",
+      "archivo": "imagenes/levis_stadium43.jpg",
+      "fecha": "",
+      "atribucion": "© Levi's Stadium",
+      "alt": "Levi's Stadium: 740x1600px, 174 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium43m.jpg",
+      "archivo": "imagenes/levis_stadium43m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium57.jpg",
+      "archivo": "imagenes/levis_stadium57.jpg",
+      "fecha": "",
+      "atribucion": "© Tyler Caisse, San Francisco 49ers",
+      "alt": "Levi's Stadium: 1000x1778px, 243 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium57m.jpg",
+      "archivo": "imagenes/levis_stadium57m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium17.jpg",
+      "archivo": "imagenes/levis_stadium17.jpg",
+      "fecha": "23.11.2014",
+      "atribucion": "© David Shamma",
+      "alt": "Levi's Stadium: 1067x1600px, 311 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium17m.jpg",
+      "archivo": "imagenes/levis_stadium17m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium30.jpg",
+      "archivo": "imagenes/levis_stadium30.jpg",
+      "fecha": "24.08.2015",
+      "atribucion": "© Martin Eckert (cc: by)",
+      "alt": "Levi's Stadium: 1066x1600px, 294 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium30m.jpg",
+      "archivo": "imagenes/levis_stadium30m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium31.jpg",
+      "archivo": "imagenes/levis_stadium31.jpg",
+      "fecha": "24.08.2015",
+      "atribucion": "© Martin Eckert (cc: by)",
+      "alt": "Levi's Stadium: 1066x1600px, 271 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium31m.jpg",
+      "archivo": "imagenes/levis_stadium31m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium56.jpg",
+      "archivo": "imagenes/levis_stadium56.jpg",
+      "fecha": "",
+      "atribucion": "© Tyler Caisse, San Francisco 49ers",
+      "alt": "Levi's Stadium: 1000x1778px, 254 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium56m.jpg",
+      "archivo": "imagenes/levis_stadium56m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium58.jpg",
+      "archivo": "imagenes/levis_stadium58.jpg",
+      "fecha": "",
+      "atribucion": "© Tyler Caisse, San Francisco 49ers",
+      "alt": "Levi's Stadium: 1000x1778px, 247 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium58m.jpg",
+      "archivo": "imagenes/levis_stadium58m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium48.jpg",
+      "archivo": "imagenes/levis_stadium48.jpg",
+      "fecha": "",
+      "atribucion": "© Levi's Stadium",
+      "alt": "Levi's Stadium: 1000x1500px, 170 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium48m.jpg",
+      "archivo": "imagenes/levis_stadium48m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium44.jpg",
+      "archivo": "imagenes/levis_stadium44.jpg",
+      "fecha": "07.01.2019",
+      "atribucion": "© Levi's Stadium",
+      "alt": "Levi's Stadium: 1000x1500px, 144 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium44m.jpg",
+      "archivo": "imagenes/levis_stadium44m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium45.jpg",
+      "archivo": "imagenes/levis_stadium45.jpg",
+      "fecha": "07.01.2019",
+      "atribucion": "© Levi's Stadium",
+      "alt": "Levi's Stadium: 1000x1500px, 147 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium45m.jpg",
+      "archivo": "imagenes/levis_stadium45m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium46.jpg",
+      "archivo": "imagenes/levis_stadium46.jpg",
+      "fecha": "07.01.2019",
+      "atribucion": "© Levi's Stadium",
+      "alt": "Levi's Stadium: 1000x1500px, 163 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium46m.jpg",
+      "archivo": "imagenes/levis_stadium46m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium34.jpg",
+      "archivo": "imagenes/levis_stadium34.jpg",
+      "fecha": "01.02.2016",
+      "atribucion": "© U.S. Customs and Border Protection",
+      "alt": "Levi's Stadium: 1000x1777px, 547 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium34m.jpg",
+      "archivo": "imagenes/levis_stadium34m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium36.jpg",
+      "archivo": "imagenes/levis_stadium36.jpg",
+      "fecha": "02.01.2016",
+      "atribucion": "© Glenn Fawcett , U.S. Customs and Border Protection Office of Public Affairs - Visual Communications Division",
+      "alt": "Levi's Stadium: 553x999px, 214 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium36m.jpg",
+      "archivo": "imagenes/levis_stadium36m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium39.jpg",
+      "archivo": "imagenes/levis_stadium39.jpg",
+      "fecha": "",
+      "atribucion": "07.2019 © Drone World",
+      "alt": "Levi's Stadium: 1000x1778px, 155 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium39m.jpg",
+      "archivo": "imagenes/levis_stadium39m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium40.jpg",
+      "archivo": "imagenes/levis_stadium40.jpg",
+      "fecha": "",
+      "atribucion": "07.2019 © Drone World",
+      "alt": "Levi's Stadium: 1000x1778px, 228 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium40m.jpg",
+      "archivo": "imagenes/levis_stadium40m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium41.jpg",
+      "archivo": "imagenes/levis_stadium41.jpg",
+      "fecha": "",
+      "atribucion": "07.2019 © Drone World",
+      "alt": "Levi's Stadium: 1000x1778px, 202 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium41m.jpg",
+      "archivo": "imagenes/levis_stadium41m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium42.jpg",
+      "archivo": "imagenes/levis_stadium42.jpg",
+      "fecha": "",
+      "atribucion": "07.2019 © Drone World",
+      "alt": "Levi's Stadium: 1000x1778px, 244 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium42m.jpg",
+      "archivo": "imagenes/levis_stadium42m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium60.jpg",
+      "archivo": "imagenes/levis_stadium60.jpg",
+      "fecha": "",
+      "atribucion": "© CONMEBOL Copa América",
+      "alt": "Levi's Stadium: 1000x1498px, 246 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium60m.jpg",
+      "archivo": "imagenes/levis_stadium60m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium49.jpg",
+      "archivo": "imagenes/levis_stadium49.jpg",
+      "fecha": "",
+      "atribucion": "© Tyler Caisse, San Francisco 49ers",
+      "alt": "Levi's Stadium: 1000x1778px, 181 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium49m.jpg",
+      "archivo": "imagenes/levis_stadium49m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium61.jpg",
+      "archivo": "imagenes/levis_stadium61.jpg",
+      "fecha": "17.08.2014",
+      "atribucion": "© Wilhelm Y",
+      "alt": "Levi's Stadium: 1000x1499px, 128 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium61m.jpg",
+      "archivo": "imagenes/levis_stadium61m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium50.jpg",
+      "archivo": "imagenes/levis_stadium50.jpg",
+      "fecha": "",
+      "atribucion": "© Tyler Caisse, San Francisco 49ers",
+      "alt": "Levi's Stadium: 1000x1778px, 206 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium50m.jpg",
+      "archivo": "imagenes/levis_stadium50m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium51.jpg",
+      "archivo": "imagenes/levis_stadium51.jpg",
+      "fecha": "",
+      "atribucion": "© Tyler Caisse, San Francisco 49ers",
+      "alt": "Levi's Stadium: 1000x1778px, 258 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium51m.jpg",
+      "archivo": "imagenes/levis_stadium51m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium52.jpg",
+      "archivo": "imagenes/levis_stadium52.jpg",
+      "fecha": "",
+      "atribucion": "© Tyler Caisse, San Francisco 49ers",
+      "alt": "Levi's Stadium: 1000x1778px, 295 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium52m.jpg",
+      "archivo": "imagenes/levis_stadium52m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium53.jpg",
+      "archivo": "imagenes/levis_stadium53.jpg",
+      "fecha": "",
+      "atribucion": "© Tyler Caisse, San Francisco 49ers",
+      "alt": "Levi's Stadium: 1000x1778px, 214 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium53m.jpg",
+      "archivo": "imagenes/levis_stadium53m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium54.jpg",
+      "archivo": "imagenes/levis_stadium54.jpg",
+      "fecha": "",
+      "atribucion": "© Tyler Caisse, San Francisco 49ers",
+      "alt": "Levi's Stadium: 1000x1778px, 269 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium54m.jpg",
+      "archivo": "imagenes/levis_stadium54m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium55.jpg",
+      "archivo": "imagenes/levis_stadium55.jpg",
+      "fecha": "",
+      "atribucion": "© Tyler Caisse, San Francisco 49ers",
+      "alt": "Levi's Stadium: 1000x1778px, 236 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium55m.jpg",
+      "archivo": "imagenes/levis_stadium55m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium59.jpg",
+      "archivo": "imagenes/levis_stadium59.jpg",
+      "fecha": "",
+      "atribucion": "© Tyler Caisse, San Francisco 49ers",
+      "alt": "Levi's Stadium: 1000x1778px, 232 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium59m.jpg",
+      "archivo": "imagenes/levis_stadium59m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium43.jpg",
+      "archivo": "imagenes/levis_stadium43.jpg",
+      "fecha": "",
+      "atribucion": "© Levi's Stadium",
+      "alt": "Levi's Stadium: 740x1600px, 174 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium43m.jpg",
+      "archivo": "imagenes/levis_stadium43m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium57.jpg",
+      "archivo": "imagenes/levis_stadium57.jpg",
+      "fecha": "",
+      "atribucion": "© Tyler Caisse, San Francisco 49ers",
+      "alt": "Levi's Stadium: 1000x1778px, 243 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium57m.jpg",
+      "archivo": "imagenes/levis_stadium57m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium17.jpg",
+      "archivo": "imagenes/levis_stadium17.jpg",
+      "fecha": "23.11.2014",
+      "atribucion": "© David Shamma",
+      "alt": "Levi's Stadium: 1067x1600px, 311 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium17m.jpg",
+      "archivo": "imagenes/levis_stadium17m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium30.jpg",
+      "archivo": "imagenes/levis_stadium30.jpg",
+      "fecha": "24.08.2015",
+      "atribucion": "© Martin Eckert (cc: by)",
+      "alt": "Levi's Stadium: 1066x1600px, 294 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium30m.jpg",
+      "archivo": "imagenes/levis_stadium30m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium31.jpg",
+      "archivo": "imagenes/levis_stadium31.jpg",
+      "fecha": "24.08.2015",
+      "atribucion": "© Martin Eckert (cc: by)",
+      "alt": "Levi's Stadium: 1066x1600px, 271 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium31m.jpg",
+      "archivo": "imagenes/levis_stadium31m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium56.jpg",
+      "archivo": "imagenes/levis_stadium56.jpg",
+      "fecha": "",
+      "atribucion": "© Tyler Caisse, San Francisco 49ers",
+      "alt": "Levi's Stadium: 1000x1778px, 254 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium56m.jpg",
+      "archivo": "imagenes/levis_stadium56m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium58.jpg",
+      "archivo": "imagenes/levis_stadium58.jpg",
+      "fecha": "",
+      "atribucion": "© Tyler Caisse, San Francisco 49ers",
+      "alt": "Levi's Stadium: 1000x1778px, 247 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium58m.jpg",
+      "archivo": "imagenes/levis_stadium58m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium48.jpg",
+      "archivo": "imagenes/levis_stadium48.jpg",
+      "fecha": "",
+      "atribucion": "© Levi's Stadium",
+      "alt": "Levi's Stadium: 1000x1500px, 170 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium48m.jpg",
+      "archivo": "imagenes/levis_stadium48m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium44.jpg",
+      "archivo": "imagenes/levis_stadium44.jpg",
+      "fecha": "07.01.2019",
+      "atribucion": "© Levi's Stadium",
+      "alt": "Levi's Stadium: 1000x1500px, 144 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium44m.jpg",
+      "archivo": "imagenes/levis_stadium44m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium45.jpg",
+      "archivo": "imagenes/levis_stadium45.jpg",
+      "fecha": "07.01.2019",
+      "atribucion": "© Levi's Stadium",
+      "alt": "Levi's Stadium: 1000x1500px, 147 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium45m.jpg",
+      "archivo": "imagenes/levis_stadium45m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium46.jpg",
+      "archivo": "imagenes/levis_stadium46.jpg",
+      "fecha": "07.01.2019",
+      "atribucion": "© Levi's Stadium",
+      "alt": "Levi's Stadium: 1000x1500px, 163 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/levis_stadium/levis_stadium46m.jpg",
+      "archivo": "imagenes/levis_stadium46m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    }
+  ],
+  "total_imagenes": 108,
+  "noticias_relacionadas": [],
+  "notas_legales": "Textos e imágenes © sus autores / StadiumDB. Revisar licencias antes de publicar. Solo archivo de trabajo interno."
+}

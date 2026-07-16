@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "modelo": "torneo.Sede",
+  "generado_at": "2026-05-28T14:00:47.054607+00:00",
+  "fuente_stadiumdb": "meadowlands_stadium",
+  "nombre": "Nueva York / Nueva Jersey",
+  "slug": "nueva-york-nueva-jersey",
+  "ciudad_principal": "Nueva York",
+  "ciudad_estadio": "East Rutherford",
+  "region_estado": "Nueva Jersey",
+  "codigo_pais": "US",
+  "latitud": 40.7128,
+  "longitud": -74.006,
+  "zona_horaria": "America/New_York",
+  "descripcion": "La región de Nueva York / Nueva Jersey es una vibrante área metropolitana reconocida mundialmente por su diversidad cultural, oferta turística y su dinamismo económico. Desde las majestuosas siluetas de los rascacielos de Manhattan hasta las extensas áreas recreativas y comerciales de Nueva Jersey, esta región es un epicentro de entretenimiento y deportes.",
+  "contexto_mundialista": "Para el Mundial 2026, esta región cobra particular relevancia al albergar el partido final del torneo en el MetLife Stadium, consolidándose como un destino clave para aficionados alrededor del mundo.",
+  "clima_general": "Nueva York / Nueva Jersey experimenta un clima templado con veranos cálidos e inviernos fríos. Durante el verano, las temperaturas pueden oscilar entre los 25°C y 30°C.",
+  "activa": true,
+  "imagen_principal": "/sedes/nueva_york.jpg"
+}

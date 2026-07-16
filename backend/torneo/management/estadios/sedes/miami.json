@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "modelo": "torneo.Sede",
+  "generado_at": "2026-05-28T13:59:22.149077+00:00",
+  "fuente_stadiumdb": "dolphins_stadium",
+  "nombre": "Miami",
+  "slug": "miami",
+  "ciudad_principal": "Miami",
+  "ciudad_estadio": "Miami Gardens",
+  "region_estado": "Florida",
+  "codigo_pais": "US",
+  "latitud": 25.7617,
+  "longitud": -80.1918,
+  "zona_horaria": "America/New_York",
+  "descripcion": "Miami es una de las ciudades más vibrantes y multiculturales de Estados Unidos, famosa por sus playas, su vida nocturna y sus influencias latinas. Es un destino turístico clave que ofrece una mezcla única de cultura, arte y gastronomía, además de ser un importante centro de negocios y finanzas.",
+  "contexto_mundialista": "Miami será una sede importante en el Mundial 2026, ofreciendo tanto a los visitantes como a los locales la oportunidad de disfrutar de partidos de alto nivel en un ambiente cálido y multicultural. Su infraestructura y experiencia en eventos internacionales aseguran una experiencia mundialista de primera clase.",
+  "clima_general": "Miami goza de un clima tropical, con inviernos suaves y veranos cálidos y húmedos. En los meses del Mundial, se espera calor y humedad, típicos de la temporada de verano en Florida.",
+  "activa": true,
+  "imagen_principal": "/sedes/miami.jpg"
+}

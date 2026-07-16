@@ -1,0 +1,826 @@
+{
+  "version": 1,
+  "scraped_at": "2026-05-28T13:39:05.277750+00:00",
+  "fuente": {
+    "sitio": "stadiumdb.com",
+    "indice": "https://stadiumdb.com/tournaments/world_cup/2026",
+    "torneo": "https://stadiumdb.com/tournaments/world_cup/2026/meadowlands_stadium",
+    "perfil": "https://stadiumdb.com/stadiums/usa/meadowlands_stadium"
+  },
+  "slug": "meadowlands_stadium",
+  "pais_imagenes_stadiumdb": "usa",
+  "indice": {
+    "nombre_torneo": "New York New Jersey Stadium",
+    "slug_torneo": "meadowlands_stadium",
+    "url_torneo": "https://stadiumdb.com/tournaments/world_cup/2026/meadowlands_stadium",
+    "ciudad": "East Rutherford",
+    "pais_tabla": "",
+    "codigo_pais_iso": "us",
+    "capacidad_torneo": 82500
+  },
+  "torneo": {
+    "url": "https://stadiumdb.com/tournaments/world_cup/2026/meadowlands_stadium",
+    "nombre_fifa": "New York New Jersey Stadium",
+    "nombre_real_hint": "",
+    "url_perfil": "https://stadiumdb.com/stadiums/usa/meadowlands_stadium",
+    "resumen_tabla": {
+      "tournament_capacity": "82 500",
+      "country": "United States of America",
+      "city": "East Rutherford",
+      "clubs": "New York Jets, New York Giants"
+    },
+    "partidos_en_estadio": [
+      {
+        "fixture": "Brazil – Morocco",
+        "asistencia": "",
+        "fecha_local": "13 June 6:00 PM UTC−4",
+        "fase": "Group C",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-brazil-vs-morocco"
+      },
+      {
+        "fixture": "France – Senegal",
+        "asistencia": "",
+        "fecha_local": "16 June 3:00 PM UTC−4",
+        "fase": "Group I",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-france-vs-senegal"
+      },
+      {
+        "fixture": "Norway – Senegal",
+        "asistencia": "",
+        "fecha_local": "22 June 8:00 PM UTC−4",
+        "fase": "Group I",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-senegal-vs-norway"
+      },
+      {
+        "fixture": "Ecuador – Germany",
+        "asistencia": "",
+        "fecha_local": "25 June 4:00 PM UTC−4",
+        "fase": "Group E",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-germany-vs-ecuador"
+      },
+      {
+        "fixture": "Panama – England",
+        "asistencia": "",
+        "fecha_local": "27 June 5:00 PM UTC−4",
+        "fase": "Group L",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-england-vs-panama"
+      },
+      {
+        "fixture": "1I – 3C/D/F/G/H",
+        "asistencia": "",
+        "fecha_local": "30 June 5:00 PM UTC−4",
+        "fase": "Round of 32",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-round-of-32-new-york-30-06"
+      },
+      {
+        "fixture": "–",
+        "asistencia": "",
+        "fecha_local": "5 July 4:00 PM UTC−4",
+        "fase": "Round of 16",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-round-of-16-new-york-05-07"
+      },
+      {
+        "fixture": "–",
+        "asistencia": "",
+        "fecha_local": "19 July 3:00 PM UTC−4",
+        "fase": "Final",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-final"
+      }
+    ],
+    "introduccion": [],
+    "secciones": [
+      {
+        "titulo": "What matches will take place at New York New Jersey Stadium during the 2026 World Cup?",
+        "parrafos": [],
+        "bloque_h2": "New York New Jersey Stadium – tournament stadium description"
+      },
+      {
+        "titulo": "What will MetLife Stadium be called during the 2026 World Cup?",
+        "parrafos": [
+          "During the 2026 World Cup, MetLife Stadium will be called New York New Jersey Stadium. This name change is in line with FIFA's practices, which require the use of neutral stadium names during international tournaments. The purpose of these regulations is to avoid conflicts with official tournament sponsors and to ensure that the names of sports venues do not promote specific commercial brands unrelated to the event. The name New Jersey refers directly to the location of the stadium, while New York refers to the close proximity of the state and city of New York."
+        ]
+      },
+      {
+        "titulo": "What changes will need to take place at MetLife Stadium before the 2026 World Cup?",
+        "parrafos": [
+          "Ahead of the 2026 FIFA World Cup, MetLife Stadium will undergo significant upgrades. It will be transformed to include a wider football field, different branding and new entrances. The east side of the field is being widened in 2024 and the west side will be widened in spring 2025. Between four and ten rows of seats will be removed and then built back in so that they can be removed for the final. There will also be security changes at MetLife.",
+          "In advance of the World Cup, all stadiums will have to undergo tests to demonstrate whether they meet the detailed FIFA requirements for such a major event. Changes made to the venues as a result may include upgrades to the pitch surface, seating improvements, improved accessibility and updates to stadium technology and security systems to ensure the arenas meet FIFA's international standards."
+        ]
+      },
+      {
+        "titulo": "How will MetLife Stadium be used for the 2026 World Cup?",
+        "parrafos": [
+          "MetLife Stadium, in East Rutherford, will host eight matches during the 2026 FIFA World Cup, with five group stage matches scheduled for June 13, 16, 22, 25 and 27, as well as one round of 32 match scheduled for June 30, one round 16 match scheduled for July 5 and a final match July 19."
+        ]
+      },
+      {
+        "titulo": "What hours will the 2026 World Cup games at Metlife Stadium be broadcast?",
+        "parrafos": [
+          "The 2026 World Cup matches at Metlife Stadium in East Rutherford are likely to be played at 12:00, 15:00, 18:00 and 21:00 local time (Eastern Time). Converting these times to UK time (BST), the matches will be available for viewing at 17:00, 20:00, 23:00 and 02:00 the following day, respectively. In Australia (AEST), they will be available for viewing at 02:00, 05:00, 08:00 and 11:00 the following day."
+        ]
+      },
+      {
+        "titulo": "Where is MetLife Stadium, the stadium for the 2026 World Cup, located?",
+        "parrafos": [
+          "MetLife Stadium is located in East Rutherford, New Jersey, USA, making it part of the New York metropolitan region. East Rutherford is located on the east bank of the Hackensack River, approximately 13 kilometres west of Manhattan. The region is one of the most populous and dynamic areas in the United States, known for its intense urban life and broad cultural and economic spectrum. MetLife Stadium's location in the New York metropolitan region makes it a key point on the US East Coast sports and entertainment map, attracting numerous sports and cultural fans from across the country and around the world."
+        ]
+      },
+      {
+        "titulo": "What are the characteristics of MetLife Stadium, the 2026 World Cup stadium?",
+        "parrafos": [
+          "Construction took 2.5 years and resulted in the largest NFL stadium and also the most expensive in history ($1.6bn in 2010). For this price, the clubs built a stadium with three-tier stands for more than 82,500 spectators, of which more than 10,000 are premium seats. However, due to the already enormous cost, the roof was abandoned. As the facility is used by two clubs at the same time and everything is shared 50-50, it has adopted the Allianz Arena solution without adopting the colours of either club. On match days, however, the aluminium louvre facades are illuminated from inside, clearly indicating the host venue.",
+          "This website is not affiliated with or endorsed by the tournament organizers or FIFA. Tickets are sold through our ticket marketplace which feeds from integrations with ticket aggregators",
+          "You can learn more about MetLife Stadium from the presentation of this stadium on our site"
+        ]
+      }
+    ]
+  },
+  "perfil": {
+    "url": "https://stadiumdb.com/stadiums/usa/meadowlands_stadium",
+    "nombre": "MetLife Stadium (New Meadowlands Stadium)",
+    "resumen_tabla": {
+      "capacity": "82 500",
+      "capacity_detalle": "10 005 (business seats)",
+      "country": "United States of America",
+      "city": "East Rutherford",
+      "clubs": "New York Jets, New York Giants",
+      "inauguration": "10.04.2010",
+      "construction": "05.09.2007 – 2010",
+      "cost": "1,6 mld $",
+      "design": "Ewing Cole, Skanska AB, 360 Architecture",
+      "address": "50 State Highway 120, East Rutherford, New Jersey 07073"
+    },
+    "secciones": [
+      {
+        "titulo": "Why was MetLife Stadium built?",
+        "parrafos": [
+          "As Giants Stadium approached 30 years of age, it was becoming one of the oldest venues in the NFL. The Jets, who were only renting the stadium from the Giants, planned to build their own venue – the West Side Stadium – in Manhattan. It was intended to hold 85,000 spectators for New York City’s planned bid to host the 2012 Summer Olympic Games, and for Jets games the stadium was to be configured for 75,000 seats.",
+          "However, construction would have required significant financial support from the city and the state, which faced opposition from multiple parties, including the owner of the nearby Madison Square Garden arena – Cablevision. As a result, the project was halted in 2005. Ultimately, the Giants and Jets decided to jointly build a new stadium in which both teams would be equal partners."
+        ],
+        "bloque_h2": "MetLife Stadium –\n\t\t\tstadium description"
+      },
+      {
+        "titulo": "What did construction of MetLife Stadium look like?",
+        "parrafos": [
+          "Construction of MetLife Stadium, the new home for the New York Giants and New York Jets, began on September 5, 2007, right next to the old Giants Stadium in the Meadowlands complex in New Jersey. The new stadium was built just about 20 meters from its predecessor, which allowed for convenient movement between the construction sites.",
+          "The entire investment cost $1.6 billion (approximately $2.30 billion when adjusted to 2024 dollars), making it one of the most expensive sports venues in the world . The stadium was completed ahead of schedule, opening its doors on April 10, 2010, several months before the NFL season began.",
+          "Renowned architectural firms were responsible for the design, including 360 Architecture, EwingCole, Rockwell Group, and Bruce Mau Design. The steel structure was supplied by Canam Group, while engineering oversight was conducted by Thornton Tomasetti. The general contractor was Skanska, known for carrying out large-scale construction projects."
+        ]
+      },
+      {
+        "titulo": "Why can construction of MetLife Stadium be considered innovative?",
+        "parrafos": [
+          "MetLife Stadium stands out for its innovative construction, completed five months ahead of schedule and within budget. During the process, 7,000 tons of debris were diverted from landfills, and structural elements were made from recycled materials. The aluminum louvers on the stadium façade span over 50 kilometers in length, and advanced BIM technology enabled faster steel prefabrication, which significantly shortened the construction timeline.",
+          "The stadium lights up in the colors of the New York Giants or the New York Jets, depending on which team is playing. The work was completed in 4.5 million labor hours without any serious accidents. The project incorporated a Project Labor Agreement, which improved safety and speed of construction, and 33% of the workforce and subcontractors came from WMBE (minority-owned businesses). Concrete prefabricated elements were tracked using RFID technology, and the structure comprises over 17,000 steel components.",
+          "During construction, 40,000 tons of recycled steel and 30,000 tons of concrete from the old Giants Stadium were used, half of which served as base material for roads. 83% of construction waste was recycled, exceeding the planned target by 13%. The facility was built on reclaimed land, on concrete piles and foundations, with solar panels and water-saving solutions. Crushed granite spread over an area equivalent to four football fields helps save 7.5 million liters of water annually."
+        ]
+      },
+      {
+        "titulo": "What was MetLife Stadium’s green agreement with the EPA?",
+        "parrafos": [
+          "In June 2009, the New Meadowlands Stadium Corporation signed a Memorandum of Understanding with the U.S. Environmental Protection Agency (EPA), which aimed to implement environmentally friendly solutions during the construction and operation of MetLife Stadium. The agreement was intended to reduce air pollution emissions, save water and energy, improve waste management, and minimize the overall environmental impact of the investment. The plan called for a reduction of approximately 1.68 million metric tons of CO₂ emissions during the construction phase and the stadium’s first year of operation.",
+          "As part of the agreement, the corporation committed to using 40,000 tons of recycled steel, installing plastic seats made from recycled materials, and reducing emissions from construction machinery by using cleaner fuels and filters. The plan also included promoting public transportation for fans and replacing traditional packaging and equipment in food service areas with compostable versions. Every six months, the company is required to submit a progress report to the EPA, which will then estimate the specific environmental benefits resulting from the implemented actions."
+        ]
+      },
+      {
+        "titulo": "What does MetLife Stadium look like?",
+        "parrafos": [
+          "Architects were tasked with designing a stadium that would be neutral but at the same time reflect the unique character of both teams – the Giants and the Jets. The Giants preferred a traditional style with exposed steel structure and rustic stone, while the Jets favored a modern, sleek look with the use of metal and glass. Designers drew inspiration from the silhouettes of columns and towers characteristic of New York City skyscrapers.",
+          "The base of the stadium’s façade is clad in stone resembling limestone, while the upper levels feature aluminum louvers and glass elements. The stadium has internal lighting that changes depending on which team is playing – blue for the Giants and green for the Jets, inspired by Allianz Arena in Munich. Unlike Giants Stadium, MetLife Stadium can be quickly adapted to one of the teams within a few hours.",
+          "The front-row seats are located 14 meters from the sideline – the shortest distance among NFL stadiums. Changing the field’s decoration, which includes removing 40 sections of artificial turf, takes two four-person teams about 18 hours.",
+          "Ten giant HD LED screens mounted on columns at the north, south, east, and west entrances display video materials representing the current home team. The pylons are about 16 meters tall and 6.1 meters wide. Inside the stadium, at each corner of the upper seating level, there are four HD video boards measuring 9.1 by 35 meters.",
+          "MetLife Stadium’s layout echoes that of the old Giants Stadium and can accommodate 82,500 people, including 10,005 premium seats and around 218 VIP boxes, making MetLife the largest NFL stadium in terms of total seating capacity. The stands were designed with an angle that eliminates obstructed views, allowing fans to clearly follow the full arc of a ball kicked 30 yards into the air.",
+          "MetLife Stadium has four locker rooms – two designated for the Giants and Jets, and two for visiting teams. The home teams’ locker rooms are located at opposite ends of the stadium, with the visitors’ locker rooms positioned right next to them. For most games, the visiting team uses the locker room opposite the home team, while the unused visiting locker room serves as additional space for the hosts. In games not involving the Giants or Jets, each team uses one of the visiting locker rooms. When the Giants and Jets face each other, each team uses its own main locker room and the adjacent visitors’ locker room as additional space."
+        ]
+      },
+      {
+        "titulo": "What was built at MetLife Stadium after 2010?",
+        "parrafos": [
+          "In 2012, the DLR Group, in collaboration with NRG Energy, designed and installed the Solar Ring along the upper edge of the stadium. It consists of 13 BIPV photovoltaic panels mounted in 47 frames. These panels are backlit with LED lights and can display the Giants’ and Jets’ colors (blue and green), as well as other colors for special occasions such as concerts, soccer matches, or college events. The system generates approximately 350 kW of energy – nearly 25 times more than needed to power the LED system itself – and the surplus can be used by the stadium or returned to the grid.",
+          "In January 2024, a modernization of the stadium’s lower section began to adapt the field to FIFA regulations for the 2026 World Cup, which will include eight matches, including the final. The work was carried out in two phases – the first was completed in May 2024, and the second concluded in May 2025. In order to enlarge the pitch dimensions for the tournament while preserving the current NFL seating capacity and layout, the four corners of the existing reinforced concrete seating bowl were demolished and replaced with a new modular grandstand system made of steel composite. The works also included upgrades to mechanical, electrical, audiovisual, and plumbing systems. Additionally, 1,740 permanent seats were replaced with new ones as part of the updated system."
+        ]
+      },
+      {
+        "titulo": "What is ownership and lease structure of MetLife Stadium?",
+        "parrafos": [
+          "Both teams jointly formed the New Meadowlands Stadium Company, LLC – a 50/50 joint venture – to build and manage the stadium. The land on which the venue stands was leased from the NJSEA for a 25-year term, with an option to extend the lease for up to 97 years. After 15 years of the lease term, and then every five years, each team has the right to opt out, provided they notify the state authorities one year in advance. The first such opportunity fell in 2025 (meaning notification had to be given in 2024).",
+          "However, if one team decides to leave the stadium, the other is obligated to remain until the end of the lease. In practice, though, due to the enormous costs associated with building a new stadium and relocating, such a scenario appears unlikely. It’s also worth noting that both teams generate revenue from year-round parking on the western lots of the Meadowlands complex, even when no events are taking place at the stadium."
+        ]
+      },
+      {
+        "titulo": "What is naming rights situation of MetLife Stadium?",
+        "parrafos": [
+          "The German financial and insurance giant Allianz was interested in acquiring the stadium’s naming rights for up to 30 years, at a cost estimated between $20–30 million. However, the offer was met with opposition from the New York Jewish community and the Anti-Defamation League, due to the company’s ties to the Nazi regime during World War II. Although some members of the Jewish community – such as Rabbi Jay Rosenbaum – considered Allianz’s position to be open and conciliatory, the negotiations ended without an agreement on September 12, 2008.",
+          "Ultimately, on June 27, 2011, it was announced that talks had begun with the New York-based firm MetLife. On August 23 of the same year, a 25-year agreement was signed, and the stadium was officially named MetLife Stadium."
+        ]
+      },
+      {
+        "titulo": "What awards and recognitions has MetLife Stadium received?",
+        "parrafos": [
+          "In 2009, MetLife Stadium was recognized by the Environmental Protection Agency (EPA) as the greenest stadium in the entire NFL – praised for its use of eco-friendly materials and sustainable construction practices.",
+          "Then, in July 2017, the stadium was awarded the title of Venue of the Year by the Stadium Business Summit. This prestigious recognition is given to the world’s best stadium, arena, or sports venue that, over the past 12 months, has demonstrated outstanding achievements in management, innovation, or quality of services provided."
+        ]
+      },
+      {
+        "titulo": "What sporting events have taken place at MetLife Stadium?",
+        "parrafos": [
+          "MetLife Stadium is one of the most important venues on the sports map of the United States and the world. It is the home of two NFL teams – the New York Giants and the New York Jets – which in itself is a unique arrangement in the league. But its role extends far beyond regular American football games.",
+          "The stadium has hosted countless high-level soccer events – including friendly matches featuring powerhouses like Argentina, Brazil, and Portugal, as well as club classics with Real Madrid, Barcelona, Manchester United, and Juventus. It has regularly hosted matches from tournaments such as the International Champions Cup, Copa América, and the FIFA Club World Cup. The stadium will also play a central role in the 2026 World Cup – in terms of the number of matches, including semifinals and the final.",
+          "College football also holds a significant place in the stadium’s history, with particular emphasis on the annual Army–Navy game and the symbolic Cortaca Jug match, which drew the largest crowd in the history of NCAA Division III football.",
+          "In 2014, the stadium made history by hosting Super Bowl XLVIII – the first-ever NFL championship game held in an open-air stadium located in a cold-weather city. The event was seen as an extraordinary precedent, endorsed by NFL Commissioner Roger Goodell himself, who emphasized the historical significance of the new venue for the New York region. The game took place on February 2, 2014, in a temperature of 9°C (48°F).",
+          "MetLife Stadium has also been the stage for major entertainment spectacles. It has twice hosted the most important event on the wrestling calendar – WrestleMania. The first edition held at the stadium was in 2013 (WrestleMania 29) and attracted 80,676 spectators, making it the most profitable WWE event in history – until the next one. Six years later, WrestleMania 35 brought in 82,265 fans, setting a new attendance and financial record (with $16.9 million in revenue). What’s more, the stadium is preparing for another historic event – the first-ever two-day SummerSlam, scheduled for August 2025.",
+          "As a multifunctional venue, the stadium has also served as an ice rink – hosting a special edition of the NHL Stadium Series, which featured two outdoor hockey games with teams from New York and Philadelphia. It was the first event of its kind in New Jersey’s history and drew tens of thousands of fans, going down as one of the most attended events in NHL history."
+        ]
+      },
+      {
+        "titulo": "What non-sporting events have been held at MetLife Stadium?",
+        "parrafos": [
+          "Although MetLife Stadium is primarily associated with sports, its role as one of the most important concert and event venues in the United States is equally significant. The venue regularly attracts the biggest global music stars and hundreds of thousands of fans. Concerts by Beyoncé, The Weeknd, Billy Joel, Stevie Nicks, My Chemical Romance, and Zach Bryan have filled the stands to capacity, generating record-breaking revenues and establishing the stadium as a fixed stop on global concert tours. Audiences have also experienced unique shows such as Oasis and the Jonas Brothers, both of which treated MetLife as a key stop on their anniversary tours.",
+          "In addition to concerts, the stadium also serves as a hub for cultural, religious, and community events. It has hosted international Jehovah’s Witness conventions, Siyum HaShas religious gatherings, and high-profile occasions such as the inauguration ceremony of the governor of New Jersey and the glamorous Bollywood gala of the IIFA international film awards.",
+          "The stadium has also been the site of major music festivals, including the annual hip-hop Summer Jam organized by New York radio station Hot 97 and the Electric Daisy Carnival – one of the world’s most recognizable electronic music festivals."
+        ]
+      }
+    ]
+  },
+  "imagenes": [
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium18.jpg",
+      "archivo": "imagenes/meadowlands_stadium18.jpg",
+      "fecha": "20.01.2014",
+      "atribucion": "© Anthony Quintano ( CC BY 2.0 )",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 1000x1500px, 399 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium18m.jpg",
+      "archivo": "imagenes/meadowlands_stadium18m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium03.jpg",
+      "archivo": "imagenes/meadowlands_stadium03.jpg",
+      "fecha": "09.06.2012",
+      "atribucion": "© joevare",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 571x1600px, 141 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium03m.jpg",
+      "archivo": "imagenes/meadowlands_stadium03m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium04.jpg",
+      "archivo": "imagenes/meadowlands_stadium04.jpg",
+      "fecha": "09.06.2012",
+      "atribucion": "© joevare",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 740x1600px, 261 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium04m.jpg",
+      "archivo": "imagenes/meadowlands_stadium04m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium01.jpg",
+      "archivo": "imagenes/meadowlands_stadium01.jpg",
+      "fecha": "12.03.2011",
+      "atribucion": "© Doug Kerr (cc: by-sa)",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 1200x1600px, 220 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium01m.jpg",
+      "archivo": "imagenes/meadowlands_stadium01m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium02.jpg",
+      "archivo": "imagenes/meadowlands_stadium02.jpg",
+      "fecha": "26.08.2012",
+      "atribucion": "© Matthew D. Britt (cc: by-nc-sa)",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 768x1024px, 113 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium02m.jpg",
+      "archivo": "imagenes/meadowlands_stadium02m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium05.jpg",
+      "archivo": "imagenes/meadowlands_stadium05.jpg",
+      "fecha": "26.08.2012",
+      "atribucion": "© Matthew D. Britt (cc: by-nc-sa)",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 768x1024px, 101 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium05m.jpg",
+      "archivo": "imagenes/meadowlands_stadium05m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium06.jpg",
+      "archivo": "imagenes/meadowlands_stadium06.jpg",
+      "fecha": "07.02.2012",
+      "atribucion": "© Schen Photography (cc: by)",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 1054x1600px, 241 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium06m.jpg",
+      "archivo": "imagenes/meadowlands_stadium06m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium07.jpg",
+      "archivo": "imagenes/meadowlands_stadium07.jpg",
+      "fecha": "27.03.2011",
+      "atribucion": "© joevare (cc: by-nd)",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 911x1600px, 188 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium07m.jpg",
+      "archivo": "imagenes/meadowlands_stadium07m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium08.jpg",
+      "archivo": "imagenes/meadowlands_stadium08.jpg",
+      "fecha": "04.12.2009",
+      "atribucion": "© joevare (cc: by-nd)",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 1200x1600px, 309 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium08m.jpg",
+      "archivo": "imagenes/meadowlands_stadium08m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium09.jpg",
+      "archivo": "imagenes/meadowlands_stadium09.jpg",
+      "fecha": "15.05.2010",
+      "atribucion": "© section215 (cc: by)",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 1063x1600px, 424 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium09m.jpg",
+      "archivo": "imagenes/meadowlands_stadium09m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium10.jpg",
+      "archivo": "imagenes/meadowlands_stadium10.jpg",
+      "fecha": "15.05.2010",
+      "atribucion": "© section215 (cc: by)",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 930x1400px, 353 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium10m.jpg",
+      "archivo": "imagenes/meadowlands_stadium10m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium11.jpg",
+      "archivo": "imagenes/meadowlands_stadium11.jpg",
+      "fecha": "15.05.2010",
+      "atribucion": "© section215 (cc: by)",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 930x1400px, 305 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium11m.jpg",
+      "archivo": "imagenes/meadowlands_stadium11m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium12.jpg",
+      "archivo": "imagenes/meadowlands_stadium12.jpg",
+      "fecha": "15.05.2010",
+      "atribucion": "© section215 (cc: by)",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 930x1400px, 331 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium12m.jpg",
+      "archivo": "imagenes/meadowlands_stadium12m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium14.jpg",
+      "archivo": "imagenes/meadowlands_stadium14.jpg",
+      "fecha": "04.12.2009",
+      "atribucion": "© joevare (cc: by-nd)",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 1050x1400px, 333 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium14m.jpg",
+      "archivo": "imagenes/meadowlands_stadium14m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium15.jpg",
+      "archivo": "imagenes/meadowlands_stadium15.jpg",
+      "fecha": "04.12.2009",
+      "atribucion": "© joevare (cc: by-nd)",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 1200x1600px, 292 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium15m.jpg",
+      "archivo": "imagenes/meadowlands_stadium15m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium13.jpg",
+      "archivo": "imagenes/meadowlands_stadium13.jpg",
+      "fecha": "15.05.2010",
+      "atribucion": "© section215 (cc: by)",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 930x1400px, 310 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium13m.jpg",
+      "archivo": "imagenes/meadowlands_stadium13m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium16.jpg",
+      "archivo": "imagenes/meadowlands_stadium16.jpg",
+      "fecha": "21.10.2012",
+      "atribucion": "© Matthew D. Britt (cc: by-nc-sa)",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 1050x1400px, 398 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium16m.jpg",
+      "archivo": "imagenes/meadowlands_stadium16m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium17.jpg",
+      "archivo": "imagenes/meadowlands_stadium17.jpg",
+      "fecha": "09.06.2012",
+      "atribucion": "© Hari Menon (cc: by-nc-sa)",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 943x1400px, 324 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium17m.jpg",
+      "archivo": "imagenes/meadowlands_stadium17m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium18.jpg",
+      "archivo": "imagenes/meadowlands_stadium18.jpg",
+      "fecha": "20.01.2014",
+      "atribucion": "© Anthony Quintano ( CC BY 2.0 )",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 1000x1500px, 399 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium18m.jpg",
+      "archivo": "imagenes/meadowlands_stadium18m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium03.jpg",
+      "archivo": "imagenes/meadowlands_stadium03.jpg",
+      "fecha": "09.06.2012",
+      "atribucion": "© joevare",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 571x1600px, 141 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium03m.jpg",
+      "archivo": "imagenes/meadowlands_stadium03m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium04.jpg",
+      "archivo": "imagenes/meadowlands_stadium04.jpg",
+      "fecha": "09.06.2012",
+      "atribucion": "© joevare",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 740x1600px, 261 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium04m.jpg",
+      "archivo": "imagenes/meadowlands_stadium04m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium01.jpg",
+      "archivo": "imagenes/meadowlands_stadium01.jpg",
+      "fecha": "12.03.2011",
+      "atribucion": "© Doug Kerr (cc: by-sa)",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 1200x1600px, 220 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium01m.jpg",
+      "archivo": "imagenes/meadowlands_stadium01m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium02.jpg",
+      "archivo": "imagenes/meadowlands_stadium02.jpg",
+      "fecha": "26.08.2012",
+      "atribucion": "© Matthew D. Britt (cc: by-nc-sa)",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 768x1024px, 113 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium02m.jpg",
+      "archivo": "imagenes/meadowlands_stadium02m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium05.jpg",
+      "archivo": "imagenes/meadowlands_stadium05.jpg",
+      "fecha": "26.08.2012",
+      "atribucion": "© Matthew D. Britt (cc: by-nc-sa)",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 768x1024px, 101 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium05m.jpg",
+      "archivo": "imagenes/meadowlands_stadium05m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium06.jpg",
+      "archivo": "imagenes/meadowlands_stadium06.jpg",
+      "fecha": "07.02.2012",
+      "atribucion": "© Schen Photography (cc: by)",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 1054x1600px, 241 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium06m.jpg",
+      "archivo": "imagenes/meadowlands_stadium06m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium07.jpg",
+      "archivo": "imagenes/meadowlands_stadium07.jpg",
+      "fecha": "27.03.2011",
+      "atribucion": "© joevare (cc: by-nd)",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 911x1600px, 188 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium07m.jpg",
+      "archivo": "imagenes/meadowlands_stadium07m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium08.jpg",
+      "archivo": "imagenes/meadowlands_stadium08.jpg",
+      "fecha": "04.12.2009",
+      "atribucion": "© joevare (cc: by-nd)",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 1200x1600px, 309 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium08m.jpg",
+      "archivo": "imagenes/meadowlands_stadium08m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium09.jpg",
+      "archivo": "imagenes/meadowlands_stadium09.jpg",
+      "fecha": "15.05.2010",
+      "atribucion": "© section215 (cc: by)",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 1063x1600px, 424 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium09m.jpg",
+      "archivo": "imagenes/meadowlands_stadium09m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium10.jpg",
+      "archivo": "imagenes/meadowlands_stadium10.jpg",
+      "fecha": "15.05.2010",
+      "atribucion": "© section215 (cc: by)",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 930x1400px, 353 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium10m.jpg",
+      "archivo": "imagenes/meadowlands_stadium10m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium11.jpg",
+      "archivo": "imagenes/meadowlands_stadium11.jpg",
+      "fecha": "15.05.2010",
+      "atribucion": "© section215 (cc: by)",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 930x1400px, 305 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium11m.jpg",
+      "archivo": "imagenes/meadowlands_stadium11m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium12.jpg",
+      "archivo": "imagenes/meadowlands_stadium12.jpg",
+      "fecha": "15.05.2010",
+      "atribucion": "© section215 (cc: by)",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 930x1400px, 331 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium12m.jpg",
+      "archivo": "imagenes/meadowlands_stadium12m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium14.jpg",
+      "archivo": "imagenes/meadowlands_stadium14.jpg",
+      "fecha": "04.12.2009",
+      "atribucion": "© joevare (cc: by-nd)",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 1050x1400px, 333 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium14m.jpg",
+      "archivo": "imagenes/meadowlands_stadium14m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium15.jpg",
+      "archivo": "imagenes/meadowlands_stadium15.jpg",
+      "fecha": "04.12.2009",
+      "atribucion": "© joevare (cc: by-nd)",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 1200x1600px, 292 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium15m.jpg",
+      "archivo": "imagenes/meadowlands_stadium15m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium13.jpg",
+      "archivo": "imagenes/meadowlands_stadium13.jpg",
+      "fecha": "15.05.2010",
+      "atribucion": "© section215 (cc: by)",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 930x1400px, 310 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium13m.jpg",
+      "archivo": "imagenes/meadowlands_stadium13m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium16.jpg",
+      "archivo": "imagenes/meadowlands_stadium16.jpg",
+      "fecha": "21.10.2012",
+      "atribucion": "© Matthew D. Britt (cc: by-nc-sa)",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 1050x1400px, 398 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium16m.jpg",
+      "archivo": "imagenes/meadowlands_stadium16m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium17.jpg",
+      "archivo": "imagenes/meadowlands_stadium17.jpg",
+      "fecha": "09.06.2012",
+      "atribucion": "© Hari Menon (cc: by-nc-sa)",
+      "alt": "MetLife Stadium (New Meadowlands Stadium): 943x1400px, 324 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/meadowlands_stadium/meadowlands_stadium17m.jpg",
+      "archivo": "imagenes/meadowlands_stadium17m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    }
+  ],
+  "total_imagenes": 72,
+  "noticias_relacionadas": [],
+  "notas_legales": "Textos e imágenes © sus autores / StadiumDB. Revisar licencias antes de publicar. Solo archivo de trabajo interno."
+}

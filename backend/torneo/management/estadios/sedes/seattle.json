@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "modelo": "torneo.Sede",
+  "generado_at": "2026-05-28T14:01:19.783538+00:00",
+  "fuente_stadiumdb": "seahawks_stadium",
+  "nombre": "Seattle",
+  "slug": "seattle",
+  "ciudad_principal": "Seattle",
+  "ciudad_estadio": "Seattle",
+  "region_estado": "Washington",
+  "codigo_pais": "US",
+  "latitud": 47.6062,
+  "longitud": -122.3321,
+  "zona_horaria": "America/Los_Angeles",
+  "descripcion": "Seattle, situada en el estado de Washington, es una ciudad vibrante conocida por su entorno natural espectacular entre el lago Washington y el Puget Sound, y su icónico Space Needle. Es un centro de innovación tecnológica y cultura, con una rica historia musical y una activa comunidad deportiva.",
+  "contexto_mundialista": "Seattle será una de las ciudades anfitrionas del Mundial 2026, aprovechando su experiencia en organizar eventos deportivos de gran magnitud. Su famoso estadio, Lumen Field, es reconocido por su atmósfera electrizante y acogerá varios partidos importantes del torneo, siendo un punto clave para los aficionados al fútbol en el noroeste de Estados Unidos.",
+  "clima_general": "Seattle presenta un clima oceánico, con inviernos húmedos y fríos y veranos suaves y secos. La lluvia es frecuente en otoño e invierno, pero en verano las precipitaciones disminuyen, dejando días soleados y temperaturas agradables.",
+  "activa": true,
+  "imagen_principal": "/sedes/seattle.jpg"
+}

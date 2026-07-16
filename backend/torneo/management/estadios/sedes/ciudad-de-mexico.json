@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "modelo": "torneo.Sede",
+  "generado_at": "2026-05-28T13:59:31.485205+00:00",
+  "fuente_stadiumdb": "estadio_azteca",
+  "nombre": "Ciudad de México",
+  "slug": "ciudad-de-mexico",
+  "ciudad_principal": "Ciudad de México",
+  "ciudad_estadio": "Coyoacán",
+  "region_estado": "Ciudad de México",
+  "codigo_pais": "MX",
+  "latitud": 19.4326,
+  "longitud": -99.1332,
+  "zona_horaria": "America/Mexico_City",
+  "descripcion": "La Ciudad de México es la capital de México y uno de los centros culturales y financieros más importantes de América Latina. Rica en historia, la ciudad ofrece una mezcla vibrante de arquitectura colonial y moderna, museos de clase mundial y una escena gastronómica diversa. Es un destino popular tanto para turistas como para los aficionados al fútbol, especialmente en torno al Estadio Azteca.",
+  "contexto_mundialista": "El Mundial 2026 marca la tercera vez que la Ciudad de México será sede de un torneo de esta magnitud, después de 1970 y 1986. El emblemático Estadio Azteca ha sido testigo de momentos históricos en el fútbol, incluyendo las hazañas de Pelé y Maradona, y será uno de los principales escenarios del evento.",
+  "clima_general": "El clima en la Ciudad de México durante junio y julio es generalmente cálido y húmedo, con temperaturas promedio que oscilan entre los 13°C y 25°C. Es recomendable estar preparado para lluvias ocasionales, ya que es temporada de lluvias en la región.",
+  "activa": true,
+  "imagen_principal": "/sedes/ciudad_mexico.jpg"
+}

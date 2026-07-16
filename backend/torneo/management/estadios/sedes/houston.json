@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "modelo": "torneo.Sede",
+  "generado_at": "2026-05-28T14:01:07.959824+00:00",
+  "fuente_stadiumdb": "reliant_stadium",
+  "nombre": "Houston",
+  "slug": "houston",
+  "ciudad_principal": "Houston",
+  "ciudad_estadio": "Houston",
+  "region_estado": "Texas",
+  "codigo_pais": "US",
+  "latitud": 29.7604,
+  "longitud": -95.3698,
+  "zona_horaria": "America/Chicago",
+  "descripcion": "Houston es una de las ciudades más grandes de Estados Unidos, ubicada en la costa sureste de Texas. Es un importante puerto y centro económico gracias a su proximidad al Golfo de México. La ciudad destaca por su multiculturalismo, reflejado en su diversidad étnica y culinaria. Además, es un centro clave para la industria del petróleo y la energía.",
+  "contexto_mundialista": "Durante el Mundial 2026, Houston será un punto neurálgico para el fútbol, recibiendo a miles de aficionados de todo el mundo. La ciudad se prepara para albergar múltiples partidos, incluyendo importantes encuentros de fases iniciales y eliminatorias, demostrando su capacidad para organizar eventos de gran magnitud.",
+  "clima_general": "Houston tiene un clima subtropical, con veranos calurosos y húmedos. En junio y julio, las temperaturas suelen ser altas, alcanzando fácilmente los 35 °C, lo que sugiere que los visitantes deben estar preparados para el calor.",
+  "activa": true,
+  "imagen_principal": "/sedes/houston.jpg"
+}

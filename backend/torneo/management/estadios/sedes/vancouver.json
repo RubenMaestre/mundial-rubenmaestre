@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "modelo": "torneo.Sede",
+  "generado_at": "2026-05-28T14:02:36.565534+00:00",
+  "fuente_stadiumdb": "bc_place",
+  "nombre": "Vancouver",
+  "slug": "vancouver",
+  "ciudad_principal": "Vancouver",
+  "ciudad_estadio": "Vancouver",
+  "region_estado": "British Columbia",
+  "codigo_pais": "CA",
+  "latitud": 49.2827,
+  "longitud": -123.1207,
+  "zona_horaria": "America/Vancouver",
+  "descripcion": "Vancouver, ubicada en la provincia de Columbia Británica, es una ciudad vibrante y multicultural, conocida por sus impresionantes paisajes naturales y su activa vida urbana. Rodeada de montañas y océano, ofrece a los visitantes una combinación única de actividades al aire libre y cultura cosmopolita.",
+  "contexto_mundialista": "Vancouver será un punto clave durante el Mundial 2026, demostrando la capacidad de Canadá para albergar grandes eventos internacionales en un entorno moderno y acogedor. La ciudad vibrará con la pasión del fútbol mientras recibe a miles de aficionados de todo el mundo.",
+  "clima_general": "En junio y julio, Vancouver disfruta de un clima templado y agradable, con temperaturas que suelen oscilar entre 15°C y 25°C. Es un buen momento para explorar la ciudad y sus alrededores.",
+  "activa": true,
+  "imagen_principal": "/sedes/vancouver.jpg"
+}

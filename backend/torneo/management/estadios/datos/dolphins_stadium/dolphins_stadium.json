@@ -1,0 +1,1344 @@
+{
+  "version": 1,
+  "scraped_at": "2026-05-28T13:39:50.121965+00:00",
+  "fuente": {
+    "sitio": "stadiumdb.com",
+    "indice": "https://stadiumdb.com/tournaments/world_cup/2026",
+    "torneo": "https://stadiumdb.com/tournaments/world_cup/2026/dolphins_stadium",
+    "perfil": "https://stadiumdb.com/stadiums/usa/dolphins_stadium"
+  },
+  "slug": "dolphins_stadium",
+  "pais_imagenes_stadiumdb": "usa",
+  "indice": {
+    "nombre_torneo": "Miami Stadium",
+    "slug_torneo": "dolphins_stadium",
+    "url_torneo": "https://stadiumdb.com/tournaments/world_cup/2026/dolphins_stadium",
+    "ciudad": "Miami",
+    "pais_tabla": "",
+    "codigo_pais_iso": "us",
+    "capacidad_torneo": 65000
+  },
+  "torneo": {
+    "url": "https://stadiumdb.com/tournaments/world_cup/2026/dolphins_stadium",
+    "nombre_fifa": "Miami Stadium",
+    "nombre_real_hint": "",
+    "url_perfil": "https://stadiumdb.com/stadiums/usa/dolphins_stadium",
+    "resumen_tabla": {
+      "tournament_capacity": "65 000",
+      "country": "United States of America",
+      "city": "Miami",
+      "clubs": "Miami Dolphins"
+    },
+    "partidos_en_estadio": [
+      {
+        "fixture": "Saudi Arabia – Uruguay",
+        "asistencia": "",
+        "fecha_local": "15 June 6:00 PM UTC−4",
+        "fase": "Group H",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-saudi-arabia-vs-uruguay"
+      },
+      {
+        "fixture": "Uruguay – Cape Verde",
+        "asistencia": "",
+        "fecha_local": "21 June 6:00 PM UTC−4",
+        "fase": "Group H",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-uruguay-vs-cape-verde"
+      },
+      {
+        "fixture": "Scotland – Brazil",
+        "asistencia": "",
+        "fecha_local": "24 June 6:00 PM UTC−4",
+        "fase": "Group C",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-brazil-vs-scotland"
+      },
+      {
+        "fixture": "Colombia – Portugal",
+        "asistencia": "",
+        "fecha_local": "27 June 7:30 PM UTC−4",
+        "fase": "Group K",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-portugal-vs-colombia"
+      },
+      {
+        "fixture": "1J – 2H",
+        "asistencia": "",
+        "fecha_local": "3 July 6:00 PM UTC−4",
+        "fase": "Round of 32",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-round-of-32-miami-03-07"
+      },
+      {
+        "fixture": "–",
+        "asistencia": "",
+        "fecha_local": "11 July 5:00 PM UTC−4",
+        "fase": "Quarterfinal",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-quarterfinal-miami"
+      },
+      {
+        "fixture": "–",
+        "asistencia": "",
+        "fecha_local": "18 July 5:00 PM UTC−4",
+        "fase": "3rd place game",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-3rd-place-game"
+      }
+    ],
+    "introduccion": [],
+    "secciones": [
+      {
+        "titulo": "What matches will take place at Miami Stadium during the 2026 World Cup?",
+        "parrafos": [],
+        "bloque_h2": "Miami Stadium – tournament stadium description"
+      },
+      {
+        "titulo": "What will be called Hard Rock Stadium during the 2026 World Cup?",
+        "parrafos": [
+          "During the 2026 World Cup, Hard Rock Stadium will be called Miami Stadium. This name change is in line with FIFA practices, which require the use of neutral stadium names during international tournaments. The purpose of these regulations is to avoid conflicts with the tournament's official sponsors and ensure that the names of sports venues do not promote specific commercial brands unrelated to the event."
+        ]
+      },
+      {
+        "titulo": "What changes will need to take place at Hard Rock Stadium before the 2026 World Cup?",
+        "parrafos": [
+          "Before the start of the World Cup, all stadiums will have to undergo tests to demonstrate they meet FIFA's detailed requirements for such a major event. Changes made to the venues in this regard may include the modernization of the playing surface, seating improvements, enhanced accessibility, and updates to stadium technology and security systems to ensure the arenas meet FIFA's international standards."
+        ]
+      },
+      {
+        "titulo": "How will Hard Rock Stadium be used for the 2026 World Cup?",
+        "parrafos": [
+          "Hard Rock Stadium will host 4 group stage matches on June 15, 21, 24, and 27. Additionally, a Round of 32 match (July 3), a quarterfinal (July 11), and the third-place match (July 18) will be played there."
+        ]
+      },
+      {
+        "titulo": "What hours will the 2026 World Cup games at Hard Rock Stadium be broadcast?",
+        "parrafos": [
+          "The 2026 World Cup matches at Hard Rock Stadium in Florida are likely to be played at 12:00, 15:00, 18:00, and 21:00 local time (Eastern Time). Converting these times to UK time (BST), the matches will be available for viewing at 17:00, 20:00, 23:00, and 02:00 the following day. In Australia (AEST), they will be available for viewing at 02:00, 05:00, 08:00, and 11:00 the following day."
+        ]
+      },
+      {
+        "titulo": "Where is Hard Rock Stadium, the 2026 World Cup stadium, located?",
+        "parrafos": [
+          "Hard Rock Stadium is located in Miami Gardens, on the outskirts of Miami, Florida, USA. The stadium is situated at 347 Don Shula Drive, near the I-95 interstate highway and Florida's Turnpike. Thanks to its convenient location, it is easily accessible for both Miami residents and visitors."
+        ]
+      },
+      {
+        "titulo": "What features Hard Rock Stadium, the 2026 World Cup stadium?",
+        "parrafos": [
+          "Opened in 1987, the stadium has undergone numerous renovations. The latest, in 2015, included the installation of video boards in each corner of the stadium, additional suites, and a canopy over the main seating areas. As part of the renovation, the stadium's capacity was reduced from 75,000 to 65,000 seats. In January 2020, the SkyView gondola ride was opened at the stadium, running along the southern side of the stadium complex and offering views of the stadium grounds and the Miami skyline. Since 2022, Hard Rock Stadium has also been home to the Miami International Autodrome, a temporary race track used during the Formula 1 Miami Grand Prix.",
+          "On August 17, 2016, the Dolphins announced that the naming rights were sold to Hard Rock Cafe International, and the stadium would be renamed Hard Rock Stadium. The new name was particularly mocked by Florida State Seminoles fans because the Seminole Tribe of Florida owns the Hard Rock Cafe chain, and the stadium is home to their rival, the University of Miami Hurricanes.",
+          "This website is not affiliated with or endorsed by the tournament organizers or FIFA. Tickets are sold through our ticket marketplace which feeds from integrations with ticket aggregators",
+          "You can learn more about Hard Rock Stadium from the presentation of this stadium on our site"
+        ]
+      }
+    ]
+  },
+  "perfil": {
+    "url": "https://stadiumdb.com/stadiums/usa/dolphins_stadium",
+    "nombre": "Hard Rock Stadium (Dolphins Stadium)",
+    "resumen_tabla": {
+      "capacity": "65 326",
+      "capacity_detalle": "27,397 (Lower ring)",
+      "capacity_detalle_detalle": "34,736 (Upper ring)",
+      "capacity_detalle_detalle_detalle": "3,198 (in 193 skyboxes) (VIP seats)",
+      "capacity_detalle_detalle_detalle_detalle": "10,209 (Business seats)",
+      "capacity_detalle_detalle_detalle_detalle_detalle": "150 (Press seats)",
+      "capacity_detalle_detalle_detalle_detalle_detalle_detalle": "300 (Disabled seats)",
+      "country": "United States of America",
+      "city": "Miami",
+      "clubs": "Miami Dolphins",
+      "other_names": "Joe Robbie Stadium (1987–96), Pro Player Park (1996), Pro Player Stadium (1996–2005), Dolphins Stadium (2005–2006), Dolphin Stadium (2006–2009), Land Shark Stadium (2009–2010), Sun Life Stadium (2010–2016)",
+      "inauguration": "16/08/1987 (Miami Dolphins – Chicago Bears)",
+      "renovations": "1993, 2006–2007, 2009–2010, 2015–2016",
+      "record_attendance": "80,120 (2013 BCS National Championship Game, 07/01/2013)",
+      "design": "Populous (1987), HOK Architecture (2016)",
+      "cost": "$115 million (1987), $550 million (2016)",
+      "address": "347 Don Shula Drive, Miami Gardens, Florida 33056"
+    },
+    "secciones": []
+  },
+  "imagenes": [
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium40.jpg",
+      "archivo": "imagenes/dolphins_stadium40.jpg",
+      "fecha": "25.05.2022",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1000x1778px, 364 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium40m.jpg",
+      "archivo": "imagenes/dolphins_stadium40m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium41.jpg",
+      "archivo": "imagenes/dolphins_stadium41.jpg",
+      "fecha": "25.05.2022",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1000x1778px, 351 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium41m.jpg",
+      "archivo": "imagenes/dolphins_stadium41m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium42.jpg",
+      "archivo": "imagenes/dolphins_stadium42.jpg",
+      "fecha": "25.05.2022",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1000x1778px, 232 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium42m.jpg",
+      "archivo": "imagenes/dolphins_stadium42m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium43.jpg",
+      "archivo": "imagenes/dolphins_stadium43.jpg",
+      "fecha": "25.05.2022",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1000x1778px, 243 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium43m.jpg",
+      "archivo": "imagenes/dolphins_stadium43m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium44.jpg",
+      "archivo": "imagenes/dolphins_stadium44.jpg",
+      "fecha": "25.05.2022",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1000x1778px, 224 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium44m.jpg",
+      "archivo": "imagenes/dolphins_stadium44m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium45.jpg",
+      "archivo": "imagenes/dolphins_stadium45.jpg",
+      "fecha": "25.05.2022",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1000x1778px, 277 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium45m.jpg",
+      "archivo": "imagenes/dolphins_stadium45m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium28.jpg",
+      "archivo": "imagenes/dolphins_stadium28.jpg",
+      "fecha": "17.11.2016",
+      "atribucion": "© Kev Cook",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 727x1024px, 106 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium28m.jpg",
+      "archivo": "imagenes/dolphins_stadium28m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium29.jpg",
+      "archivo": "imagenes/dolphins_stadium29.jpg",
+      "fecha": "24.09.2016",
+      "atribucion": "© Keith J Semmelink",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1065x1600px, 305 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium29m.jpg",
+      "archivo": "imagenes/dolphins_stadium29m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium09.jpg",
+      "archivo": "imagenes/dolphins_stadium09.jpg",
+      "fecha": "01.09.2016",
+      "atribucion": "© Tom Garfinkel",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 635x941px, 72 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium09m.jpg",
+      "archivo": "imagenes/dolphins_stadium09m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium30.jpg",
+      "archivo": "imagenes/dolphins_stadium30.jpg",
+      "fecha": "15.10.2016",
+      "atribucion": "© Jorge Molina",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1066x1600px, 315 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium30m.jpg",
+      "archivo": "imagenes/dolphins_stadium30m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium31.jpg",
+      "archivo": "imagenes/dolphins_stadium31.jpg",
+      "fecha": "15.10.2016",
+      "atribucion": "© Jorge Molina",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1067x1600px, 269 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium31m.jpg",
+      "archivo": "imagenes/dolphins_stadium31m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium10.jpg",
+      "archivo": "imagenes/dolphins_stadium10.jpg",
+      "fecha": "01.09.2016",
+      "atribucion": "© Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 540x960px, 108 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium10m.jpg",
+      "archivo": "imagenes/dolphins_stadium10m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium11.jpg",
+      "archivo": "imagenes/dolphins_stadium11.jpg",
+      "fecha": "",
+      "atribucion": "08.2016 © Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1080x1920px, 365 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium11m.jpg",
+      "archivo": "imagenes/dolphins_stadium11m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium12.jpg",
+      "archivo": "imagenes/dolphins_stadium12.jpg",
+      "fecha": "",
+      "atribucion": "08.2016 © Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 900x1600px, 283 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium12m.jpg",
+      "archivo": "imagenes/dolphins_stadium12m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium13.jpg",
+      "archivo": "imagenes/dolphins_stadium13.jpg",
+      "fecha": "01.09.2016",
+      "atribucion": "© Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 540x960px, 120 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium13m.jpg",
+      "archivo": "imagenes/dolphins_stadium13m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium14.jpg",
+      "archivo": "imagenes/dolphins_stadium14.jpg",
+      "fecha": "01.09.2016",
+      "atribucion": "© Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 540x960px, 114 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium14m.jpg",
+      "archivo": "imagenes/dolphins_stadium14m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium15.jpg",
+      "archivo": "imagenes/dolphins_stadium15.jpg",
+      "fecha": "01.09.2016",
+      "atribucion": "© Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1080x1920px, 401 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium15m.jpg",
+      "archivo": "imagenes/dolphins_stadium15m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium16.jpg",
+      "archivo": "imagenes/dolphins_stadium16.jpg",
+      "fecha": "01.09.2016",
+      "atribucion": "© Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 540x960px, 119 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium16m.jpg",
+      "archivo": "imagenes/dolphins_stadium16m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium17.jpg",
+      "archivo": "imagenes/dolphins_stadium17.jpg",
+      "fecha": "01.09.2016",
+      "atribucion": "© Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1080x1920px, 387 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium17m.jpg",
+      "archivo": "imagenes/dolphins_stadium17m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium27.jpg",
+      "archivo": "imagenes/dolphins_stadium27.jpg",
+      "fecha": "01.09.2016",
+      "atribucion": "© Gustavo Arenas",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 622x2048px, 268 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium27m.jpg",
+      "archivo": "imagenes/dolphins_stadium27m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium32.jpg",
+      "archivo": "imagenes/dolphins_stadium32.jpg",
+      "fecha": "",
+      "atribucion": "2016 © Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1068x1600px, 410 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium32m.jpg",
+      "archivo": "imagenes/dolphins_stadium32m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium33.jpg",
+      "archivo": "imagenes/dolphins_stadium33.jpg",
+      "fecha": "",
+      "atribucion": "2016 © Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1068x1600px, 445 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium33m.jpg",
+      "archivo": "imagenes/dolphins_stadium33m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium34.jpg",
+      "archivo": "imagenes/dolphins_stadium34.jpg",
+      "fecha": "",
+      "atribucion": "2016 © Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1068x1600px, 306 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium34m.jpg",
+      "archivo": "imagenes/dolphins_stadium34m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium35.jpg",
+      "archivo": "imagenes/dolphins_stadium35.jpg",
+      "fecha": "",
+      "atribucion": "2016 © Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1068x1600px, 362 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium35m.jpg",
+      "archivo": "imagenes/dolphins_stadium35m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium36.jpg",
+      "archivo": "imagenes/dolphins_stadium36.jpg",
+      "fecha": "",
+      "atribucion": "2016 © Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1068x1600px, 359 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium36m.jpg",
+      "archivo": "imagenes/dolphins_stadium36m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium37.jpg",
+      "archivo": "imagenes/dolphins_stadium37.jpg",
+      "fecha": "",
+      "atribucion": "2016 © Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1068x1600px, 221 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium37m.jpg",
+      "archivo": "imagenes/dolphins_stadium37m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium38.jpg",
+      "archivo": "imagenes/dolphins_stadium38.jpg",
+      "fecha": "",
+      "atribucion": "2016 © Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1068x1600px, 278 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium38m.jpg",
+      "archivo": "imagenes/dolphins_stadium38m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium39.jpg",
+      "archivo": "imagenes/dolphins_stadium39.jpg",
+      "fecha": "",
+      "atribucion": "2016 © Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1068x1600px, 329 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium39m.jpg",
+      "archivo": "imagenes/dolphins_stadium39m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium18.jpg",
+      "archivo": "imagenes/dolphins_stadium18.jpg",
+      "fecha": "12.02.2012",
+      "atribucion": "© Gunther Hagleitner (cc: by)",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1071x1600px, 365 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium18m.jpg",
+      "archivo": "imagenes/dolphins_stadium18m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium19.jpg",
+      "archivo": "imagenes/dolphins_stadium19.jpg",
+      "fecha": "28.04.2013",
+      "atribucion": "© Jared (cc: by)",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1047x1600px, 221 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium19m.jpg",
+      "archivo": "imagenes/dolphins_stadium19m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium20.jpg",
+      "archivo": "imagenes/dolphins_stadium20.jpg",
+      "fecha": "26.04.2013",
+      "atribucion": "© Joey Cortez (cc: by)",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1067x1600px, 194 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium20m.jpg",
+      "archivo": "imagenes/dolphins_stadium20m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium21.jpg",
+      "archivo": "imagenes/dolphins_stadium21.jpg",
+      "fecha": "01.04.2012",
+      "atribucion": "© Ed Webster (cc: by)",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 902x1600px, 207 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium21m.jpg",
+      "archivo": "imagenes/dolphins_stadium21m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium22.jpg",
+      "archivo": "imagenes/dolphins_stadium22.jpg",
+      "fecha": "04.07.2009",
+      "atribucion": "© Baseballoogie",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1200x1600px, 280 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium22m.jpg",
+      "archivo": "imagenes/dolphins_stadium22m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium23.jpg",
+      "archivo": "imagenes/dolphins_stadium23.jpg",
+      "fecha": "04.07.2009",
+      "atribucion": "© Baseballoogie",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1200x1600px, 190 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium23m.jpg",
+      "archivo": "imagenes/dolphins_stadium23m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium24.jpg",
+      "archivo": "imagenes/dolphins_stadium24.jpg",
+      "fecha": "04.07.2009",
+      "atribucion": "© Baseballoogie",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1200x1600px, 261 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium24m.jpg",
+      "archivo": "imagenes/dolphins_stadium24m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium25.jpg",
+      "archivo": "imagenes/dolphins_stadium25.jpg",
+      "fecha": "04.07.2009",
+      "atribucion": "© Baseballoogie",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1200x1600px, 189 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium25m.jpg",
+      "archivo": "imagenes/dolphins_stadium25m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium26.jpg",
+      "archivo": "imagenes/dolphins_stadium26.jpg",
+      "fecha": "22.07.2014",
+      "atribucion": "© David Jones (cc: by)",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 901x1600px, 131 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium26m.jpg",
+      "archivo": "imagenes/dolphins_stadium26m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium40.jpg",
+      "archivo": "imagenes/dolphins_stadium40.jpg",
+      "fecha": "25.05.2022",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1000x1778px, 364 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium40m.jpg",
+      "archivo": "imagenes/dolphins_stadium40m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium41.jpg",
+      "archivo": "imagenes/dolphins_stadium41.jpg",
+      "fecha": "25.05.2022",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1000x1778px, 351 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium41m.jpg",
+      "archivo": "imagenes/dolphins_stadium41m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium42.jpg",
+      "archivo": "imagenes/dolphins_stadium42.jpg",
+      "fecha": "25.05.2022",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1000x1778px, 232 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium42m.jpg",
+      "archivo": "imagenes/dolphins_stadium42m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium43.jpg",
+      "archivo": "imagenes/dolphins_stadium43.jpg",
+      "fecha": "25.05.2022",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1000x1778px, 243 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium43m.jpg",
+      "archivo": "imagenes/dolphins_stadium43m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium44.jpg",
+      "archivo": "imagenes/dolphins_stadium44.jpg",
+      "fecha": "25.05.2022",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1000x1778px, 224 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium44m.jpg",
+      "archivo": "imagenes/dolphins_stadium44m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium45.jpg",
+      "archivo": "imagenes/dolphins_stadium45.jpg",
+      "fecha": "25.05.2022",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1000x1778px, 277 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium45m.jpg",
+      "archivo": "imagenes/dolphins_stadium45m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium28.jpg",
+      "archivo": "imagenes/dolphins_stadium28.jpg",
+      "fecha": "17.11.2016",
+      "atribucion": "© Kev Cook",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 727x1024px, 106 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium28m.jpg",
+      "archivo": "imagenes/dolphins_stadium28m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium29.jpg",
+      "archivo": "imagenes/dolphins_stadium29.jpg",
+      "fecha": "24.09.2016",
+      "atribucion": "© Keith J Semmelink",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1065x1600px, 305 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium29m.jpg",
+      "archivo": "imagenes/dolphins_stadium29m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium09.jpg",
+      "archivo": "imagenes/dolphins_stadium09.jpg",
+      "fecha": "01.09.2016",
+      "atribucion": "© Tom Garfinkel",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 635x941px, 72 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium09m.jpg",
+      "archivo": "imagenes/dolphins_stadium09m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium30.jpg",
+      "archivo": "imagenes/dolphins_stadium30.jpg",
+      "fecha": "15.10.2016",
+      "atribucion": "© Jorge Molina",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1066x1600px, 315 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium30m.jpg",
+      "archivo": "imagenes/dolphins_stadium30m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium31.jpg",
+      "archivo": "imagenes/dolphins_stadium31.jpg",
+      "fecha": "15.10.2016",
+      "atribucion": "© Jorge Molina",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1067x1600px, 269 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium31m.jpg",
+      "archivo": "imagenes/dolphins_stadium31m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium10.jpg",
+      "archivo": "imagenes/dolphins_stadium10.jpg",
+      "fecha": "01.09.2016",
+      "atribucion": "© Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 540x960px, 108 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium10m.jpg",
+      "archivo": "imagenes/dolphins_stadium10m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium11.jpg",
+      "archivo": "imagenes/dolphins_stadium11.jpg",
+      "fecha": "",
+      "atribucion": "08.2016 © Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1080x1920px, 365 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium11m.jpg",
+      "archivo": "imagenes/dolphins_stadium11m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium12.jpg",
+      "archivo": "imagenes/dolphins_stadium12.jpg",
+      "fecha": "",
+      "atribucion": "08.2016 © Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 900x1600px, 283 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium12m.jpg",
+      "archivo": "imagenes/dolphins_stadium12m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium13.jpg",
+      "archivo": "imagenes/dolphins_stadium13.jpg",
+      "fecha": "01.09.2016",
+      "atribucion": "© Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 540x960px, 120 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium13m.jpg",
+      "archivo": "imagenes/dolphins_stadium13m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium14.jpg",
+      "archivo": "imagenes/dolphins_stadium14.jpg",
+      "fecha": "01.09.2016",
+      "atribucion": "© Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 540x960px, 114 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium14m.jpg",
+      "archivo": "imagenes/dolphins_stadium14m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium15.jpg",
+      "archivo": "imagenes/dolphins_stadium15.jpg",
+      "fecha": "01.09.2016",
+      "atribucion": "© Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1080x1920px, 401 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium15m.jpg",
+      "archivo": "imagenes/dolphins_stadium15m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium16.jpg",
+      "archivo": "imagenes/dolphins_stadium16.jpg",
+      "fecha": "01.09.2016",
+      "atribucion": "© Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 540x960px, 119 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium16m.jpg",
+      "archivo": "imagenes/dolphins_stadium16m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium17.jpg",
+      "archivo": "imagenes/dolphins_stadium17.jpg",
+      "fecha": "01.09.2016",
+      "atribucion": "© Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1080x1920px, 387 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium17m.jpg",
+      "archivo": "imagenes/dolphins_stadium17m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium27.jpg",
+      "archivo": "imagenes/dolphins_stadium27.jpg",
+      "fecha": "01.09.2016",
+      "atribucion": "© Gustavo Arenas",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 622x2048px, 268 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium27m.jpg",
+      "archivo": "imagenes/dolphins_stadium27m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium32.jpg",
+      "archivo": "imagenes/dolphins_stadium32.jpg",
+      "fecha": "",
+      "atribucion": "2016 © Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1068x1600px, 410 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium32m.jpg",
+      "archivo": "imagenes/dolphins_stadium32m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium33.jpg",
+      "archivo": "imagenes/dolphins_stadium33.jpg",
+      "fecha": "",
+      "atribucion": "2016 © Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1068x1600px, 445 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium33m.jpg",
+      "archivo": "imagenes/dolphins_stadium33m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium34.jpg",
+      "archivo": "imagenes/dolphins_stadium34.jpg",
+      "fecha": "",
+      "atribucion": "2016 © Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1068x1600px, 306 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium34m.jpg",
+      "archivo": "imagenes/dolphins_stadium34m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium35.jpg",
+      "archivo": "imagenes/dolphins_stadium35.jpg",
+      "fecha": "",
+      "atribucion": "2016 © Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1068x1600px, 362 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium35m.jpg",
+      "archivo": "imagenes/dolphins_stadium35m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium36.jpg",
+      "archivo": "imagenes/dolphins_stadium36.jpg",
+      "fecha": "",
+      "atribucion": "2016 © Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1068x1600px, 359 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium36m.jpg",
+      "archivo": "imagenes/dolphins_stadium36m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium37.jpg",
+      "archivo": "imagenes/dolphins_stadium37.jpg",
+      "fecha": "",
+      "atribucion": "2016 © Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1068x1600px, 221 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium37m.jpg",
+      "archivo": "imagenes/dolphins_stadium37m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium38.jpg",
+      "archivo": "imagenes/dolphins_stadium38.jpg",
+      "fecha": "",
+      "atribucion": "2016 © Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1068x1600px, 278 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium38m.jpg",
+      "archivo": "imagenes/dolphins_stadium38m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium39.jpg",
+      "archivo": "imagenes/dolphins_stadium39.jpg",
+      "fecha": "",
+      "atribucion": "2016 © Miami Dolphins",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1068x1600px, 329 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium39m.jpg",
+      "archivo": "imagenes/dolphins_stadium39m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium18.jpg",
+      "archivo": "imagenes/dolphins_stadium18.jpg",
+      "fecha": "12.02.2012",
+      "atribucion": "© Gunther Hagleitner (cc: by)",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1071x1600px, 365 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium18m.jpg",
+      "archivo": "imagenes/dolphins_stadium18m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium19.jpg",
+      "archivo": "imagenes/dolphins_stadium19.jpg",
+      "fecha": "28.04.2013",
+      "atribucion": "© Jared (cc: by)",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1047x1600px, 221 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium19m.jpg",
+      "archivo": "imagenes/dolphins_stadium19m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium20.jpg",
+      "archivo": "imagenes/dolphins_stadium20.jpg",
+      "fecha": "26.04.2013",
+      "atribucion": "© Joey Cortez (cc: by)",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1067x1600px, 194 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium20m.jpg",
+      "archivo": "imagenes/dolphins_stadium20m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium21.jpg",
+      "archivo": "imagenes/dolphins_stadium21.jpg",
+      "fecha": "01.04.2012",
+      "atribucion": "© Ed Webster (cc: by)",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 902x1600px, 207 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium21m.jpg",
+      "archivo": "imagenes/dolphins_stadium21m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium22.jpg",
+      "archivo": "imagenes/dolphins_stadium22.jpg",
+      "fecha": "04.07.2009",
+      "atribucion": "© Baseballoogie",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1200x1600px, 280 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium22m.jpg",
+      "archivo": "imagenes/dolphins_stadium22m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium23.jpg",
+      "archivo": "imagenes/dolphins_stadium23.jpg",
+      "fecha": "04.07.2009",
+      "atribucion": "© Baseballoogie",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1200x1600px, 190 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium23m.jpg",
+      "archivo": "imagenes/dolphins_stadium23m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium24.jpg",
+      "archivo": "imagenes/dolphins_stadium24.jpg",
+      "fecha": "04.07.2009",
+      "atribucion": "© Baseballoogie",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1200x1600px, 261 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium24m.jpg",
+      "archivo": "imagenes/dolphins_stadium24m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium25.jpg",
+      "archivo": "imagenes/dolphins_stadium25.jpg",
+      "fecha": "04.07.2009",
+      "atribucion": "© Baseballoogie",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 1200x1600px, 189 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium25m.jpg",
+      "archivo": "imagenes/dolphins_stadium25m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium26.jpg",
+      "archivo": "imagenes/dolphins_stadium26.jpg",
+      "fecha": "22.07.2014",
+      "atribucion": "© David Jones (cc: by)",
+      "alt": "Hard Rock Stadium (Dolphins Stadium): 901x1600px, 131 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/dolphins_stadium/dolphins_stadium26m.jpg",
+      "archivo": "imagenes/dolphins_stadium26m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    }
+  ],
+  "total_imagenes": 148,
+  "noticias_relacionadas": [],
+  "notas_legales": "Textos e imágenes © sus autores / StadiumDB. Revisar licencias antes de publicar. Solo archivo de trabajo interno."
+}

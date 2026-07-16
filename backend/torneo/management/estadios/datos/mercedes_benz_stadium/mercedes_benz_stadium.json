@@ -1,0 +1,1578 @@
+{
+  "version": 1,
+  "scraped_at": "2026-05-28T13:39:11.071160+00:00",
+  "fuente": {
+    "sitio": "stadiumdb.com",
+    "indice": "https://stadiumdb.com/tournaments/world_cup/2026",
+    "torneo": "https://stadiumdb.com/tournaments/world_cup/2026/mercedes_benz_stadium",
+    "perfil": "https://stadiumdb.com/stadiums/usa/mercedes_benz_stadium"
+  },
+  "slug": "mercedes_benz_stadium",
+  "pais_imagenes_stadiumdb": "usa",
+  "indice": {
+    "nombre_torneo": "Atlanta Stadium",
+    "slug_torneo": "mercedes_benz_stadium",
+    "url_torneo": "https://stadiumdb.com/tournaments/world_cup/2026/mercedes_benz_stadium",
+    "ciudad": "Atlanta",
+    "pais_tabla": "",
+    "codigo_pais_iso": "us",
+    "capacidad_torneo": 75000
+  },
+  "torneo": {
+    "url": "https://stadiumdb.com/tournaments/world_cup/2026/mercedes_benz_stadium",
+    "nombre_fifa": "Atlanta Stadium",
+    "nombre_real_hint": "",
+    "url_perfil": "https://stadiumdb.com/stadiums/usa/mercedes_benz_stadium",
+    "resumen_tabla": {
+      "tournament_capacity": "75 000",
+      "country": "United States of America",
+      "city": "Atlanta",
+      "clubs": "Atlanta United FC, Atlanta Falcons"
+    },
+    "partidos_en_estadio": [
+      {
+        "fixture": "Spain – Cape Verde",
+        "asistencia": "",
+        "fecha_local": "15 June 12:00 PM UTC−4",
+        "fase": "Group H",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-spain-vs-cape-verde"
+      },
+      {
+        "fixture": "Czech Republic – South Africa",
+        "asistencia": "",
+        "fecha_local": "18 June 12:00 PM UTC−4",
+        "fase": "Group A",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-south-africa-vs-to-be-defined"
+      },
+      {
+        "fixture": "Spain – Saudi Arabia",
+        "asistencia": "",
+        "fecha_local": "21 June 12:00 PM UTC−4",
+        "fase": "Group H",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-spain-vs-saudi-arabia"
+      },
+      {
+        "fixture": "Morocco – Haiti",
+        "asistencia": "",
+        "fecha_local": "24 June 6:00 PM UTC−4",
+        "fase": "Group C",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-morocco-vs-haiti"
+      },
+      {
+        "fixture": "DR Congo – Uzbekistan",
+        "asistencia": "",
+        "fecha_local": "27 June 7:30 PM UTC−4",
+        "fase": "Group K",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-uzbekistan-vs-to-be-defined"
+      },
+      {
+        "fixture": "1L – 3E/H/I/J/K",
+        "asistencia": "",
+        "fecha_local": "1 July 12:00 PM UTC−4",
+        "fase": "Round of 32",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-round-of-32-atlanta-01-07"
+      },
+      {
+        "fixture": "–",
+        "asistencia": "",
+        "fecha_local": "7 July 12:00 PM UTC−4",
+        "fase": "Round of 16",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-round-of-16-atlanta-07-07"
+      },
+      {
+        "fixture": "–",
+        "asistencia": "",
+        "fecha_local": "15 July 3:00 PM UTC−4",
+        "fase": "Semifinal",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-semifinals-atlanta"
+      }
+    ],
+    "introduccion": [],
+    "secciones": [
+      {
+        "titulo": "What matches will take place at Atlanta Stadium during the 2026 World Cup?",
+        "parrafos": [],
+        "bloque_h2": "Atlanta Stadium – tournament stadium description"
+      },
+      {
+        "titulo": "What will Mercedes-Benz Stadium be called during the 2026 World Cup?",
+        "parrafos": [
+          "Mercedes-Benz Stadium will be called Atlanta Stadium during the 2026 World Cup. This name change is in line with FIFA's practices, which require the use of neutral stadium names during international tournaments. The purpose of these regulations is to avoid conflicts with official tournament sponsors and to ensure that the names of sports venues do not promote specific commercial brands unrelated to the event. The name Atlanta Stadium refers to the location of the stadium, a city in the eastern part of the US, Atlanta, Georgia."
+        ]
+      },
+      {
+        "titulo": "What changes will need to take place at Mercedes-Benz Stadium before the 2026 World Cup?",
+        "parrafos": [
+          "Prior to the 2026 FIFA World Cup, Mercedes-Benz Stadium in Atlanta will undergo significant upgrades. Like every other turf venue hosting the 2026 World Cup, Mercedes-Benz Stadium in Atlanta will install new turf to comply with FIFA rules. Planned to spend $200 million to upgrade Mercedes-Benz Stadium over the next few years, the work will be done in stages and will not be fully completed until the summer of 2026, when the venue will host World Cup matches.",
+          "Prior to the start of the World Cup, all stadiums will have to undergo tests to demonstrate whether they meet FIFA's detailed requirements for such a major event. Changes made to the venues as a result may include upgrades to the pitch surface, seating enhancements, improved accessibility and updates to stadium technology and security systems to ensure the arenas meet FIFA's international standards."
+        ]
+      },
+      {
+        "titulo": "How will Mercedes-Benz Stadium be used for the 2026 World Cup?",
+        "parrafos": [
+          "Mercedes-Benz Stadium in Atlanta, Georgia, will host eight matches during the 2026 FIFA World Cup, with five group stage matches scheduled for June,15, 18, 21, 24 and 27, one round of 32 match scheduled for July 1, one round of 16 match scheduled for July 7 and a semi-final match scheduled for July 15."
+        ]
+      },
+      {
+        "titulo": "What hours will the 2026 World Cup games at Mercedes-Benz Stadium be broadcast?",
+        "parrafos": [
+          "The 2026 World Cup matches at Mercedes-Benz Stadium in Atlanta are likely to be played at 12:00, 15:00, 18:00 and 21:00 local time (Eastern Time). Converting these times to UK time (BST), the matches will be available for viewing at 17:00, 20:00, 23:00 and 02:00 the following day, respectively. In Australia (AEST), they will be available for viewing at 02:00, 05:00, 08:00 and 11:00 the following day. So fans in the UK will be able to watch the matches in the evening, and at night the following day. Fans in Australia will watch the matches at night and in the morning the following day."
+        ]
+      },
+      {
+        "titulo": "Where is Mercedes-Benz Stadium, the stadium for the 2026 World Cup, located?",
+        "parrafos": [
+          "Mercedes-Benz Stadium is located in downtown Atlanta, a major city in the state of Georgia in the southeastern United States. Atlanta is one of the most important cultural, economic and educational centres of the south-eastern US region. The city is known for its cultural diversity, historical sites, southern cuisine and as an important transport and commercial hub. Mercedes-Benz Stadium is strategically located in the heart of Atlanta, adjacent to other important venues such as the Georgia World Congress Center and Centennial Olympic Park. It was the site of the 1996 Summer Olympics. The neighbourhood is also known for its business opportunities, cultural attractions and many restaurants and hotels."
+        ]
+      },
+      {
+        "titulo": "What are the characteristics of Mercedes-Benz Stadium, the stadium for the 2026 World Cup?",
+        "parrafos": [
+          "The auditorium at Mercedes-Benz Stadium is divided into two large levels, with two balconies with boxes and premium seats in between. The most valuable thing about this stadium, however, is not what the spectators sit on, but what hangs above them. The octagonal dome is a unique structure in the world, using 27,500 tonnes of steel! Of this mass, only 3,500 tonnes is weighed by the movable roof made up of 8 panels, which slides open with astonishing lightness in 12 minutes. Under the roof hangs another attraction unheard of elsewhere: a panoramic screen that uses as many as 37 million LEDs. At the time of its opening, this gave it primacy among all the screens in sports arenas, with a total area of 5793 m2. The arena's final cost approached $1.6bn, making it one of the most expensive in history.",
+          "This website is not affiliated with or endorsed by the tournament organizers or FIFA. Tickets are sold through our ticket marketplace which feeds from integrations with ticket aggregators",
+          "You can learn more about Mercedes-Benz Stadium from the presentation of this stadium on our site"
+        ]
+      }
+    ]
+  },
+  "perfil": {
+    "url": "https://stadiumdb.com/stadiums/usa/mercedes_benz_stadium",
+    "nombre": "Mercedes-Benz Stadium",
+    "resumen_tabla": {
+      "capacity": "71 000",
+      "capacity_detalle": "7,500 (Business seats)",
+      "country": "United States of America",
+      "city": "Atlanta",
+      "clubs": "Atlanta United FC, Atlanta Falcons",
+      "inauguration": "26/08/2017 (Atlanta Falcons – Arizona Cardinals)",
+      "construction": "19/05/2014 – 08/2017",
+      "cost": "$ 1.6 billion",
+      "design": "HOK, tvsdesign",
+      "contractor": "Hunt Construction Group, Holder Construction, H. J. Russell & Co. & C. D. Moody Construction Co.",
+      "address": "1 AMB Drive NW, Atlanta, GA 30313, Atlanta, USA"
+    },
+    "secciones": [
+      {
+        "titulo": "Where does Mercedes-Benz Stadium get its name from?",
+        "parrafos": [
+          "The name Mercedes-Benz Stadium comes from a naming-rights agreement between the venue’s owner, AMB Group led by Arthur Blank, and the German automobile manufacturer Mercedes-Benz. The contract was signed in 2015, while the stadium was still under construction, and functions as a long-term naming-rights deal. The financial terms were not disclosed, but U.S. media emphasized that it ranks among the most valuable agreements of its kind in American sports, underscoring the prestige of the project.",
+          "Choosing a strategic title sponsor was a key element of financing and commercializing the stadium in Atlanta. The partnership with Mercedes-Benz was intended to align the venue with a brand associated with innovation, luxury and high quality, complementing the stadium’s futuristic concept. Since opening in 2017, the name has become integral to the stadium’s identity and marketing across both the NFL and Major League Soccer, where Atlanta Falcons and Atlanta United FC play their home games.",
+          "The Mercedes-Benz logo is prominently displayed on the building’s façade and on its signature retractable roof composed of eight movable panels. Sponsor branding plays an important role in the stadium’s visual identity and is widely recognized internationally, especially during broadcasts of major sporting events. This has helped the stadium become one of the most recognizable sports venues in the United States and a symbol of modern commercial partnerships in sport."
+        ],
+        "bloque_h2": "Mercedes-Benz Stadium –\n\t\t\tstadium description"
+      },
+      {
+        "titulo": "Where is Mercedes-Benz Stadium located?",
+        "parrafos": [
+          "Mercedes-Benz Stadium is located in Atlanta, the capital of the state of Georgia in the United States. The venue stands on the west side of Downtown Atlanta, making it one of the city’s central sports and commercial landmarks. The stadium’s location is closely tied to urban development and the revitalization of Atlanta’s western downtown.",
+          "The stadium was built in the Vine City neighborhood, directly adjacent to the Georgia World Congress Center and near Centennial Olympic Park. This area is part of the so-called Entertainment District, which concentrates the city’s most important sports and events facilities and hosts major civic gatherings.",
+          "Mercedes-Benz Stadium occupies a site previously home to the Georgia Dome, the former arena of the NFL’s Atlanta Falcons. Its placement fits into the city’s urban plan to grow the downtown core as the metropolitan center of sports, business and entertainment."
+        ]
+      },
+      {
+        "titulo": "What is the seating capacity of Mercedes-Benz Stadium?",
+        "parrafos": [
+          "Mercedes-Benz Stadium has an official capacity of about 71,000 seats for NFL games played by the Atlanta Falcons. The structure was designed with a modular approach, allowing the number of seats to be adjusted for different types of events. For major sporting occasions—such as NFL playoffs, the Super Bowl or college football championships—capacity can be increased to roughly 75,000 with temporary seating.",
+          "For Major League Soccer fixtures featuring Atlanta United FC, the stadium typically operates in a closed upper level configuration, reducing capacity to around 42,500. This setup creates a more compact, intimate atmosphere for regular-season matches. For high-demand games, such as MLS playoffs or finals, the stadium opens to full configuration, pushing attendance above 70,000."
+        ]
+      },
+      {
+        "titulo": "When was Mercedes-Benz Stadium opened?",
+        "parrafos": [
+          "Mercedes-Benz Stadium officially opened on August 26, 2017, after three years of construction. The formal launch followed a ceremonial topping-off and test events designed to verify the stadium’s technical and operational systems. Groundbreaking took place in 2014, and the project was delivered as a strategic investment for the City of Atlanta and the State of Georgia, replacing the aging Georgia Dome. The opening drew significant national media attention due to the venue’s innovative architecture and advanced technology.",
+          "The first official event held at the new stadium was the Chick-fil-A Kickoff Game in college football between the Alabama Crimson Tide and Florida State Seminoles. Staged soon after opening, it drew major fan and media interest and symbolically launched the venue’s operations. On September 10, 2017, the first Major League Soccer home game took place, with Atlanta United FC debuting at the new stadium—an event that kick-started the record-breaking MLS crowds for which the stadium quickly became famous.",
+          "The first NFL game at Mercedes-Benz Stadium was played on September 17, 2017, when the Atlanta Falcons defeated the Green Bay Packers in a regular-season matchup, further marking the sporting inauguration of the venue. In the months that followed, the stadium attracted numerous major sporting and entertainment events, rapidly becoming one of the most active multi-purpose arenas in the United States. Thanks to a carefully phased opening, Mercedes-Benz Stadium earned an immediate reputation as a modern, efficient venue fully prepared to host top-tier events."
+        ]
+      },
+      {
+        "titulo": "Who uses Mercedes-Benz Stadium on a daily basis?",
+        "parrafos": [
+          "Mercedes-Benz Stadium is the home venue for two professional Atlanta clubs: the Atlanta Falcons of the National Football League (NFL) and Atlanta United FC of Major League Soccer (MLS). Both teams use the stadium for their home fixtures and as an operational base for sporting and marketing activities.",
+          "The Atlanta Falcons are the primary user, as team owner Arthur Blank led the investment and manages the venue through AMB Group. The NFL club plays all regular-season and playoff games here, and the stadium was designed with American football in mind, including an advanced audiovisual setup highlighted by the unique 360-degree Halo Board, the only one of its kind in the world.",
+          "The stadium’s second permanent tenant is Atlanta United FC, which since its 2017 inception has quickly become one of MLS’s most popular clubs. The team consistently posts record soccer attendances in North America, and the venue can be converted to a soccer configuration, including concealing the upper deck to create a more compact atmosphere. Beyond these two clubs, the stadium hosts special events, but remains primarily the home of the Falcons and Atlanta United day-to-day."
+        ]
+      },
+      {
+        "titulo": "What events have taken place at Mercedes-Benz Stadium?",
+        "parrafos": [
+          "Since opening in 2017, Mercedes-Benz Stadium has staged many prestigious events of national and international importance. In its first year, it hosted the Chick-fil-A Kickoff Game and the SEC Championship Game in college football—both of which continue to be played here regularly. In 2018, the venue hosted the College Football Playoff National Championship. The largest American-football event to date was Super Bowl LIII on February 3, 2019, between the New England Patriots and Los Angeles Rams.",
+          "The stadium also plays a central role in domestic and international soccer. Since 2017 it has hosted numerous Major League Soccer matches, including playoff games featuring Atlanta United FC, which celebrated its MLS Cup title here in 2018. The venue has also staged CONCACAF Gold Cup fixtures and international friendlies, and in 2024 it was one of the stadiums for the Copa América, including the tournament’s opening match. In 2026, Mercedes-Benz Stadium will be among the host venues for the FIFA World Cup, co-hosted by the United States, Canada and Mexico.",
+          "Beyond sports, the stadium is a major entertainment and cultural hub. It regularly hosts concerts by the world’s biggest artists—such as Beyoncé, Taylor Swift, Ed Sheeran and The Weeknd. It is also used for mass events, conventions, showcases and charity functions. Thanks to its multi-purpose design, modern infrastructure and large capacity, Mercedes-Benz Stadium has become one of the most active and prestigious event venues in the United States."
+        ]
+      },
+      {
+        "titulo": "What does the architecture of Mercedes-Benz Stadium look like?",
+        "parrafos": [
+          "Mercedes-Benz Stadium features one of the most innovative and futuristic architectural forms among stadiums worldwide. Designed by HOK, the building showcases a dynamic, geometric mass inspired by a spiral motif. The façade combines vast glazed panels with aluminum cladding arranged to create a sense of motion. One signature exterior feature is the huge glass wall facing downtown Atlanta—the Window to the City —which opens the interior to the skyline and floods the stands with natural light.",
+          "The most spectacular architectural element is the unique retractable roof composed of eight triangular panels that rotate and slide in a way reminiscent of a camera aperture or a mechanical eye. This world-first solution allows the venue to transform from an enclosed stadium into an open-air arena within minutes. The roof works in concert with a natural ventilation strategy, reducing energy consumption and reinforcing the stadium’s sustainable design.",
+          "Inside, the venue is optimized for spectator comfort and modern event operations. The multi-tiered seating layout provides excellent sightlines from every seat. The visual centerpiece is the monumental circular LED display—the Halo Board—that encircles the upper edge of the roof above the field. With a circumference exceeding 330 meters, it is among the largest installations of its kind and a defining element of the stadium. Minimalist, contemporary interiors, exposed concrete and glass surfaces, and extensive commercial zones underscore the project’s cutting-edge character."
+        ]
+      },
+      {
+        "titulo": "What amenities and technological solutions does Mercedes-Benz Stadium offer?",
+        "parrafos": [
+          "Mercedes-Benz Stadium is considered one of the most technologically advanced stadiums in the world, offering a broad range of modern amenities for fans and event organizers alike. Its showpiece is the aforementioned Halo Board—the first ever ring-shaped video display encircling an entire roofline—ensuring that game information, replays and animations are visible from every section. It is complemented by the NFL’s largest array of LED boards, including exterior displays that create striking visuals for night events.",
+          "The stadium provides an advanced digital infrastructure, delivering fast, free Wi-Fi for tens of thousands of users simultaneously. A network of thousands of access points enables smooth use of mobile apps, video streaming and interactive services around the venue. Mercedes-Benz Stadium also runs an extensive cashless operation, and many concession and retail points use Grab & Go formats with automated checkout to reduce queuing times.",
+          "One distinctive amenity is the fan-friendly pricing philosophy known as Fan First Pricing, which offers food and beverages at lower, fixed prices than at most U.S. stadiums. The venue also features advanced water and energy systems, including solar panels, rainwater harvesting and energy-efficient LED lighting. As a result, Mercedes-Benz Stadium holds LEED Platinum certification, the highest green-building rating. The blend of technology, comfort and sustainability makes it a model of modern sports infrastructure."
+        ]
+      },
+      {
+        "titulo": "How can you get to Mercedes-Benz Stadium and what transport options are available?",
+        "parrafos": [
+          "Mercedes-Benz Stadium benefits from its central location in Atlanta. It is accessible via both public and private transport, enabling efficient ingress and egress during major sports and concert events. The venue sits near key city arteries such as Northside Drive and Martin Luther King Jr. Drive, facilitating car access from across the metro area. Several large on-site and nearby garages and surface lots are available, with advance online reservations offered for parking.",
+          "A crucial public transport option is the MARTA rail network (Metropolitan Atlanta Rapid Transit Authority). The closest stations—Vine City Station and GWCC/Philips Arena/CNN Center Station—are both within a short walk, leading many fans to choose rail to avoid traffic and parking constraints. Numerous MARTA bus routes in the vicinity connect the stadium with other parts of the city.",
+          "The venue is also pedestrian- and bicycle-friendly. In recent years, sidewalk and pedestrian links to the stadium have been expanded, and bike racks and bike-share docking points have been added. During major events, designated rideshare zones for services like Uber and Lyft operate as a popular alternative. Thanks to the diversity of transport options and its convenient location, the stadium remains easily accessible to both residents and visitors."
+        ]
+      },
+      {
+        "titulo": "What sporting events are held at Mercedes-Benz Stadium?",
+        "parrafos": [
+          "Mercedes-Benz Stadium hosts numerous sporting events of national and international significance. Day-to-day, it serves two professional teams: the Atlanta Falcons of the NFL and Atlanta United FC of MLS. Regular-season and playoff fixtures for both leagues are played here, and the stadium has repeatedly set MLS attendance records, establishing itself as one of the most important soccer venues in the United States.",
+          "The stadium also plays a major role in college football. It regularly stages high-profile collegiate games such as the SEC Championship Game, the Peach Bowl, the Celebration Bowl and the Chick-fil-A Kickoff Game to open the season. In 2018, it hosted the College Football Playoff National Championship, and another title game is scheduled for 2025, highlighting the venue’s importance within the college football structure.",
+          "Mercedes-Benz Stadium has also staged events at the very pinnacle of American sport. In 2019 it hosted Super Bowl LIII, one of the world’s most prominent sporting spectacles. The venue is increasingly central to international soccer as well, having hosted CONCACAF Gold Cup matches and the Copa América 2024 opening match. It has also been selected as a host venue for the 2026 FIFA World Cup, where it will stage multiple matches."
+        ]
+      },
+      {
+        "titulo": "What attendance records have been set at Mercedes-Benz Stadium?",
+        "parrafos": [
+          "Mercedes-Benz Stadium has repeatedly set attendance records in both American football and soccer. The highest official figures come from NFL games featuring the Atlanta Falcons, when the stadium operates at maximum configuration. During playoff matchups, attendance has exceeded 75,000, the highest achieved at the venue.",
+          "The stadium is equally renowned for MLS records. Atlanta United FC matches have regularly drawn the league’s largest crowds, with the club repeatedly breaking its own marks. The highest single-game attendance was recorded on August 11, 2018, against Seattle Sounders, drawing 72,243 spectators. As a result, Mercedes-Benz Stadium has hosted the most-attended matches in MLS history.",
+          "Record interest has also accompanied special events. The Copa América 2024 opener drew a massive crowd, and the 2018 MLS Cup final—won by Atlanta United in front of roughly 73,000 fans—also filled the stadium. These numbers confirm Mercedes-Benz Stadium as one of the most popular and intensively used sports venues in the United States."
+        ]
+      },
+      {
+        "titulo": "Has Mercedes-Benz Stadium undergone renovations or expansions?",
+        "parrafos": [
+          "Since opening, Mercedes-Benz Stadium has undergone several technical upgrades and refinements, though not large-scale architectural expansions. In the early period of operation, issues with the retractable roof mechanism meant that for a time the roof could not function automatically and required manual control. Work to fully mechanize and calibrate the system concluded in mid-2018, and in July the stadium demonstrated smooth opening and closing in the designed time of about eight minutes.",
+          "In subsequent years, several important infrastructure modifications and amenities were added. In 2018, additional egress doors and main entrances were installed to reduce congestion and improve crowd flow during major events. In January 2019, a pedestrian bridge over the street was completed at a cost of around $33 million, featuring an impressive glazed span and LED lighting, which improved pedestrian access to the venue.",
+          "Another upgrade involved replacing the playing surface. In 2019, the artificial turf was replaced with a new system as part of ongoing capital investment, with plans to refresh the surface roughly every two seasons. In 2024, to meet Copa América requirements, natural grass was temporarily laid over the artificial base for soccer matches. Despite these upgrades, the stadium has not seen major structural additions or a reworked building form—the adaptations have focused mainly on mechanical systems, event infrastructure and operational amenities. In recent years, the in-house production center has also been modernized—by 2024, new visual production control technologies (SMPTE 2110 systems) were implemented in the control rooms, improving broadcast execution and media event operations."
+        ]
+      },
+      {
+        "titulo": "What are the future plans for Mercedes-Benz Stadium?",
+        "parrafos": [
+          "Future plans for Mercedes-Benz Stadium focus on further developing the infrastructure and strengthening the venue’s status as one of the most advanced multi-purpose arenas in the world. In the coming years, expansions of premium areas and hospitality spaces are planned to enhance attendee comfort and increase the stadium’s commercial potential. One announced project is the creation of new exclusive areas—such as the 300 Level Club and additional hospitality lounges—to be used for NFL and MLS games as well as special events.",
+          "Ongoing plans also include continued modernization of the stadium’s technological systems. These include new LED boards at field level and expanded digital infrastructure for live sports broadcasts. The venue is also investing in innovative spectator-service solutions such as automated retail systems, expanded self-service zones and upgraded audiovisual systems to deliver even more immersive show experiences.",
+          "Mercedes-Benz Stadium is preparing for major international events, which requires meeting additional technical and organizational standards. In connection with the 2026 FIFA World Cup, natural grass will be installed for soccer, and selected areas of the stadium will be adapted to FIFA specifications. The venue will also continue collaborating with the City of Atlanta on urban projects in the surrounding area, including the expansion of the Centennial Yards district, further reinforcing its role as the region’s leading sports and entertainment hub."
+        ]
+      }
+    ]
+  },
+  "imagenes": [
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium46.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium46.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 307 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium46m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium46m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium47.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium47.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 294 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium47m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium47m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium41.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium41.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 304 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium41m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium41m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium53.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium53.jpg",
+      "fecha": "30.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 247 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium53m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium53m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium48.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium48.jpg",
+      "fecha": "30.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 271 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium48m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium48m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium40.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium40.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 274 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium40m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium40m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium51.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium51.jpg",
+      "fecha": "30.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 220 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium51m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium51m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium50.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium50.jpg",
+      "fecha": "30.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 292 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium50m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium50m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium52.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium52.jpg",
+      "fecha": "30.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 223 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium52m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium52m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium49.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium49.jpg",
+      "fecha": "30.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 217 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium49m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium49m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium39.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium39.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 235 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium39m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium39m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium43.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium43.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 262 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium43m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium43m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium42.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium42.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 297 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium42m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium42m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium44.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium44.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 282 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium44m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium44m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium45.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium45.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 267 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium45m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium45m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium55.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium55.jpg",
+      "fecha": "30.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 156 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium55m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium55m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium28.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium28.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 197 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium28m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium28m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium29.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium29.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 196 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium29m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium29m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium37.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium37.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 227 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium37m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium37m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium54.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium54.jpg",
+      "fecha": "30.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 197 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium54m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium54m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium32.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium32.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 191 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium32m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium32m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium30.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium30.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 191 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium30m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium30m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium33.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium33.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 178 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium33m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium33m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium31.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium31.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 185 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium31m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium31m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium34.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium34.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 244 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium34m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium34m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium35.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium35.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 246 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium35m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium35m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium36.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium36.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 248 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium36m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium36m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium38.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium38.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 216 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium38m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium38m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium56.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium56.jpg",
+      "fecha": "30.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 225 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium56m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium56m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium57.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium57.jpg",
+      "fecha": "30.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 185 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium57m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium57m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium07.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium07.jpg",
+      "fecha": "",
+      "atribucion": "08.2017 © Atlanta Falcons / Mercedes-Benz Stadium",
+      "alt": "Mercedes-Benz Stadium: 1066x1600px, 334 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium07m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium07m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium22.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium22.jpg",
+      "fecha": "01.01.2018",
+      "atribucion": "© elisfkc ( CC BY-SA 2.0 )",
+      "alt": "Mercedes-Benz Stadium: 1173x2000px, 772 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium22m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium22m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium05.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium05.jpg",
+      "fecha": "",
+      "atribucion": "08.2017 © Atlanta Falcons / Mercedes-Benz Stadium",
+      "alt": "Mercedes-Benz Stadium: 1000x1500px, 340 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium05m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium05m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium19.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium19.jpg",
+      "fecha": "01.01.2018",
+      "atribucion": "© elisfkc ( CC BY-SA 2.0 )",
+      "alt": "Mercedes-Benz Stadium: 1200x1600px, 429 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium19m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium19m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium59.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium59.jpg",
+      "fecha": "01.01.2018",
+      "atribucion": "© elisfkc ( CC BY-SA 2.0 )",
+      "alt": "Mercedes-Benz Stadium: 1000x1333px, 352 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium59m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium59m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium18.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium18.jpg",
+      "fecha": "01.01.2018",
+      "atribucion": "© elisfkc ( CC BY-SA 2.0 )",
+      "alt": "Mercedes-Benz Stadium: 1200x1600px, 571 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium18m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium18m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium06.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium06.jpg",
+      "fecha": "",
+      "atribucion": "08.2017 © Atlanta Falcons / Mercedes-Benz Stadium",
+      "alt": "Mercedes-Benz Stadium: 1200x1600px, 493 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium06m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium06m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium58.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium58.jpg",
+      "fecha": "24.11.2019",
+      "atribucion": "© Lisa Ferdinando, U.S. Secretary of Defense ( CC BY 2.0 )",
+      "alt": "Mercedes-Benz Stadium: 1000x1498px, 386 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium58m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium58m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium08.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium08.jpg",
+      "fecha": "",
+      "atribucion": "08.2017 © Atlanta Falcons / Mercedes-Benz Stadium",
+      "alt": "Mercedes-Benz Stadium: 708x960px, 173 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium08m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium08m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium23.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium23.jpg",
+      "fecha": "16.10.2017",
+      "atribucion": "© Bruno Valenzano",
+      "alt": "Mercedes-Benz Stadium: 810x2048px, 498 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium23m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium23m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium27.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium27.jpg",
+      "fecha": "16.10.2017",
+      "atribucion": "© Bruno Valenzano",
+      "alt": "Mercedes-Benz Stadium: 685x2048px, 436 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium27m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium27m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium46.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium46.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 307 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium46m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium46m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium47.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium47.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 294 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium47m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium47m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium41.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium41.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 304 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium41m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium41m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium53.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium53.jpg",
+      "fecha": "30.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 247 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium53m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium53m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium48.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium48.jpg",
+      "fecha": "30.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 271 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium48m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium48m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium40.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium40.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 274 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium40m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium40m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium51.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium51.jpg",
+      "fecha": "30.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 220 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium51m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium51m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium50.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium50.jpg",
+      "fecha": "30.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 292 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium50m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium50m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium52.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium52.jpg",
+      "fecha": "30.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 223 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium52m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium52m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium49.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium49.jpg",
+      "fecha": "30.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 217 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium49m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium49m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium39.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium39.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 235 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium39m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium39m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium43.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium43.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 262 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium43m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium43m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium42.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium42.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 297 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium42m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium42m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium44.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium44.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 282 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium44m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium44m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium45.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium45.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 267 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium45m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium45m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium55.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium55.jpg",
+      "fecha": "30.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 156 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium55m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium55m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium28.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium28.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 197 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium28m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium28m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium29.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium29.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 196 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium29m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium29m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium37.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium37.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 227 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium37m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium37m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium54.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium54.jpg",
+      "fecha": "30.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 197 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium54m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium54m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium32.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium32.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 191 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium32m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium32m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium30.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium30.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 191 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium30m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium30m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium33.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium33.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 178 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium33m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium33m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium31.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium31.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 185 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium31m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium31m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium34.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium34.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 244 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium34m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium34m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium35.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium35.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 246 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium35m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium35m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium36.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium36.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 248 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium36m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium36m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium38.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium38.jpg",
+      "fecha": "29.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 216 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium38m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium38m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium56.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium56.jpg",
+      "fecha": "30.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 225 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium56m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium56m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium57.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium57.jpg",
+      "fecha": "30.05.2024",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Mercedes-Benz Stadium: 1000x1778px, 185 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium57m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium57m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium07.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium07.jpg",
+      "fecha": "",
+      "atribucion": "08.2017 © Atlanta Falcons / Mercedes-Benz Stadium",
+      "alt": "Mercedes-Benz Stadium: 1066x1600px, 334 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium07m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium07m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium22.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium22.jpg",
+      "fecha": "01.01.2018",
+      "atribucion": "© elisfkc ( CC BY-SA 2.0 )",
+      "alt": "Mercedes-Benz Stadium: 1173x2000px, 772 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium22m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium22m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium05.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium05.jpg",
+      "fecha": "",
+      "atribucion": "08.2017 © Atlanta Falcons / Mercedes-Benz Stadium",
+      "alt": "Mercedes-Benz Stadium: 1000x1500px, 340 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium05m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium05m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium19.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium19.jpg",
+      "fecha": "01.01.2018",
+      "atribucion": "© elisfkc ( CC BY-SA 2.0 )",
+      "alt": "Mercedes-Benz Stadium: 1200x1600px, 429 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium19m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium19m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium59.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium59.jpg",
+      "fecha": "01.01.2018",
+      "atribucion": "© elisfkc ( CC BY-SA 2.0 )",
+      "alt": "Mercedes-Benz Stadium: 1000x1333px, 352 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium59m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium59m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium18.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium18.jpg",
+      "fecha": "01.01.2018",
+      "atribucion": "© elisfkc ( CC BY-SA 2.0 )",
+      "alt": "Mercedes-Benz Stadium: 1200x1600px, 571 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium18m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium18m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium06.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium06.jpg",
+      "fecha": "",
+      "atribucion": "08.2017 © Atlanta Falcons / Mercedes-Benz Stadium",
+      "alt": "Mercedes-Benz Stadium: 1200x1600px, 493 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium06m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium06m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium58.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium58.jpg",
+      "fecha": "24.11.2019",
+      "atribucion": "© Lisa Ferdinando, U.S. Secretary of Defense ( CC BY 2.0 )",
+      "alt": "Mercedes-Benz Stadium: 1000x1498px, 386 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium58m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium58m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium08.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium08.jpg",
+      "fecha": "",
+      "atribucion": "08.2017 © Atlanta Falcons / Mercedes-Benz Stadium",
+      "alt": "Mercedes-Benz Stadium: 708x960px, 173 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium08m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium08m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium23.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium23.jpg",
+      "fecha": "16.10.2017",
+      "atribucion": "© Bruno Valenzano",
+      "alt": "Mercedes-Benz Stadium: 810x2048px, 498 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium23m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium23m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium27.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium27.jpg",
+      "fecha": "16.10.2017",
+      "atribucion": "© Bruno Valenzano",
+      "alt": "Mercedes-Benz Stadium: 685x2048px, 436 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/mercedes_benz_stadium/mercedes_benz_stadium27m.jpg",
+      "archivo": "imagenes/mercedes_benz_stadium27m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    }
+  ],
+  "total_imagenes": 164,
+  "noticias_relacionadas": [],
+  "notas_legales": "Textos e imágenes © sus autores / StadiumDB. Revisar licencias antes de publicar. Solo archivo de trabajo interno."
+}

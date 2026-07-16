@@ -1,0 +1,1403 @@
+{
+  "version": 1,
+  "scraped_at": "2026-05-28T13:39:55.662976+00:00",
+  "fuente": {
+    "sitio": "stadiumdb.com",
+    "indice": "https://stadiumdb.com/tournaments/world_cup/2026",
+    "torneo": "https://stadiumdb.com/tournaments/world_cup/2026/gillette_stadium",
+    "perfil": "https://stadiumdb.com/stadiums/usa/gillette_stadium"
+  },
+  "slug": "gillette_stadium",
+  "pais_imagenes_stadiumdb": "usa",
+  "indice": {
+    "nombre_torneo": "Boston Stadium",
+    "slug_torneo": "gillette_stadium",
+    "url_torneo": "https://stadiumdb.com/tournaments/world_cup/2026/gillette_stadium",
+    "ciudad": "Foxborough",
+    "pais_tabla": "",
+    "codigo_pais_iso": "us",
+    "capacidad_torneo": 65000
+  },
+  "torneo": {
+    "url": "https://stadiumdb.com/tournaments/world_cup/2026/gillette_stadium",
+    "nombre_fifa": "Boston Stadium",
+    "nombre_real_hint": "",
+    "url_perfil": "https://stadiumdb.com/stadiums/usa/gillette_stadium",
+    "resumen_tabla": {
+      "tournament_capacity": "65 000",
+      "country": "United States of America",
+      "city": "Foxborough",
+      "clubs": "New England Patriots, New England Revolution"
+    },
+    "partidos_en_estadio": [
+      {
+        "fixture": "Haiti – Scotland",
+        "asistencia": "",
+        "fecha_local": "13 June 9:00 PM UTC−4",
+        "fase": "Group C",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-scotland-vs-haiti"
+      },
+      {
+        "fixture": "Iraq – Norway",
+        "asistencia": "",
+        "fecha_local": "16 June 6:00 PM UTC−4",
+        "fase": "Group I",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-norway-vs-to-be-defined"
+      },
+      {
+        "fixture": "Scotland – Morocco",
+        "asistencia": "",
+        "fecha_local": "19 June 6:00 PM UTC−4",
+        "fase": "Group C",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-morocco-vs-scotland"
+      },
+      {
+        "fixture": "England – Ghana",
+        "asistencia": "",
+        "fecha_local": "23 June 4:00 PM UTC−4",
+        "fase": "Group L",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-england-vs-ghana"
+      },
+      {
+        "fixture": "Norway – France",
+        "asistencia": "",
+        "fecha_local": "26 June 3:00 PM UTC−4",
+        "fase": "Group I",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-france-vs-norway"
+      },
+      {
+        "fixture": "1E – 3A/B/C/D/F",
+        "asistencia": "",
+        "fecha_local": "29 June 4:30 PM UTC−4",
+        "fase": "Round of 32",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-round-of-32-boston-29-06"
+      },
+      {
+        "fixture": "–",
+        "asistencia": "",
+        "fecha_local": "9 July 4:00 PM UTC−4",
+        "fase": "Quarterfinal",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-quarterfinal-boston"
+      }
+    ],
+    "introduccion": [],
+    "secciones": [
+      {
+        "titulo": "What matches will take place at Boston Stadium during the 2026 World Cup?",
+        "parrafos": [],
+        "bloque_h2": "Boston Stadium – tournament stadium description"
+      },
+      {
+        "titulo": "What will Gillette Stadium be called during the 2026 World Cup?",
+        "parrafos": [
+          "During the 2026 World Cup, Gillette Stadium will be called Boston Stadium. Such a name change is in line with FIFA practices, which require the use of neutral stadium names during international tournaments. This regulation aims to avoid conflicts with official tournament sponsors and ensure that stadium names do not promote specific commercial brands unrelated to the event. The name Boston Stadium refers to the Greater Boston area where the stadium is located."
+        ]
+      },
+      {
+        "titulo": "What changes will need to take place at Gillette Stadium before the 2026 World Cup?",
+        "parrafos": [
+          "In the fall of 2023, Gillette Stadium completed a $250 million renovation. Key parts of the project included the Gillette Stadium Lighthouse, a 22-story tower with a 360-degree observation deck open to guests year-round, and the country's largest outdoor curved video board. Other enhancements included a new entrance canopy, redesigned Hall of Fame Alley, a bridge allowing east-west movement, increased restroom facilities, and permanent food and beverage points.",
+          "Before the start of the tournament, all stadiums will need to undergo testing to demonstrate compliance with FIFA's detailed requirements for such a large event. Changes made to the venues may involve upgrading the playing surface, improving seating areas, enhancing accessibility, and updating stadium technology and security systems to meet international FIFA standards."
+        ]
+      },
+      {
+        "titulo": "How will Gillette Stadium be used for the 2026 World Cup?",
+        "parrafos": [
+          "Gillette Stadium will host a total of 7 matches during the 2026 FIFA World Cup. Five of these will be group stage matches scheduled for June 13, 16, 19, 23, and 26. Additionally, Boston will host a Round of 32 match on June 29 and one of the quarter-finals on July 9."
+        ]
+      },
+      {
+        "titulo": "What hours will the 2026 World Cup games at Gillette Stadium be broadcast?",
+        "parrafos": [
+          "The 2026 World Cup matches at Gillette Stadium in Massachusetts are likely to be played at 12:00, 15:00, 18:00, and 21:00 local time (Eastern Time). Converting these times to UK time (BST), the matches will be available for viewing at 17:00, 20:00, 23:00, and 02:00 the following day. In Australia (AEST), they will be available for viewing at 02:00, 05:00, 08:00, and 11:00 the following day."
+        ]
+      },
+      {
+        "titulo": "Where is Gillette Stadium, the 2026 World Cup stadium, located?",
+        "parrafos": [
+          "Gillette Stadium is located in Foxborough, Massachusetts, 35 km southwest of downtown Boston. During matches or other events, the venue is served by a special MBTA Commuter Rail line that connects Boston and Providence."
+        ]
+      },
+      {
+        "titulo": "What features Gillette Stadium, the 2026 World Cup stadium?",
+        "parrafos": [
+          "The venue ranks first among all NFL venues for food safety, with 0% critical violations. Food service at Gillette Stadium is handled internally rather than outsourced, overseen by David Wheeler, the Patriots' Executive Director of Food and Beverage. In commemoration of the 20th anniversary of the September 11 attacks, a memorial garden was installed outside Gillette Stadium. It features a semicircle with six flowering trees, a memorial plaque, mural, and stones honoring the victims. Until 2031, Gillette will remain the stadium's sponsor, having been associated with it since its inception in 2002.",
+          "This website is not affiliated with or endorsed by the tournament organizers or FIFA. Tickets are sold through our ticket marketplace which feeds from integrations with ticket aggregators",
+          "You can learn more about Gillette Stadium from the presentation of this stadium on our site"
+        ]
+      }
+    ]
+  },
+  "perfil": {
+    "url": "https://stadiumdb.com/stadiums/usa/gillette_stadium",
+    "nombre": "Gillette Stadium (The Razor)",
+    "resumen_tabla": {
+      "capacity": "65 878",
+      "country": "United States of America",
+      "city": "Foxborough",
+      "clubs": "New England Patriots, New England Revolution",
+      "inauguration": "11/05/2002 (NE Revolution – Dallas Burn 2–0)",
+      "construction": "24/03/2000 – 04/2002",
+      "record_attendance_mls": "61,316 (NE Revolution – LA Galaxy 2–0, 20/10/2002)",
+      "cost": "$325 million",
+      "design": "Populous",
+      "contractor": "Skanska",
+      "address": "One Patriot Place, Foxborough, MA",
+      "hints": "There is a 12-story New england's lighthouse replica behind one of the goals"
+    },
+    "secciones": [
+      {
+        "titulo": "Where does Gillette Stadium get its name from?",
+        "parrafos": [
+          "The name Gillette Stadium comes from the American brand Gillette, a world-renowned manufacturer of razors and shaving accessories. The company, which belongs to The Procter & Gamble Company (P&G), acquired the stadium’s naming rights under a sponsorship deal announced in 2002, just before the venue opened. Gillette replaced the sponsor planned during the design phase—CMGI Field—because CMGI encountered financial difficulties after the dot-com bubble burst, preventing it from fulfilling the agreement.",
+          "Gillette Stadium was built as the new home of the New England Patriots (NFL) and New England Revolution (MLS), replacing the aging Foxboro Stadium. Although the financial details of the naming-rights contract have not been officially disclosed, U.S. media have often emphasized that it is a long-term agreement of significant value, intended to tie the Gillette brand closely to professional sport. In 2010, after Gillette became part of Procter & Gamble, the agreement was extended and the stadium’s name remained unchanged—further strengthening its recognition in the sports world.",
+          "The title sponsor also has historical ties to the Foxborough area and the Commonwealth of Massachusetts, as Gillette was founded and developed its business in that state. This gave the partnership a natural, local character—a global brand with strong roots in New England.",
+          "In summary, the venue bears the name Gillette Stadium as a result of a long-term sponsorship between the stadium owner—Kraft Group—and the Gillette brand, and is a classic example of the U.S. model of commercial naming for sports facilities."
+        ],
+        "bloque_h2": "Gillette Stadium –\n\t\t\tstadium description"
+      },
+      {
+        "titulo": "Where is Gillette Stadium located?",
+        "parrafos": [
+          "Gillette Stadium is located in Foxborough (also spelled Foxboro), Massachusetts, United States. It lies about 35 kilometers (≈22 miles) south of Boston and roughly the same distance north of Providence, Rhode Island, placing it almost midway between two of New England’s major urban centers.",
+          "The stadium’s address is 1 Patriot Place, within the large Patriot Place entertainment and retail complex, which includes shops, restaurants, a hotel, a medical center, and the museum The Patriots Hall of Fame presented by Raytheon Technologies. The venue sits in a relatively quiet, suburban area away from dense urban fabric, which allows for the smooth organization of mass events.",
+          "Administratively, Foxborough is in Norfolk County, and the stadium is an important element of the region’s sporting and economic infrastructure. Although it is not in Boston proper, it is often associated with the city because it is home to the New England Patriots—one of the NFL’s most recognizable teams—and New England Revolution of Major League Soccer."
+        ]
+      },
+      {
+        "titulo": "What is the capacity of Gillette Stadium?",
+        "parrafos": [
+          "The official capacity of Gillette Stadium is 65,878 for NFL games played by the New England Patriots. This is the standard configuration, featuring permanent two-tier stands encircling the field on all sides. As such, the venue ranks mid-pack in the NFL by capacity while still offering very good sightlines from most sections.",
+          "Depending on the event, the capacity can change. For major sporting events and concerts, additional seating is installed on the field, pushing attendance to over 70,000. For New England Revolution matches in MLS, usually only the lower bowl is opened to create a more compact, atmosphere-rich crowd. Thanks to this flexibility, Gillette Stadium adapts effectively to different sporting and entertainment needs."
+        ]
+      },
+      {
+        "titulo": "When did Gillette Stadium open?",
+        "parrafos": [
+          "Gillette Stadium officially opened on September 9, 2002. Construction began in March 2000 and lasted just under two and a half years. The venue replaced the aging Foxboro Stadium, which no longer met NFL standards or the expectations of club owner Robert Kraft. The new Foxborough facility was designed as a modern sports arena with extensive commercial and business amenities, meeting the high standards of professional American football.",
+          "The first event held at the venue was a New England Revolution preseason match in May 2002, but the official opening date is tied to the start of the 2002 NFL season. On that day, the New England Patriots, then the reigning Super Bowl champions, played their first game at the new stadium against the Pittsburgh Steelers, winning 30–14. The opening of Gillette Stadium thus coincided with the beginning of the Patriots’ most successful era and launched one of the NFL’s most high-profile dynasties."
+        ]
+      },
+      {
+        "titulo": "Who uses Gillette Stadium on a day-to-day basis?",
+        "parrafos": [
+          "Day to day, the main tenant of Gillette Stadium is the New England Patriots of the NFL. Owned by the Kraft family, the team has played all of its home games at the venue since it opened in 2002. For the Patriots, the Foxborough stadium is not only the center of game operations but also houses training and organizational facilities, forming a key component of one of the most decorated franchises in NFL history.",
+          "The second permanent tenant is New England Revolution, competing in Major League Soccer (MLS). The Revolution have played their home games here since 2002 and are among the league’s longest-standing clubs. The stadium also regularly hosts other sporting events, including college football games, international soccer matches, and numerous concerts and entertainment events staged within the surrounding Patriot Place complex."
+        ]
+      },
+      {
+        "titulo": "What events have been held at Gillette Stadium?",
+        "parrafos": [
+          "Gillette Stadium has hosted many prestigious sporting and cultural events on both national and international stages. The venue regularly stages marquee NFL games, including numerous playoff matchups featuring the New England Patriots, who—during the Tom Brady and Bill Belichick era—made the stadium one of the most recognizable sports arenas in the U.S. It has also hosted AFC Championship Games, often decisive in the Patriots’ trips to the Super Bowl. In addition, Gillette Stadium has several times hosted NCAA championships at the FCS level and high-profile college football games.",
+          "The stadium also plays a major role in the history of soccer in the United States. It has been a frequent host of CONCACAF Gold Cup matches, including group stage games, quarter-finals, and semi-finals. It has staged U.S. men’s national team matches and international fixtures against teams such as Brazil, Spain, Portugal, and Mexico. Gillette Stadium was also among the hosts of Copa América Centenario 2016, staging both group matches and a quarter-final. Beyond sport, the venue regularly welcomes blockbuster concerts by global stars such as Taylor Swift, U2, Beyoncé, Metallica, and The Rolling Stones, making it one of North America’s most versatile arenas."
+        ]
+      },
+      {
+        "titulo": "What does the architecture of Gillette Stadium look like?",
+        "parrafos": [
+          "Gillette Stadium was designed in a contemporary sports style that blends functionality with elements symbolizing New England tradition. The seating forms a closed, two-tier bowl with additional premium seating on a third level, and the steep rake delivers excellent sightlines from every seat. One of the venue’s most recognizable architectural features is a tower with an observation platform and a steel bridge inspired by Boston’s historic Zakim Bridge. This structure serves a symbolic role, referencing the identity of Massachusetts, and has become a signature of the stadium.",
+          "The stadium’s façade uses modern materials such as steel, glass, and concrete, lending it the rugged, industrial character typical of U.S. sports venues. On the Patriot Place side, commercial development is visually integrated with the stadium’s structure in a seamless, aesthetic way. Gillette Stadium does not have a full roof, but most seats in the upper sections are protected from the elements. The sports lighting and multimedia systems—including enormous LED displays—are integral to the structure, underscoring the venue’s modern, spectacle-ready character. Overall, the architecture combines functional simplicity with bold symbolic accents, giving the stadium a distinctive identity among NFL arenas."
+        ]
+      },
+      {
+        "titulo": "What amenities and technological solutions does Gillette Stadium offer?",
+        "parrafos": [
+          "From its 2002 opening, Gillette Stadium was conceived as a modern facility with robust technology and a wide range of fan amenities. The stadium offers over 6,000 premium seats, including private suites and exclusive business clubs, making it one of the NFL’s leaders in commercial infrastructure. Numerous concession areas are distributed throughout the stands, and inside the venue there are conference rooms and event spaces used by the Kraft Group for business and corporate purposes. The stadium was also designed with full accessibility in mind, offering dedicated entrances, elevators, and seating for guests with disabilities.",
+          "Technologically, Gillette Stadium is considered among the most advanced sports venues in the U.S. It features a high-end sound system and modern LED video boards totaling over 1,000 square meters of display area, which were further enlarged and upgraded in 2023. The stadium provides free, high-capacity Wi-Fi capable of serving tens of thousands of users simultaneously, enabling digital services during games and events. Additional systems include advanced safety management with HD CCTV, electronic access control, and ticket scanners integrated with the mobile app. In recent years, the venue has expanded its digital ecosystem with cashless payments, dynamic information displays, and integration with the Patriots and Revolution club platforms, making it one of New England’s most modern stadiums."
+        ]
+      },
+      {
+        "titulo": "How can you get to Gillette Stadium and what transport options are available?",
+        "parrafos": [
+          "Gillette Stadium sits in Foxborough, Massachusetts, in a corridor well connected to New England’s major cities. Driving is the most common option, as the stadium is close to major state and interstate highways. U.S. Route 1 provides direct access, linking Foxborough to Boston from the north and Providence from the south. Many fans arrive by car for games and concerts, and the Patriot Place complex offers extensive parking for tens of thousands of vehicles. Due to heavy event-day traffic, special logistics and traffic-management plans are implemented to streamline entry and exit.",
+          "The stadium is also served—though on a limited basis—by public transport. For select special events such as Patriots home games and some major concerts, MBTA Commuter Rail runs special trains from Boston and Providence directly to Foxboro Station, located next to the stadium. Outside event days, train service is less frequent and regular public transport in the immediate area is limited, so most fans use cars or private transport services such as taxis or ride-sharing apps. Even so, access to the stadium is relatively convenient for residents of Massachusetts and fans traveling from across New England."
+        ]
+      },
+      {
+        "titulo": "What sporting events are held at Gillette Stadium?",
+        "parrafos": [
+          "Gillette Stadium is primarily the stage for National Football League action, hosting the New England Patriots. It was here that the Patriots celebrated the greatest triumphs of their dynasty in 2001–2019, making the stadium a symbol of NFL dominance. Regular-season and playoff games are held here, and the venue has frequently hosted the AFC Championship Game, deciding berths in the Super Bowl. The stadium also hosts selected college football events, including FCS championships and high-profile matchups involving northeastern universities.",
+          "The second sporting pillar at the venue is soccer. Since 2002, New England Revolution of MLS have played their home matches here. The stadium has hosted international soccer tournaments such as the CONCACAF Gold Cup, as well as U.S. national team fixtures. In 2016, it was among the arenas for Copa América Centenario, staging both group matches and a quarter-final. In recent years, the venue has more frequently hosted rugby events, including Major League Rugby fixtures and international test matches, further broadening its sporting profile."
+        ]
+      },
+      {
+        "titulo": "Are concerts or other cultural events held at Gillette Stadium?",
+        "parrafos": [
+          "Gillette Stadium regularly stages concerts and large cultural events, making it one of New England’s premier entertainment venues. It has hosted the biggest stars in music, including Beyoncé, U2, Bruce Springsteen, Metallica, The Rolling Stones, Elton John, Ed Sheeran, and Taylor Swift, who played three sold-out shows there in 2023 as part of The Eras Tour. The venue consistently ranks among the top U.S. outdoor concert sites by ticket sales, with music events forming a major part of its commercial activity.",
+          "Beyond concerts, the stadium hosts numerous civic, cultural, and educational events—trade shows, charity functions, winter festivals, fireworks displays, and large corporate gatherings. Gillette Stadium also serves as a setting for patriotic ceremonies, such as military events and U.S. national holiday celebrations. Thanks to the surrounding Patriot Place complex, events are enhanced with additional attractions, reinforcing the venue’s role not only in sport but also as a cultural-entertainment hub for the entire region."
+        ]
+      },
+      {
+        "titulo": "What attendance records have been set at Gillette Stadium?",
+        "parrafos": [
+          "Gillette Stadium has recorded multiple attendance records, underscoring its status as one of the nation’s premier event venues. The all-time high was set at an Ed Sheeran concert on July 1, 2023, when 71,723 fans filled the stadium. This set an absolute venue record, surpassing previous marks achieved by stars such as Taylor Swift and The Rolling Stones. High concert attendance is possible because field space can be used to exceed the venue’s nominal seating capacity.",
+          "For sporting events, the largest soccer crowd was recorded on April 27, 2024, when New England Revolution hosted Inter Miami in MLS, drawing 65,612 spectators. This was among the highest attendances in MLS history and a stadium record for non-NFL events. In American football, attendance records generally align with the official capacity and have been reached many times during NFL playoff games featuring the Patriots, especially in the club’s peak years. Such events regularly sold out, reflecting the Patriots’ immense popularity across New England. Gillette Stadium is therefore one of the most in-demand sports and entertainment venues in the United States."
+        ]
+      },
+      {
+        "titulo": "Has Gillette Stadium undergone renovations or expansions?",
+        "parrafos": [
+          "Since opening in 2002, Gillette Stadium has undergone several modernization phases, the largest of which took place in 2022–2023. This was one of the most comprehensive renovation projects in NFL stadium history, aimed at updating the venue, improving fan comfort, and increasing functionality. The work focused primarily on the north end, where the seating layout and fan areas were completely reconfigured. A new, expansive viewing terrace with panoramic sightlines over the field was created, along with a distinctive tall tower with an illuminated beacon that now serves as a new visual landmark.",
+          "A key part of the renovation was the introduction of advanced technologies and an expanded multimedia infrastructure. The stadium installed the largest video board in its history—among the largest in the NFL. The project also enlarged VIP and hospitality areas, adding new suites and business spaces, including a large glazed atrium. Internal circulation was improved with a continuous concourse enabling a full stadium loop, and gates and the stadium’s surroundings were upgraded. Together, these works have aligned Gillette Stadium with contemporary functional and commercial standards, keeping it competitive on the map of American sports venues."
+        ]
+      }
+    ]
+  },
+  "imagenes": [
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium46.jpg",
+      "archivo": "imagenes/gillette_stadium46.jpg",
+      "fecha": "08.06.2024",
+      "atribucion": "© mosi - always on tour",
+      "alt": "Gillette Stadium (The Razor): 810x1080px, 256 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium46m.jpg",
+      "archivo": "imagenes/gillette_stadium46m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium42.jpg",
+      "archivo": "imagenes/gillette_stadium42.jpg",
+      "fecha": "08.06.2024",
+      "atribucion": "© mosi - always on tour",
+      "alt": "Gillette Stadium (The Razor): 810x1080px, 282 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium42m.jpg",
+      "archivo": "imagenes/gillette_stadium42m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium44.jpg",
+      "archivo": "imagenes/gillette_stadium44.jpg",
+      "fecha": "08.06.2024",
+      "atribucion": "© mosi - always on tour",
+      "alt": "Gillette Stadium (The Razor): 810x1080px, 260 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium44m.jpg",
+      "archivo": "imagenes/gillette_stadium44m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium43.jpg",
+      "archivo": "imagenes/gillette_stadium43.jpg",
+      "fecha": "08.06.2024",
+      "atribucion": "© mosi - always on tour",
+      "alt": "Gillette Stadium (The Razor): 810x1080px, 244 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium43m.jpg",
+      "archivo": "imagenes/gillette_stadium43m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium45.jpg",
+      "archivo": "imagenes/gillette_stadium45.jpg",
+      "fecha": "08.06.2024",
+      "atribucion": "© mosi - always on tour",
+      "alt": "Gillette Stadium (The Razor): 810x1080px, 160 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium45m.jpg",
+      "archivo": "imagenes/gillette_stadium45m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium36.jpg",
+      "archivo": "imagenes/gillette_stadium36.jpg",
+      "fecha": "09.12.2023",
+      "atribucion": "© United States Naval Academy Photo Archive",
+      "alt": "Gillette Stadium (The Razor): 1000x1500px, 295 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium36m.jpg",
+      "archivo": "imagenes/gillette_stadium36m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium35.jpg",
+      "archivo": "imagenes/gillette_stadium35.jpg",
+      "fecha": "09.12.2023",
+      "atribucion": "© United States Naval Academy Photo Archive",
+      "alt": "Gillette Stadium (The Razor): 1000x1500px, 271 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium35m.jpg",
+      "archivo": "imagenes/gillette_stadium35m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium38.jpg",
+      "archivo": "imagenes/gillette_stadium38.jpg",
+      "fecha": "09.12.2023",
+      "atribucion": "© United States Naval Academy Photo Archive",
+      "alt": "Gillette Stadium (The Razor): 1000x1500px, 263 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium38m.jpg",
+      "archivo": "imagenes/gillette_stadium38m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium37.jpg",
+      "archivo": "imagenes/gillette_stadium37.jpg",
+      "fecha": "09.12.2023",
+      "atribucion": "© United States Naval Academy Photo Archive",
+      "alt": "Gillette Stadium (The Razor): 885x2000px, 233 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium37m.jpg",
+      "archivo": "imagenes/gillette_stadium37m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium39.jpg",
+      "archivo": "imagenes/gillette_stadium39.jpg",
+      "fecha": "06.03.2024",
+      "atribucion": "© Peter Theodores",
+      "alt": "Gillette Stadium (The Razor): 1000x1333px, 270 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium39m.jpg",
+      "archivo": "imagenes/gillette_stadium39m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium41.jpg",
+      "archivo": "imagenes/gillette_stadium41.jpg",
+      "fecha": "06.03.2024",
+      "atribucion": "© Peter Theodores",
+      "alt": "Gillette Stadium (The Razor): 1000x1333px, 218 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium41m.jpg",
+      "archivo": "imagenes/gillette_stadium41m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium40.jpg",
+      "archivo": "imagenes/gillette_stadium40.jpg",
+      "fecha": "06.03.2024",
+      "atribucion": "© Peter Theodores",
+      "alt": "Gillette Stadium (The Razor): 1000x1333px, 244 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium40m.jpg",
+      "archivo": "imagenes/gillette_stadium40m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium11.jpg",
+      "archivo": "imagenes/gillette_stadium11.jpg",
+      "fecha": "11.02.2007",
+      "atribucion": "© Art. N. (cc: by)",
+      "alt": "Gillette Stadium (The Razor): 1200x1600px, 409 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium11m.jpg",
+      "archivo": "imagenes/gillette_stadium11m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium12.jpg",
+      "archivo": "imagenes/gillette_stadium12.jpg",
+      "fecha": "16.01.2011",
+      "atribucion": "© Aaron Frutman (cc: by-nc)",
+      "alt": "Gillette Stadium (The Razor): 1067x1600px, 323 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium12m.jpg",
+      "archivo": "imagenes/gillette_stadium12m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium13.jpg",
+      "archivo": "imagenes/gillette_stadium13.jpg",
+      "fecha": "21.05.2013",
+      "atribucion": "© muffett68",
+      "alt": "Gillette Stadium (The Razor): 537x1024px, 135 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium13m.jpg",
+      "archivo": "imagenes/gillette_stadium13m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium14.jpg",
+      "archivo": "imagenes/gillette_stadium14.jpg",
+      "fecha": "10.08.2010",
+      "atribucion": "© Eric Salard (cc: by-sa)",
+      "alt": "Gillette Stadium (The Razor): 1063x1600px, 263 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium14m.jpg",
+      "archivo": "imagenes/gillette_stadium14m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium15.jpg",
+      "archivo": "imagenes/gillette_stadium15.jpg",
+      "fecha": "28.05.2015",
+      "atribucion": "© Kim",
+      "alt": "Gillette Stadium (The Razor): 562x1000px, 125 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium15m.jpg",
+      "archivo": "imagenes/gillette_stadium15m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium16.jpg",
+      "archivo": "imagenes/gillette_stadium16.jpg",
+      "fecha": "28.05.2015",
+      "atribucion": "© Kim",
+      "alt": "Gillette Stadium (The Razor): 562x1000px, 130 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium16m.jpg",
+      "archivo": "imagenes/gillette_stadium16m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium31.jpg",
+      "archivo": "imagenes/gillette_stadium31.jpg",
+      "fecha": "08.09.2015",
+      "atribucion": "© Rafael Ribeiro / CBF (cc: by-nc)",
+      "alt": "Gillette Stadium (The Razor): 1067x1600px, 370 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium31m.jpg",
+      "archivo": "imagenes/gillette_stadium31m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium32.jpg",
+      "archivo": "imagenes/gillette_stadium32.jpg",
+      "fecha": "08.09.2015",
+      "atribucion": "© Rafael Ribeiro / CBF (cc: by-nc)",
+      "alt": "Gillette Stadium (The Razor): 1037x1600px, 362 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium32m.jpg",
+      "archivo": "imagenes/gillette_stadium32m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium33.jpg",
+      "archivo": "imagenes/gillette_stadium33.jpg",
+      "fecha": "08.09.2015",
+      "atribucion": "© Rafael Ribeiro / CBF (cc: by-nc)",
+      "alt": "Gillette Stadium (The Razor): 992x1600px, 422 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium33m.jpg",
+      "archivo": "imagenes/gillette_stadium33m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium34.jpg",
+      "archivo": "imagenes/gillette_stadium34.jpg",
+      "fecha": "08.09.2015",
+      "atribucion": "© Rafael Ribeiro / CBF (cc: by-nc)",
+      "alt": "Gillette Stadium (The Razor): 1034x1600px, 325 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium34m.jpg",
+      "archivo": "imagenes/gillette_stadium34m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium17.jpg",
+      "archivo": "imagenes/gillette_stadium17.jpg",
+      "fecha": "29.01.2012",
+      "atribucion": "© James Wellman",
+      "alt": "Gillette Stadium (The Razor): 682x1024px, 197 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium17m.jpg",
+      "archivo": "imagenes/gillette_stadium17m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium18.jpg",
+      "archivo": "imagenes/gillette_stadium18.jpg",
+      "fecha": "10.06.2011",
+      "atribucion": "© E.N.K. (cc: by-nd)",
+      "alt": "Gillette Stadium (The Razor): 1050x1400px, 310 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium18m.jpg",
+      "archivo": "imagenes/gillette_stadium18m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium19.jpg",
+      "archivo": "imagenes/gillette_stadium19.jpg",
+      "fecha": "26.07.2014",
+      "atribucion": "© Revolution Communications (cc: by-nc)",
+      "alt": "Gillette Stadium (The Razor): 1067x1600px, 475 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium19m.jpg",
+      "archivo": "imagenes/gillette_stadium19m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium20.jpg",
+      "archivo": "imagenes/gillette_stadium20.jpg",
+      "fecha": "04.06.2011",
+      "atribucion": "© mthornton88 (cc: by-nc-nd)",
+      "alt": "Gillette Stadium (The Razor): 800x1200px, 247 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium20m.jpg",
+      "archivo": "imagenes/gillette_stadium20m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium21.jpg",
+      "archivo": "imagenes/gillette_stadium21.jpg",
+      "fecha": "04.06.2011",
+      "atribucion": "© mthornton88 (cc: by-nc-nd)",
+      "alt": "Gillette Stadium (The Razor): 720x1080px, 203 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium21m.jpg",
+      "archivo": "imagenes/gillette_stadium21m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium22.jpg",
+      "archivo": "imagenes/gillette_stadium22.jpg",
+      "fecha": "10.06.2011",
+      "atribucion": "© E.N.K. (cc: by-nd)",
+      "alt": "Gillette Stadium (The Razor): 1050x1400px, 305 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium22m.jpg",
+      "archivo": "imagenes/gillette_stadium22m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium23.jpg",
+      "archivo": "imagenes/gillette_stadium23.jpg",
+      "fecha": "04.12.2011",
+      "atribucion": "© murphman61",
+      "alt": "Gillette Stadium (The Razor): 1200x1600px, 522 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium23m.jpg",
+      "archivo": "imagenes/gillette_stadium23m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium24.jpg",
+      "archivo": "imagenes/gillette_stadium24.jpg",
+      "fecha": "04.06.2011",
+      "atribucion": "© Revolution Communications (cc: by-nc)",
+      "alt": "Gillette Stadium (The Razor): 1065x1600px, 734 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium24m.jpg",
+      "archivo": "imagenes/gillette_stadium24m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium25.jpg",
+      "archivo": "imagenes/gillette_stadium25.jpg",
+      "fecha": "11.11.2012",
+      "atribucion": "© U.S. Air Force photo / Senior Airman Kelly Galloway (copyright-free)",
+      "alt": "Gillette Stadium (The Razor): 1060x1600px, 393 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium25m.jpg",
+      "archivo": "imagenes/gillette_stadium25m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium26.jpg",
+      "archivo": "imagenes/gillette_stadium26.jpg",
+      "fecha": "11.08.2011",
+      "atribucion": "© James Wellman",
+      "alt": "Gillette Stadium (The Razor): 1035x1600px, 533 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium26m.jpg",
+      "archivo": "imagenes/gillette_stadium26m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium27.jpg",
+      "archivo": "imagenes/gillette_stadium27.jpg",
+      "fecha": "11.08.2011",
+      "atribucion": "© James Wellman",
+      "alt": "Gillette Stadium (The Razor): 682x1024px, 189 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium27m.jpg",
+      "archivo": "imagenes/gillette_stadium27m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium28.jpg",
+      "archivo": "imagenes/gillette_stadium28.jpg",
+      "fecha": "14.12.2012",
+      "atribucion": "© Rodney Orear",
+      "alt": "Gillette Stadium (The Razor): 483x1280px, 202 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium28m.jpg",
+      "archivo": "imagenes/gillette_stadium28m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium29.jpg",
+      "archivo": "imagenes/gillette_stadium29.jpg",
+      "fecha": "23.11.2013",
+      "atribucion": "© Rodney Orear",
+      "alt": "Gillette Stadium (The Razor): 500x1770px, 262 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium29m.jpg",
+      "archivo": "imagenes/gillette_stadium29m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium30.jpg",
+      "archivo": "imagenes/gillette_stadium30.jpg",
+      "fecha": "20.08.2009",
+      "atribucion": "© Marc Duci",
+      "alt": "Gillette Stadium (The Razor): 720x2000px, 461 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium30m.jpg",
+      "archivo": "imagenes/gillette_stadium30m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium46.jpg",
+      "archivo": "imagenes/gillette_stadium46.jpg",
+      "fecha": "08.06.2024",
+      "atribucion": "© mosi - always on tour",
+      "alt": "Gillette Stadium (The Razor): 810x1080px, 256 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium46m.jpg",
+      "archivo": "imagenes/gillette_stadium46m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium42.jpg",
+      "archivo": "imagenes/gillette_stadium42.jpg",
+      "fecha": "08.06.2024",
+      "atribucion": "© mosi - always on tour",
+      "alt": "Gillette Stadium (The Razor): 810x1080px, 282 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium42m.jpg",
+      "archivo": "imagenes/gillette_stadium42m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium44.jpg",
+      "archivo": "imagenes/gillette_stadium44.jpg",
+      "fecha": "08.06.2024",
+      "atribucion": "© mosi - always on tour",
+      "alt": "Gillette Stadium (The Razor): 810x1080px, 260 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium44m.jpg",
+      "archivo": "imagenes/gillette_stadium44m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium43.jpg",
+      "archivo": "imagenes/gillette_stadium43.jpg",
+      "fecha": "08.06.2024",
+      "atribucion": "© mosi - always on tour",
+      "alt": "Gillette Stadium (The Razor): 810x1080px, 244 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium43m.jpg",
+      "archivo": "imagenes/gillette_stadium43m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium45.jpg",
+      "archivo": "imagenes/gillette_stadium45.jpg",
+      "fecha": "08.06.2024",
+      "atribucion": "© mosi - always on tour",
+      "alt": "Gillette Stadium (The Razor): 810x1080px, 160 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium45m.jpg",
+      "archivo": "imagenes/gillette_stadium45m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium36.jpg",
+      "archivo": "imagenes/gillette_stadium36.jpg",
+      "fecha": "09.12.2023",
+      "atribucion": "© United States Naval Academy Photo Archive",
+      "alt": "Gillette Stadium (The Razor): 1000x1500px, 295 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium36m.jpg",
+      "archivo": "imagenes/gillette_stadium36m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium35.jpg",
+      "archivo": "imagenes/gillette_stadium35.jpg",
+      "fecha": "09.12.2023",
+      "atribucion": "© United States Naval Academy Photo Archive",
+      "alt": "Gillette Stadium (The Razor): 1000x1500px, 271 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium35m.jpg",
+      "archivo": "imagenes/gillette_stadium35m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium38.jpg",
+      "archivo": "imagenes/gillette_stadium38.jpg",
+      "fecha": "09.12.2023",
+      "atribucion": "© United States Naval Academy Photo Archive",
+      "alt": "Gillette Stadium (The Razor): 1000x1500px, 263 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium38m.jpg",
+      "archivo": "imagenes/gillette_stadium38m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium37.jpg",
+      "archivo": "imagenes/gillette_stadium37.jpg",
+      "fecha": "09.12.2023",
+      "atribucion": "© United States Naval Academy Photo Archive",
+      "alt": "Gillette Stadium (The Razor): 885x2000px, 233 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium37m.jpg",
+      "archivo": "imagenes/gillette_stadium37m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium39.jpg",
+      "archivo": "imagenes/gillette_stadium39.jpg",
+      "fecha": "06.03.2024",
+      "atribucion": "© Peter Theodores",
+      "alt": "Gillette Stadium (The Razor): 1000x1333px, 270 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium39m.jpg",
+      "archivo": "imagenes/gillette_stadium39m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium41.jpg",
+      "archivo": "imagenes/gillette_stadium41.jpg",
+      "fecha": "06.03.2024",
+      "atribucion": "© Peter Theodores",
+      "alt": "Gillette Stadium (The Razor): 1000x1333px, 218 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium41m.jpg",
+      "archivo": "imagenes/gillette_stadium41m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium40.jpg",
+      "archivo": "imagenes/gillette_stadium40.jpg",
+      "fecha": "06.03.2024",
+      "atribucion": "© Peter Theodores",
+      "alt": "Gillette Stadium (The Razor): 1000x1333px, 244 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium40m.jpg",
+      "archivo": "imagenes/gillette_stadium40m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium11.jpg",
+      "archivo": "imagenes/gillette_stadium11.jpg",
+      "fecha": "11.02.2007",
+      "atribucion": "© Art. N. (cc: by)",
+      "alt": "Gillette Stadium (The Razor): 1200x1600px, 409 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium11m.jpg",
+      "archivo": "imagenes/gillette_stadium11m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium12.jpg",
+      "archivo": "imagenes/gillette_stadium12.jpg",
+      "fecha": "16.01.2011",
+      "atribucion": "© Aaron Frutman (cc: by-nc)",
+      "alt": "Gillette Stadium (The Razor): 1067x1600px, 323 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium12m.jpg",
+      "archivo": "imagenes/gillette_stadium12m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium13.jpg",
+      "archivo": "imagenes/gillette_stadium13.jpg",
+      "fecha": "21.05.2013",
+      "atribucion": "© muffett68",
+      "alt": "Gillette Stadium (The Razor): 537x1024px, 135 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium13m.jpg",
+      "archivo": "imagenes/gillette_stadium13m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium14.jpg",
+      "archivo": "imagenes/gillette_stadium14.jpg",
+      "fecha": "10.08.2010",
+      "atribucion": "© Eric Salard (cc: by-sa)",
+      "alt": "Gillette Stadium (The Razor): 1063x1600px, 263 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium14m.jpg",
+      "archivo": "imagenes/gillette_stadium14m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium15.jpg",
+      "archivo": "imagenes/gillette_stadium15.jpg",
+      "fecha": "28.05.2015",
+      "atribucion": "© Kim",
+      "alt": "Gillette Stadium (The Razor): 562x1000px, 125 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium15m.jpg",
+      "archivo": "imagenes/gillette_stadium15m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium16.jpg",
+      "archivo": "imagenes/gillette_stadium16.jpg",
+      "fecha": "28.05.2015",
+      "atribucion": "© Kim",
+      "alt": "Gillette Stadium (The Razor): 562x1000px, 130 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium16m.jpg",
+      "archivo": "imagenes/gillette_stadium16m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium31.jpg",
+      "archivo": "imagenes/gillette_stadium31.jpg",
+      "fecha": "08.09.2015",
+      "atribucion": "© Rafael Ribeiro / CBF (cc: by-nc)",
+      "alt": "Gillette Stadium (The Razor): 1067x1600px, 370 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium31m.jpg",
+      "archivo": "imagenes/gillette_stadium31m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium32.jpg",
+      "archivo": "imagenes/gillette_stadium32.jpg",
+      "fecha": "08.09.2015",
+      "atribucion": "© Rafael Ribeiro / CBF (cc: by-nc)",
+      "alt": "Gillette Stadium (The Razor): 1037x1600px, 362 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium32m.jpg",
+      "archivo": "imagenes/gillette_stadium32m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium33.jpg",
+      "archivo": "imagenes/gillette_stadium33.jpg",
+      "fecha": "08.09.2015",
+      "atribucion": "© Rafael Ribeiro / CBF (cc: by-nc)",
+      "alt": "Gillette Stadium (The Razor): 992x1600px, 422 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium33m.jpg",
+      "archivo": "imagenes/gillette_stadium33m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium34.jpg",
+      "archivo": "imagenes/gillette_stadium34.jpg",
+      "fecha": "08.09.2015",
+      "atribucion": "© Rafael Ribeiro / CBF (cc: by-nc)",
+      "alt": "Gillette Stadium (The Razor): 1034x1600px, 325 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium34m.jpg",
+      "archivo": "imagenes/gillette_stadium34m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium17.jpg",
+      "archivo": "imagenes/gillette_stadium17.jpg",
+      "fecha": "29.01.2012",
+      "atribucion": "© James Wellman",
+      "alt": "Gillette Stadium (The Razor): 682x1024px, 197 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium17m.jpg",
+      "archivo": "imagenes/gillette_stadium17m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium18.jpg",
+      "archivo": "imagenes/gillette_stadium18.jpg",
+      "fecha": "10.06.2011",
+      "atribucion": "© E.N.K. (cc: by-nd)",
+      "alt": "Gillette Stadium (The Razor): 1050x1400px, 310 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium18m.jpg",
+      "archivo": "imagenes/gillette_stadium18m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium19.jpg",
+      "archivo": "imagenes/gillette_stadium19.jpg",
+      "fecha": "26.07.2014",
+      "atribucion": "© Revolution Communications (cc: by-nc)",
+      "alt": "Gillette Stadium (The Razor): 1067x1600px, 475 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium19m.jpg",
+      "archivo": "imagenes/gillette_stadium19m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium20.jpg",
+      "archivo": "imagenes/gillette_stadium20.jpg",
+      "fecha": "04.06.2011",
+      "atribucion": "© mthornton88 (cc: by-nc-nd)",
+      "alt": "Gillette Stadium (The Razor): 800x1200px, 247 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium20m.jpg",
+      "archivo": "imagenes/gillette_stadium20m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium21.jpg",
+      "archivo": "imagenes/gillette_stadium21.jpg",
+      "fecha": "04.06.2011",
+      "atribucion": "© mthornton88 (cc: by-nc-nd)",
+      "alt": "Gillette Stadium (The Razor): 720x1080px, 203 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium21m.jpg",
+      "archivo": "imagenes/gillette_stadium21m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium22.jpg",
+      "archivo": "imagenes/gillette_stadium22.jpg",
+      "fecha": "10.06.2011",
+      "atribucion": "© E.N.K. (cc: by-nd)",
+      "alt": "Gillette Stadium (The Razor): 1050x1400px, 305 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium22m.jpg",
+      "archivo": "imagenes/gillette_stadium22m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium23.jpg",
+      "archivo": "imagenes/gillette_stadium23.jpg",
+      "fecha": "04.12.2011",
+      "atribucion": "© murphman61",
+      "alt": "Gillette Stadium (The Razor): 1200x1600px, 522 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium23m.jpg",
+      "archivo": "imagenes/gillette_stadium23m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium24.jpg",
+      "archivo": "imagenes/gillette_stadium24.jpg",
+      "fecha": "04.06.2011",
+      "atribucion": "© Revolution Communications (cc: by-nc)",
+      "alt": "Gillette Stadium (The Razor): 1065x1600px, 734 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium24m.jpg",
+      "archivo": "imagenes/gillette_stadium24m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium25.jpg",
+      "archivo": "imagenes/gillette_stadium25.jpg",
+      "fecha": "11.11.2012",
+      "atribucion": "© U.S. Air Force photo / Senior Airman Kelly Galloway (copyright-free)",
+      "alt": "Gillette Stadium (The Razor): 1060x1600px, 393 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium25m.jpg",
+      "archivo": "imagenes/gillette_stadium25m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium26.jpg",
+      "archivo": "imagenes/gillette_stadium26.jpg",
+      "fecha": "11.08.2011",
+      "atribucion": "© James Wellman",
+      "alt": "Gillette Stadium (The Razor): 1035x1600px, 533 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium26m.jpg",
+      "archivo": "imagenes/gillette_stadium26m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium27.jpg",
+      "archivo": "imagenes/gillette_stadium27.jpg",
+      "fecha": "11.08.2011",
+      "atribucion": "© James Wellman",
+      "alt": "Gillette Stadium (The Razor): 682x1024px, 189 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium27m.jpg",
+      "archivo": "imagenes/gillette_stadium27m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium28.jpg",
+      "archivo": "imagenes/gillette_stadium28.jpg",
+      "fecha": "14.12.2012",
+      "atribucion": "© Rodney Orear",
+      "alt": "Gillette Stadium (The Razor): 483x1280px, 202 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium28m.jpg",
+      "archivo": "imagenes/gillette_stadium28m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium29.jpg",
+      "archivo": "imagenes/gillette_stadium29.jpg",
+      "fecha": "23.11.2013",
+      "atribucion": "© Rodney Orear",
+      "alt": "Gillette Stadium (The Razor): 500x1770px, 262 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium29m.jpg",
+      "archivo": "imagenes/gillette_stadium29m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium30.jpg",
+      "archivo": "imagenes/gillette_stadium30.jpg",
+      "fecha": "20.08.2009",
+      "atribucion": "© Marc Duci",
+      "alt": "Gillette Stadium (The Razor): 720x2000px, 461 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/gillette_stadium/gillette_stadium30m.jpg",
+      "archivo": "imagenes/gillette_stadium30m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    }
+  ],
+  "total_imagenes": 144,
+  "noticias_relacionadas": [],
+  "notas_legales": "Textos e imágenes © sus autores / StadiumDB. Revisar licencias antes de publicar. Solo archivo de trabajo interno."
+}

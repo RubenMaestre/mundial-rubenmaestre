@@ -1,0 +1,938 @@
+{
+  "Inicio": {
+    "titulo": "World Cup 2026 — data room",
+    "subtitulo": "Command center under construction. Schedule, venues, teams and maps when data is ready.",
+    "enlace_admin": "Django admin"
+  },
+  "Home": {
+    "hub": {
+      "etiqueta": "Operations center",
+      "titulo_linea1": "World Cup 2026",
+      "titulo_linea2": "Data Room",
+      "subtitulo": "A tactical system to follow the tournament: schedule, venues, teams and data in one panel."
+    },
+    "modulos": {
+      "mas_enlaces": "Also",
+      "bracket_aria": "Live knockout bracket",
+      "calendario": {
+        "titulo": "Schedule",
+        "descripcion": "Matches, Spain kick-off times and filters by group or team."
+      },
+      "mapa": {
+        "titulo": "Map & venues",
+        "descripcion": "Explore stadiums, host cities and routes across North America."
+      },
+      "selecciones": {
+        "titulo": "Teams",
+        "descripcion": "All 48 qualified sides, groups and FIFA rankings."
+      },
+      "espana": {
+        "titulo": "Spain",
+        "descripcion": "Editorial hub: next match, potential knockouts and La Roja context.",
+        "proximo": "Next match",
+        "sin_proximo": "No upcoming or live match.",
+        "vs": "vs",
+        "ver_ficha": "Match page",
+        "ir_ficha_partido": "Go to match page",
+        "en_directo": "Live",
+        "goleadores": "Scorers",
+        "disciplina": "Discipline",
+        "disciplina_ayuda": "Yellows and reds shown to Spain players in the tournament (match data).",
+        "col_num": "#",
+        "col_jugador": "Player",
+        "col_gol": "G",
+        "col_ayr": "Y/R",
+        "enlace_hub": "National team page",
+        "enlace_sede": "Venue & stadium",
+        "estadio_imagen_alt": "Stadium photo"
+      },
+      "dataRoom": {
+        "titulo": "Data Room",
+        "kpi": {
+          "partidos": "Matches",
+          "partidos_jugados": "Played",
+          "selecciones": "Teams",
+          "goles": "Goals"
+        },
+        "grupo_goles": "Group + goals",
+        "grupo_tarjetas": "Group + cards",
+        "goleadores": "Scorers",
+        "col_num": "#",
+        "col_jugador": "Player",
+        "col_seleccion": "Team",
+        "col_gol": "G",
+        "enlace": "Data Room"
+      }
+    },
+    "scroll": {
+      "aria": "Home section navigation",
+      "punto_0": "Home — tactical panel",
+      "punto_1": "Spain"
+    },
+    "secciones": {
+      "panel": {
+        "aria": "Tactical panel: schedule, map and teams",
+        "etiqueta": "Tournament hub",
+        "titulo": "Schedule · Map · Teams"
+      },
+      "mapa": {
+        "aria": "Map and venues",
+        "etiqueta": "North America 2026",
+        "titulo": "Map & venues",
+        "subtitulo": "Stadiums, host cities and tournament routes.",
+        "capacidad": "capacity",
+        "vacio": "No venues loaded yet. Add them in the admin.",
+        "enlace": "Explore all venues",
+        "enlace_corto": "All venues",
+        "cerrar_panel": "Close",
+        "ver_mas": "View more details"
+      },
+      "calendario": {
+        "aria": "Schedule",
+        "etiqueta": "Upcoming fixtures",
+        "titulo": "Tactical schedule",
+        "titulo_corto": "Schedule",
+        "subtitulo": "Upcoming matches with Spain kick-off times.",
+        "vacio_titulo": "No scheduled matches",
+        "vacio_mensaje": "When you load the schedule in the admin, matches will appear here.",
+        "vacio_hint": "Filter by group, team or stage on the full page.",
+        "enlace": "Full schedule",
+        "estadio": "Stadium"
+      },
+      "selecciones": {
+        "aria": "Teams",
+        "titulo_corto": "Teams",
+        "vacio_mensaje": "When you load the 48 teams, they will appear here.",
+        "enlace": "View by group"
+      },
+      "espana": {
+        "aria": "Spain featured block",
+        "etiqueta": "La Roja",
+        "titulo": "Spain",
+        "subtitulo": "Next match, group context and access to the national team editorial hub.",
+        "proximo_titulo": "Next match",
+        "sin_partido": "No Spain fixtures in the system yet. Set them up in the admin.",
+        "ver_partido": "View match page",
+        "en_directo": "Live",
+        "vs": "vs",
+        "enlace_hub": "Go to Spain team page",
+        "enlace_calendario": "All Spain matches"
+      },
+      "bracketEliminatorias": {
+        "etiqueta": "Knockout",
+        "titulo": "Live bracket",
+        "subtitulo": "Teams and ties from the current standings and scores. Refreshes every minute while this page is open; in the knockout rounds, real winners will fill the tree.",
+        "ultima_actualizacion": "Synced {hora}",
+        "enlace_completo": "Full bracket and pick any team",
+        "sincronizando": "Updating bracket…"
+      }
+    }
+  },
+  "Cabecera": {
+    "marca_alt": "World Cup 2026",
+    "marca_texto": "",
+    "nav_aria": "Main navigation",
+    "buscar": "Search",
+    "abrir_menu": "Open menu",
+    "cerrar_menu": "Close menu",
+    "franja": {
+      "contexto": "World Cup 2026 · 11 Jun — 19 Jul · {selecciones} teams · {partidos} matches · {sedes} venues",
+      "contexto_corto": "World Cup 2026 · 11 Jun — 19 Jul",
+      "cuenta_atras": "Kickoff in"
+    },
+    "nav": {
+      "inicio": "Home",
+      "calendario": "Schedule",
+      "sedes": "Venues",
+      "selecciones": "Teams",
+      "grupos": "Groups",
+      "eliminatorias": "Knockout",
+      "data_room": "Data Room",
+      "espana": "Spain"
+    },
+    "ticker": {
+      "sin_comenzar": "Not started",
+      "live": "Live",
+      "final": "Full time",
+      "estadio": "Stadium",
+      "rtve_logo_alt": "Broadcast free-to-air on RTVE (Spain)"
+    }
+  },
+  "Pie": {
+    "marca": "World Cup 2026 Data Room",
+    "tagline": "The World Cup, visualized.",
+    "descripcion": "A visual command center to follow the 2026 World Cup through schedule, venues, teams, data and maps.",
+    "autor": "A personal project by Rubén Maestre —",
+    "columnas": {
+      "torneo": "Tournament",
+      "explorar": "Explore",
+      "especial": "Featured"
+    },
+    "enlaces": {
+      "calendario": "Schedule",
+      "grupos": "Groups",
+      "clasificaciones": "Standings",
+      "eliminatorias": "Knockout",
+      "sedes": "Venues",
+      "selecciones": "Teams",
+      "mapa": "Map",
+      "espana": "Spain",
+      "proximos": "Upcoming matches",
+      "data_room": "Data Room"
+    },
+    "disclaimer": "Independent project. Not affiliated with FIFA or any official tournament organization.",
+    "legal": {
+      "aviso": "Legal notice",
+      "privacidad": "Privacy",
+      "cookies": "Cookies",
+      "contacto": "Contact"
+    }
+  },
+  "Calendario": {
+    "etiqueta": "Tournament",
+    "titulo": "Match schedule",
+    "subtitulo": "All fixtures with Spain kick-off times, venues and filters by group, team or stage.",
+    "contador": "{count, plural, one {# match} other {# matches}}",
+    "filtros": {
+      "todos": "All",
+      "espana": "Spain",
+      "hoy": "Today",
+      "proximos": "Upcoming",
+      "en_directo": "Live",
+      "fecha": "Date",
+      "grupo": "Group",
+      "seleccion": "Team",
+      "fase": "Stage",
+      "todos_grupos": "All groups",
+      "todas_selecciones": "All teams",
+      "todas_fases": "All stages",
+      "limpiar": "Clear filters"
+    },
+    "fases": {
+      "grupos": "Group stage",
+      "dieciseisavos": "Round of 32",
+      "octavos": "Round of 16",
+      "cuartos": "Quarter-finals",
+      "semifinal": "Semi-finals",
+      "tercer_puesto": "Third place",
+      "final": "Final"
+    },
+    "tarjeta": {
+      "estadio": "Stadium",
+      "tv": "TV (Spain)",
+      "partido_abierto_tve": "Match on free-to-air TVE",
+      "prefijo_partido_numerado": "MATCH",
+      "cabecera_fase_grupos": "GROUP STAGE",
+      "etiqueta_programado": "NOT STARTED",
+      "etiqueta_finalizado": "FULL TIME",
+      "ver_partido": "View match page",
+      "en_directo": "Live",
+      "rtve_logo_alt": "Broadcast free-to-air on RTVE (Spain)",
+      "previa": "PREVIEW",
+      "en_juego": "LIVE",
+      "resultado_final": "Full-time result",
+      "minuto": "Min."
+    },
+    "lista": {
+      "sin_fecha": "Date TBC",
+      "contador_partidos_dia": "{count, plural, one {# match} other {# matches}}"
+    },
+    "vacio": {
+      "titulo": "No matches loaded",
+      "mensaje": "When you add fixtures in Django admin, they will appear here grouped by day with Spain times.",
+      "filtrado_titulo": "No matches for these filters",
+      "filtrado_mensaje": "Try another day, group or team, or clear filters to see the full schedule.",
+      "hint": "Admin: /admin/ → Partidos"
+    }
+  },
+  "Sedes": {
+    "etiqueta": "Map",
+    "titulo": "World Cup venues",
+    "subtitulo": "Host stadiums and cities across North America. Pick a venue on the map or in the list.",
+    "contador": "{count, plural, one {# stadium} other {# stadiums}}",
+    "filtros": {
+      "todos": "All"
+    },
+    "paises": {
+      "US": "USA",
+      "MX": "Mexico",
+      "CA": "Canada"
+    },
+    "mapa": {
+      "cerrar_panel": "Close panel",
+      "ver_mas": "View more details"
+    },
+    "tarjeta": {
+      "capacidad": "Capacity",
+      "ver_detalle": "View details",
+      "estadio": "Stadium",
+      "badge_final": "2026 World Cup final",
+      "badge_inaugural": "Opening match"
+    },
+    "vacio": {
+      "titulo": "No venues loaded",
+      "mensaje": "When you add stadiums and cities in admin, they will appear on the map and in this list.",
+      "filtrado_titulo": "No venues in this country",
+      "filtrado_mensaje": "Try another country filter or show all venues.",
+      "hint": "Admin: /admin/ → Stadiums & Cities"
+    },
+    "detalle": {
+      "volver": "Back to venues",
+      "estadio": "World Cup stadium",
+      "capacidad": "Capacity",
+      "coordenadas": "Coordinates (host area)",
+      "coordenadas_recinto": "Coordinates (stadium)",
+      "zona_horaria": "Time zone",
+      "descripcion": "The host area",
+      "contexto_mundialista": "At the 2026 World Cup",
+      "clima": "Climate during the tournament window",
+      "descripcion_estadio": "The stadium",
+      "curiosidades": "Facts",
+      "sede_final": "Final venue",
+      "sede_inaugural": "Venue hosting opening matches",
+      "selecciones_que_juegan": "Teams playing at this venue",
+      "sedes_sugeridas_titulo": "Explore another host city?",
+      "sedes_sugeridas_subtitulo": "More host cities to explore—open another venue in one tap.",
+      "direccion": "Address",
+      "anio_inauguracion": "Opened",
+      "superficie": "Playing surface",
+      "equipo_local": "Home NFL / club team",
+      "fase_maxima": "Highest knockout round at this stadium",
+      "ficha_estadio": "Stadium facts",
+      "fases": {
+        "grupos": "Group stage",
+        "dieciseisavos": "Round of 32",
+        "octavos": "Round of 16",
+        "cuartos": "Quarter-finals",
+        "semifinal": "Semi-finals",
+        "final": "Final"
+      }
+    }
+  },
+  "Selecciones": {
+    "etiqueta": "48 teams",
+    "titulo": "Teams",
+    "subtitulo": "One goal only. Explore the teams qualified for the 2026 World Cup—squads, schedule, results and the path they must take to reach the final.",
+    "grilla": {
+      "etiqueta_grupo": "GROUP",
+      "columna_equipo": "Team",
+      "columna_ranking": "FIFA ranking",
+      "ver_grupo": "Group"
+    },
+    "grupo": {
+      "etiqueta": "Group stage",
+      "titulo": "Group {letra}",
+      "subtitulo": "Standings and fixtures for this group — coming soon.",
+      "volver": "Back to teams"
+    },
+    "vacio": {
+      "titulo": "No teams loaded",
+      "mensaje": "When you add teams in admin, they will appear here grouped by letter.",
+      "hint": "Admin: /admin/ → Teams"
+    },
+    "detalle": {
+      "volver": "Back to teams",
+      "descripcion": "About the team",
+      "historial": "World Cup history",
+      "plantilla": {
+        "titulo": "Squad",
+        "vacio": "No squad data for this team yet (API import or admin).",
+        "n_jugadores": "{count, plural, one {# player} other {# players}}",
+        "dorsal": "#",
+        "nombre": "Player",
+        "posicion": "Position",
+        "edad": "Age",
+        "pj": "MP",
+        "goles": "Goals",
+        "amarillas": "Yel.",
+        "rojas": "Red",
+        "minutos": "Min",
+        "titular": "XI / sub",
+        "ver_ficha": "Profile"
+      },
+      "jugador": {
+        "meta_titulo": "{nombre} — {seleccion}",
+        "volver_seleccion": "Back to team",
+        "volver_plantilla": "Back to squad",
+        "torneo_titulo": "In the tournament",
+        "partidos_titulo": "Recent matches",
+        "rival": "Opponent",
+        "fecha": "Date",
+        "titular_si": "Starter",
+        "titular_no": "Sub",
+        "rating": "Rating",
+        "sin_datos_torneo": "No minutes recorded yet in tournament matches with imported data.",
+        "goles_campo": "Goals",
+        "minutos_campo": "Minutes",
+        "disciplina": "Yellow / red",
+        "fm": {
+          "nivel1_titulo": "Profile",
+          "nivel1_sub": "Identity and club context",
+          "nivel2_titulo": "World Cup 2026",
+          "nivel2_sub": "Totals from tournament matches with imported data (API-Football).",
+          "nivel3_titulo": "Tournament ranking",
+          "nivel3_sub": "Global rank among players with minutes in this World Cup (aggregated data).",
+          "nivel3_sub_vacio": "When match stats are available they will appear here.",
+          "rankings_vacio": "Not enough data for global ranks yet (no minutes in the tournament or no snapshots).",
+          "nivel4_titulo": "Match-by-match",
+          "nivel4_sub": "Timeline of appearances in this edition.",
+          "rk_goleador": "Goalscorer",
+          "rk_asistencias": "Assists",
+          "rk_minutos": "Minutes",
+          "rk_valoracion": "Average rating",
+          "badge_gol": "Goal",
+          "badge_asistencia": "Assist",
+          "badge_mvp": "Standout match",
+          "sec_participacion": "Participation",
+          "sec_ataque": "Attack",
+          "sec_creacion": "Creation",
+          "sec_defensa": "Defence",
+          "sec_disciplina": "Discipline",
+          "sec_portero": "Goalkeeper"
+        },
+        "st": {
+          "seleccion": "National team",
+          "club": "Club",
+          "liga": "League (reference)",
+          "posicion": "Position",
+          "dorsal": "Number",
+          "edad": "Age",
+          "nacionalidad": "Nationality",
+          "altura": "Height",
+          "peso": "Weight",
+          "nacimiento": "Born",
+          "partidos": "Matches played",
+          "titularidades": "Starts",
+          "suplencias": "Substitute apps",
+          "minutos": "Minutes",
+          "goles": "Goals",
+          "asistencias": "Assists",
+          "tiros": "Shots",
+          "tiros_a_puerta": "Shots on target",
+          "penaltis_marcados": "Penalties scored",
+          "pases": "Passes",
+          "pases_clave": "Key passes",
+          "precision_pase": "Pass accuracy (approx.)",
+          "regates": "Dribbles (success / attempts)",
+          "entradas": "Tackles",
+          "intercepciones": "Interceptions",
+          "despejes": "Clearances",
+          "duelos": "Duels (won / total)",
+          "amarillas": "Yellows",
+          "rojas": "Reds",
+          "faltas_cometidas": "Fouls conceded",
+          "faltas_recibidas": "Fouls won",
+          "paradas": "Saves",
+          "goles_encajados": "Goals conceded",
+          "porteria_cero": "Clean sheets",
+          "penaltis_detenidos": "Penalties saved",
+          "valoracion_media": "Average rating"
+        }
+      },
+      "posiciones": {
+        "Goalkeeper": "Goalkeeper",
+        "Defender": "Defender",
+        "Midfielder": "Midfielder",
+        "Attacker": "Forward",
+        "Forward": "Forward"
+      },
+      "partidos": "Matches",
+      "ver_calendario": "Full schedule",
+      "sin_partidos": "No matches assigned to this team yet.",
+      "posicion_ranking_fifa": "FIFA ranking position",
+      "puntos_ranking_fifa": "FIFA ranking points",
+      "valor_plantilla_millones": "Squad value (est.)",
+      "confederacion_ficha": "Confederation",
+      "entrenador": "Head coach",
+      "codigo_fifa": "Code",
+      "grupo": "Group",
+      "ir_hub_espana": "Spain hub",
+      "ir_plantilla_hub_espana": "Squad (La Roja hub)",
+      "ir_datos_torneo": "Tournament data",
+      "clasificacion_del_grupo": "Group standings",
+      "ver_hub_grupo": "Group hub",
+      "camino": {
+        "titulo": "Road to the final",
+        "subtitulo": "Hypothetical path if this team wins every knockout tie, based on the current table and the FIFA bracket (M73–M104). Not a forecast.",
+        "sin_grupo": "No group assigned — we cannot place the round-of-32 tie yet.",
+        "sin_esquema": "Knockout bracket data is not loaded.",
+        "r32_pendiente": "With the current table there is no assignable round-of-32 slot (e.g. third-place matrix still open).",
+        "intro_posicion": "{nombre}: place {pos} in {grupo}.",
+        "fase": {
+          "grupo": "Group stage",
+          "dieciseisavos": "Round of 32",
+          "octavos": "Round of 16",
+          "cuartos": "Quarter-finals",
+          "semifinal": "Semi-finals",
+          "tercer_puesto": "Third place",
+          "final": "Final",
+          "eliminatorias": "Knockout stage"
+        }
+      },
+      "historial_stats": {
+        "titulo": "World Cup record",
+        "participaciones": "Appearances",
+        "titulos": "Titles",
+        "subcampeonatos": "Runners-up",
+        "semifinales": "Semi-finals",
+        "ultima_participacion": "Last appearance",
+        "mejor_resultado": "Best finish",
+        "ultimo_resultado": "Last World Cup (result)"
+      },
+      "ultimos_resultados": {
+        "titulo": "Last 5 matches before the World Cup",
+        "subtitulo": "Recent form (API-Football). If no external feed, we show the latest tournament matches from this app.",
+        "vacio": "No recent results available.",
+        "solo_torneo": "World Cup 2026 (app)",
+        "linea_score": "{seleccion} {gf}–{gc} {rival}",
+        "tipo_amistoso": "Friendly",
+        "tipo_competicion": "Competitive match"
+      },
+      "destacados": {
+        "titulo": "Featured players",
+        "goleador": "Top scorer (tournament)",
+        "veterano": "Oldest player",
+        "joven": "Youngest player",
+        "capitan": "Captain",
+        "mas_caps": "Most caps",
+        "goles_torneo": "in the tournament",
+        "anios": "years old",
+        "internacionalidades": "caps"
+      },
+      "stats_torneo": {
+        "titulo": "Tournament stats",
+        "subtitulo": "Official totals plus synced match data (API). Numbers grow as the tournament progresses.",
+        "goles": "Goals",
+        "asistencias": "Assists",
+        "tarjetas": "Cards (yellow + red)",
+        "posesion_media": "Average possession",
+        "tiros": "Shots (total)",
+        "partidos_jugados": "Matches played"
+      },
+      "eliminatorias": {
+        "titulo": "Knockout stage",
+        "sin_partidos": "When this team has ties outside the group stage, they will appear here.",
+        "en_competicion": "Still alive in the knockout stage.",
+        "eliminado": "Eliminated from the knockout stage.",
+        "campeon": "World champions.",
+        "subcampeon": "World Cup runners-up.",
+        "marcador_pendiente": "vs",
+        "vs_rival": "vs {rival}",
+        "ver": "Match page"
+      }
+    },
+    "datos": {
+      "meta_titulo": "Data — {seleccion}",
+      "titulo": "Tournament data",
+      "subtitulo": "Goal scorers and schedule with links to match and player profiles. Totals come from match snapshots when available.",
+      "volver": "Back to team",
+      "goleadores_titulo": "Goal scorers in the tournament",
+      "goleadores_sub": "Matches with imported player statistics.",
+      "partidos_titulo": "Matches",
+      "ver_calendario": "View all in schedule",
+      "sin_partidos": "No matches assigned.",
+      "tabla": {
+        "dorsal": "#",
+        "jugador": "Player",
+        "seleccion": "Team",
+        "goles": "Goals",
+        "partidos": "MP",
+        "minutos": "Min",
+        "vacio": "No minutes recorded for this team in the tournament yet."
+      }
+    }
+  },
+  "Clasificaciones": {
+    "etiqueta": "Group stage",
+    "titulo": "Standings",
+    "subtitulo": "Every point matters. Track all 12 groups and the race for spots in the knockout rounds.",
+    "secciones": {
+      "partidos": "Group fixtures",
+      "partidos_desc": "By matchday: schedule, score and link to the match page.",
+      "clasificacion": "Standings",
+      "clasificacion_desc": "Points, goals and tie-breakers in one view.",
+      "situacion": "Group situation",
+      "situacion_desc": "Auto-generated read from the table and remaining schedule. For context only — not official.",
+      "rankings": "Goals, assists & discipline",
+      "rankings_desc": "Aggregated from this group's matches (API-Football data)."
+    },
+    "rankings_titulos": {
+      "goleadores": "Goal scorers",
+      "asistentes": "Assists",
+      "disciplina": "Discipline"
+    },
+    "situacion": {
+      "titulo_ficha": "Situation in the group",
+      "intro_ficha_seleccion": "{nombre} are currently in position {pos} of {grupo}.",
+      "grupo_sin_empezar": "The group has not kicked off yet: all four teams are level on zero points and the order will be decided on the pitch.",
+      "empate_cima": "{a} and {b} top the group tied on {puntos} points.",
+      "lider": "{nombre} leads the group with {puntos} points after {pj} matches played.",
+      "ventaja_lider": "They are {gap, plural, one {# point clear} other {# points clear}} of {segundo}.",
+      "jornadas_completas": "Every group-stage match for this quartet is played: the table reflects the end of the opening round.",
+      "lider_fuga": "{nombre} has pulled away from the chasing pack; the gap to third ({tercero}) is sizeable.",
+      "lider_control": "{nombre} is in a strong position and, barring surprises, largely controls their own fate at the top of the group.",
+      "empate_segundo_tercero": "{a} and {b} are tied on {puntos} points in the direct fight for second place.",
+      "segundo_holgado_tercero": "{nombre} is second on {puntos} points with a {gap}-point cushion over {tercero}.",
+      "segundo_aprieta_tercero": "{nombre} is second on the table, with {tercero} just one point behind.",
+      "segundo_solo": "{nombre} is second with {puntos} points.",
+      "tercero_deficit": "{nombre} is third, {deficit} points behind {segundo}.",
+      "tercero_necesita_sumar": "{nombre} need points from the remaining group games to stay in the hunt for a knockout spot.",
+      "colista_complicado": "{nombre} have a mountain to climb: they need wins and help from other results.",
+      "colista_vivo": "{nombre} are still mathematically alive, but they likely need to win their next match to stay in touch.",
+      "calendario_pendiente": "{count, plural, one {# group match still to play.} other {# group matches still to play.}}"
+    },
+    "bloque_grupo_kicker": "Group center",
+    "jornada": "Matchday {n}",
+    "partidos_en_jornada": "{count, plural, one {# match} other {# matches}}",
+    "vacio_jornada": "No matches on this matchday.",
+    "vacio_partidos": "No group-stage matches are loaded for this group yet.",
+    "vacio_rankings": "When player stats are synced, top scorers, assists and cards for this group will appear here.",
+    "clasificados_momento": {
+      "titulo": "Current top two (provisional)",
+      "vacio": "No group table yet — we cannot show the top two spots.",
+      "nota": "We list the first two positions from the current table. Final spots depend on FIFA rules and the end of the group phase.",
+      "cta_eliminatorias": "Go to knockout bracket"
+    },
+    "partido_numero": "Match {n}",
+    "tabla_mini": {
+      "jugador": "Player",
+      "seleccion": "Team",
+      "goles": "G",
+      "asistencias": "A",
+      "pj": "MP",
+      "min": "Min",
+      "amarillas": "Yel",
+      "rojas": "Red"
+    },
+    "tabla": {
+      "pos": "Pos",
+      "seleccion": "Team",
+      "pj": "P",
+      "g": "W",
+      "e": "D",
+      "p": "L",
+      "gf": "GF",
+      "gc": "GA",
+      "dg": "GD",
+      "pts": "Pts"
+    },
+    "vacio": {
+      "grupos_titulo": "No groups defined",
+      "grupos_mensaje": "Create the tournament groups in admin before loading standings.",
+      "tabla_mensaje": "No standings rows for this group.",
+      "situacion_tabla": "Once standings exist for this group, an automatic situation readout will appear here.",
+      "hint": "Admin: /admin/ → Group standings"
+    }
+  },
+  "Espana": {
+    "etiqueta": "La Roja",
+    "titulo": "Spain",
+    "subtitulo": "Spanish national team command center: next match, schedule and group standings.",
+    "enlaces": {
+      "calendario": "Spain schedule",
+      "ficha": "Full team profile",
+      "grupo": "Group standings",
+      "plantilla": "Squad"
+    },
+    "proximo": {
+      "titulo": "Next match",
+      "sin_partido": "No Spain matches scheduled yet.",
+      "vs": "vs"
+    },
+    "clasificacion_grupo": "Group {grupo}",
+    "editorial": {
+      "titulo": "Context",
+      "placeholder": "Editorial content (knockout paths, analysis) will appear here when ready."
+    },
+    "partidos": {
+      "titulo": "More Spain matches"
+    },
+    "plantilla_pagina": {
+      "volver_hub": "Back to Spain team page",
+      "titulo": "Squad",
+      "subtitulo": "Call-up and shirt numbers (data imported for the 2026 World Cup). Also available on the main team profile."
+    },
+    "vacio": {
+      "mensaje": "Create the Spain team (ISO code ES) and matches in admin to activate this hub.",
+      "hint": "Admin: /admin/ → Teams · Matches"
+    }
+  },
+  "DataRoom": {
+    "etiqueta": "Analytics",
+    "titulo": "Data Room",
+    "stats": {
+      "partidos": "Matches",
+      "selecciones": "Teams",
+      "estadios": "Venues",
+      "partidos_jugados": "Played"
+    },
+    "disponible": {
+      "titulo": "Available now",
+      "clasificaciones": "Standings",
+      "calendario": "Schedule",
+      "selecciones": "Teams"
+    },
+    "goleadores": {
+      "titulo_seccion": "Goals, assists and discipline",
+      "columnas": {
+        "goles": "Goals",
+        "asistencias": "Assists",
+        "tarjetas": "Discipline"
+      },
+      "tabla": {
+        "dorsal": "#",
+        "jugador": "Player",
+        "seleccion": "Team",
+        "goles": "Goals",
+        "asistencias": "Ast.",
+        "amarillas": "Yellow",
+        "rojas": "Red",
+        "partidos": "MP",
+        "minutos": "Min",
+        "vacio": "No data",
+        "vacio_columna": "No data in this category"
+      }
+    },
+    "insights": {
+      "seccion_titulo": "Data lab",
+      "sin_dato": "No data",
+      "bloque_jugadores": "Players",
+      "bloque_selecciones": "Teams",
+      "bloque_partidos": "Matches",
+      "bloque_grupos": "Groups",
+      "j_mas_minutos": "Most minutes in the tournament",
+      "j_menos_minutos": "Fewest minutes",
+      "j_mas_goles": "Most goals",
+      "j_mas_veterano": "Oldest player with minutes",
+      "j_mas_joven": "Youngest player with minutes",
+      "s_mas_gf": "Most goals scored",
+      "s_menos_gf": "Fewest goals scored",
+      "s_mas_gc": "Most goals conceded",
+      "s_menos_gc": "Fewest goals conceded",
+      "s_mas_tarjetas": "Most cards",
+      "s_menos_tarjetas": "Fewest cards",
+      "s_mas_posesion": "Highest average possession",
+      "s_menos_posesion": "Lowest average possession",
+      "s_mas_corners": "Most corners",
+      "s_mas_tiros_puerta": "Most shots on target",
+      "s_mas_tiros": "Most total shots",
+      "s_mas_faltas": "Most fouls",
+      "s_mas_fueras": "Most offsides",
+      "s_mas_ataques": "Most attacks",
+      "s_mas_ataques_pel": "Most dangerous attacks",
+      "p_mas_goles": "Highest-scoring match",
+      "p_mas_tarjetas": "Match with most cards",
+      "g_mas_goles": "Highest-scoring group"
+    },
+    "insights_eliminatorias": {
+      "seccion_titulo": "Knockout stage",
+      "seccion_subtitulo": "Round of 32 through the final only (the lab above is the full tournament).",
+      "bloque_resumen": "KO summary",
+      "bloque_jugadores": "Players in knockouts",
+      "bloque_selecciones": "Teams in knockouts",
+      "bloque_partidos": "KO matches",
+      "r_partidos_finalizados": "Matches played",
+      "r_partidos_programados": "Matches in bracket",
+      "r_goles_totales": "Goals in knockouts",
+      "r_media_goles": "Goals per match (avg.)",
+      "r_prorroga": "Went to extra time",
+      "r_penaltis": "Decided on penalties",
+      "j_mas_minutos": "Most KO minutes",
+      "j_mas_goles": "Most KO goals",
+      "s_mas_gf": "Most goals scored in KO",
+      "s_menos_gf": "Fewest goals scored in KO",
+      "s_mas_posesion": "Highest avg. possession in KO",
+      "p_mas_goles": "Highest-scoring KO match",
+      "p_mas_tarjetas": "KO match with most cards",
+      "p_ultimo_penaltis": "Latest match decided on penalties"
+    }
+  },
+  "Eliminatorias": {
+    "etiqueta": "Knockout",
+    "titulo": "Knockout stage",
+    "subtitulo": "Interactive bracket (full tree) and matches by round. The highlighted path assumes wins all the way; third-place slots still depend on the FIFA matrix.",
+    "bracket": {
+      "titulo": "Knockout bracket",
+      "mensaje": "Use the tree above to explore paths; filter matches by stage below."
+    },
+    "bracketCommand": {
+      "etiqueta": "Command center",
+      "titulo": "Full knockout tree",
+      "subtitulo": "Pick a nation to highlight its potential road to the final (win-out simulation). Best-third matchups remain tied to the official FIFA matrix.",
+      "selector_titulo": "Highlight path",
+      "limpiar": "None",
+      "cargando": "Loading bracket…",
+      "error": "Could not load knockout schema from the API.",
+      "sin_camino": "With current data this team does not appear in the Round of 32 (standings or T: slots).",
+      "vs": "vs",
+      "hueco": "TBD",
+      "centro_titulo": "Final stage",
+      "centro_tercer": "3rd & 4th place",
+      "centro_final": "Final",
+      "columnas": {
+        "r32": "R32",
+        "r16": "ROUND OF 16",
+        "cuartos": "QUARTERS",
+        "semis": "SEMIS",
+        "medallas": "3rd / Final"
+      }
+    },
+    "fases": {
+      "dieciseisavos": "Round of 32",
+      "octavos": "Round of 16",
+      "cuartos": "Quarter-finals",
+      "semifinal": "Semi-finals",
+      "tercer_puesto": "3rd place",
+      "final": "Final"
+    },
+    "partidos": {
+      "titulo": "Matches — {fase}"
+    },
+    "cargando": "Loading matches…",
+    "vacio": {
+      "titulo": "No matches in this round",
+      "mensaje": "When you add knockout fixtures in admin, they will appear here filtered by stage.",
+      "hint": "Admin: /admin/ → Matches (phase = round of 16, etc.)"
+    }
+  },
+  "Partido": {
+    "etiqueta": "Match",
+    "volver_calendario": "Back to schedule",
+    "notas": "Notes",
+    "meta_titulo": "{local} vs {visitante}",
+    "meta_og_titulo": "{local} vs {visitante} · no. {numero} · World Cup 2026",
+    "meta_og_descripcion": "Match no. {numero} · {fase}. {local} vs {visitante}. {estadio} ({sede}). {cuando}. {estado}. Full match page on Mundial 2026 Data Room.",
+    "ficha": {
+      "hero": {
+        "hora_espana": "Time (Spain — mainland & Balearic Islands)",
+        "hora_local_en_sede": "Time in {sede}",
+        "hora_local_sin_dato": "Host city has no IANA time zone in data",
+        "delta_igual": "Same reference time as Spain (mainland & Balearic Islands).",
+        "delta_menos": "{t} behind Spain (mainland & Balearic Islands).",
+        "delta_mas": "{t} ahead of Spain (mainland & Balearic Islands).",
+        "zona_iana": "IANA time zone: {tz}",
+        "ver_grupo": "View group",
+        "ver_sede": "View host city",
+        "jornada_grupo_sep": "·",
+        "anadir_calendario": "Add to calendar",
+        "compartir": "Share",
+        "compartir_en": "Share on",
+        "compartir_copiar_enlace": "Copy link",
+        "compartir_x": "X (Twitter)",
+        "compartir_whatsapp": "WhatsApp",
+        "compartir_facebook": "Facebook",
+        "compartir_linkedin": "LinkedIn",
+        "compartir_nativo": "Share via your device…",
+        "copiado": "Link copied",
+        "compartir_no": "Could not copy link",
+        "rtve_logo_alt": "Broadcast free-to-air on RTVE (Spain)"
+      },
+      "resultado": {
+        "titulo": "Score and status",
+        "cuenta_atras": "Countdown",
+        "esperando_inicio": "Waiting for kick-off…",
+        "actualizacion_auto": "Data refreshes automatically as kick-off approaches and while the match is live.",
+        "en_directo": "Live",
+        "final": "Full time",
+        "minuto_placeholder": "Follow the match story on this same page.",
+        "sin_marcador": "No goals on the scoreboard yet",
+        "minuto_desde_api": "Match clock"
+      },
+      "api_snapshot": {
+        "timeline_titulo": "Match timeline",
+        "timeline_partido_sin_comenzar": "Match not started.",
+        "timeline_sin_eventos": "No events on the match sheet.",
+        "plantillas_titulo": "Squads & players",
+        "plantilla_convocatoria": "Squad",
+        "stats_titulo": "Match statistics",
+        "stats_col_local": "Home",
+        "stats_col_visitante": "Away",
+        "stats_col_metrica": "Metric",
+        "titulares": "Starting XI",
+        "suplentes": "Substitutes",
+        "sistema": "Formation",
+        "jugadores_titulo": "Player data",
+        "tabla_jugador": "Player",
+        "tabla_rating": "Rtg.",
+        "min": "Min",
+        "ev_goal": "Goal",
+        "ev_own_goal": "Own goal",
+        "ev_penalty": "Penalty goal",
+        "ev_free_kick": "Free-kick goal",
+        "ev_corner": "Corner goal",
+        "ev_card_generic": "Card",
+        "ev_yellow": "Yellow card",
+        "ev_red": "Red card",
+        "ev_second_yellow": "Second yellow / red",
+        "ev_var": "VAR",
+        "ev_assist_prefix": "Assist:",
+        "stat_ball_possession": "Possession",
+        "stat_total_shots": "Total shots",
+        "stat_shots_on_goal": "Shots on target",
+        "stat_shots_off_goal": "Shots off target",
+        "stat_blocked_shots": "Blocked shots",
+        "stat_shots_inside": "Shots inside the box",
+        "stat_shots_outside": "Shots outside the box",
+        "stat_fouls": "Fouls",
+        "stat_corners": "Corners",
+        "stat_offsides": "Offsides",
+        "stat_yellow_cards": "Yellow cards",
+        "stat_red_cards": "Red cards",
+        "stat_saves": "Goalkeeper saves",
+        "stat_passes_total": "Total passes",
+        "stat_passes_accurate": "Accurate passes",
+        "stat_passes_pct": "Pass accuracy",
+        "stat_xg": "Expected goals (xG)",
+        "stat_goals_prevented": "Goals prevented (GK)",
+        "stat_attacks": "Attacks",
+        "stat_dangerous_attacks": "Dangerous attacks"
+      },
+      "info": {
+        "titulo": "Quick facts",
+        "ranking_fifa": "FIFA ranking",
+        "entrenador": "Head coach",
+        "posicion_grupo": "Group position",
+        "sin_posicion": "—",
+        "ultimos_5": "Last 5 matches",
+        "ver_seleccion": "Team profile"
+      },
+      "clasificacion": {
+        "titulo": "Group table",
+        "ver_completa": "Full standings",
+        "pos": "#",
+        "equipo": "Team",
+        "pts": "Pts"
+      },
+      "sede": {
+        "titulo": "Venue",
+        "capacidad": "Capacity",
+        "espectadores": "spectators",
+        "ver_ficha": "Full host city profile"
+      },
+      "mismo_grupo": {
+        "titulo": "Other group matches",
+        "vacio": "No other matches in this group."
+      },
+      "camino": {
+        "titulo": "Road to the title"
+      }
+    }
+  },
+  "EnConstruccion": {
+    "etiqueta": "Under construction",
+    "mensaje": "This section will go live in upcoming roadmap iterations. Data will appear when ready.",
+    "secciones": {
+      "calendario": "Schedule",
+      "sedes": "Venues",
+      "selecciones": "Teams",
+      "grupos": "Groups",
+      "clasificaciones": "Standings",
+      "eliminatorias": "Knockout",
+      "espana": "Spain",
+      "data_room": "Data Room",
+      "partido": "Match",
+      "legal": "Legal",
+      "contacto": "Contact"
+    }
+  }
+}

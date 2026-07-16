@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "modelo": "torneo.Sede",
+  "generado_at": "2026-05-28T13:59:00.033875+00:00",
+  "fuente_stadiumdb": "bmo_field",
+  "nombre": "Toronto",
+  "slug": "toronto",
+  "ciudad_principal": "Toronto",
+  "ciudad_estadio": "Toronto",
+  "region_estado": "Ontario",
+  "codigo_pais": "CA",
+  "latitud": 43.65107,
+  "longitud": -79.347015,
+  "zona_horaria": "America/Toronto",
+  "descripcion": "Toronto, la ciudad más grande de Canadá y capital de Ontario, es un centro cultural, financiero y deportivo vital. Conocida por su diversidad cultural, Toronto ofrece una amplia gama de atracciones, como la emblemática Torre CN, el mercado de St. Lawrence y una vibrante vida nocturna. Durante el Mundial 2026, la ciudad será un punto de encuentro internacional.",
+  "contexto_mundialista": "Toronto será una de las sedes del Mundial 2026, realzando su ya prominente estatus como ciudad deportiva, al acoger partidos importantes en el BMO Field. Este evento atraerá a visitantes de todo el mundo, dándoles la oportunidad de explorar su rica mezcla cultural y su vibrante ambiente urbano.",
+  "clima_general": "Toronto cuenta con un clima continental, con inviernos fríos y veranos cálidos y húmedos. En junio y julio, las temperaturas suelen ser agradables, perfectas para disfrutar al aire libre, aunque es posible que se presenten lluvias ocasionales.",
+  "activa": true,
+  "imagen_principal": "/sedes/toronto.jpg"
+}

@@ -1,0 +1,1501 @@
+{
+  "version": 1,
+  "scraped_at": "2026-05-28T13:40:01.868095+00:00",
+  "fuente": {
+    "sitio": "stadiumdb.com",
+    "indice": "https://stadiumdb.com/tournaments/world_cup/2026",
+    "torneo": "https://stadiumdb.com/tournaments/world_cup/2026/bc_place",
+    "perfil": "https://stadiumdb.com/stadiums/can/bc_place"
+  },
+  "slug": "bc_place",
+  "pais_imagenes_stadiumdb": "can",
+  "indice": {
+    "nombre_torneo": "BC Place Vancouver",
+    "slug_torneo": "bc_place",
+    "url_torneo": "https://stadiumdb.com/tournaments/world_cup/2026/bc_place",
+    "ciudad": "Vancouver",
+    "pais_tabla": "",
+    "codigo_pais_iso": "ca",
+    "capacidad_torneo": 54000
+  },
+  "torneo": {
+    "url": "https://stadiumdb.com/tournaments/world_cup/2026/bc_place",
+    "nombre_fifa": "BC Place Vancouver",
+    "nombre_real_hint": "",
+    "url_perfil": "https://stadiumdb.com/stadiums/can/bc_place",
+    "resumen_tabla": {
+      "tournament_capacity": "54 000",
+      "country": "Canada",
+      "city": "Vancouver",
+      "clubs": "Vancouver Whitecaps FC, BC Lions"
+    },
+    "partidos_en_estadio": [
+      {
+        "fixture": "Australia – Turkey",
+        "asistencia": "",
+        "fecha_local": "13 June 9:00 PM UTC−7",
+        "fase": "Group D",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-australia-vs-to-be-defined"
+      },
+      {
+        "fixture": "Canada – Qatar",
+        "asistencia": "",
+        "fecha_local": "18 June 3:00 PM UTC−7",
+        "fase": "Group B",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-qatar-vs-canada"
+      },
+      {
+        "fixture": "New Zealand – Egypt",
+        "asistencia": "",
+        "fecha_local": "21 June 6:00 PM UTC−7",
+        "fase": "Group G",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-egypt-vs-new-zealand"
+      },
+      {
+        "fixture": "Switzerland – Canada",
+        "asistencia": "",
+        "fecha_local": "24 June 12:00 PM UTC−7",
+        "fase": "Group B",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-switzerland-vs-canada"
+      },
+      {
+        "fixture": "New Zealand – Belgium",
+        "asistencia": "",
+        "fecha_local": "26 June 8:00 PM UTC−7",
+        "fase": "Group G",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-belgium-vs-new-zealand"
+      },
+      {
+        "fixture": "1B – 3E/F/G/I/J",
+        "asistencia": "",
+        "fecha_local": "2 July 8:00 PM UTC−7",
+        "fase": "Round of 32",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-round-of-32-vancouver-02-07"
+      },
+      {
+        "fixture": "–",
+        "asistencia": "",
+        "fecha_local": "7 July 1:00 PM UTC−7",
+        "fase": "Round of 16",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-round-of-16-vancouver-07-07"
+      }
+    ],
+    "introduccion": [],
+    "secciones": [
+      {
+        "titulo": "What matches will take place at BC Place Vancouver during the 2026 World Cup?",
+        "parrafos": [],
+        "bloque_h2": "BC Place Vancouver – tournament stadium description"
+      },
+      {
+        "titulo": "What will BC Place be called during the 2026 World Cup?",
+        "parrafos": [
+          "During the World Cup, BC Place will be renamed BC Place Vancouver. BC is short for British Columbia, the westernmost province of Canada."
+        ]
+      },
+      {
+        "titulo": "What changes will need to be made at BC Place before the 2026 World Cup?",
+        "parrafos": [
+          "BC Place will require extensive renovation before hosting the 2026 World Cup. The first phase of renovations scheduled for 2024 will include VIP suites and hospitality space upgrades, modernization of food outlets, restroom and elevator renovations. In 2025, the renovation efforts will expand to include a banquet hall and lounge, locker rooms, a souvenir shop, premium entrance, and a connection to the Parq hotel and casino.",
+          "Additionally, adjustments will certainly be needed to meet FIFA requirements. Prior to the tournament, all stadiums will undergo testing to ensure they meet FIFA's detailed standards for such a large-scale event. Changes made to the facilities may involve upgrading the playing surface, improving seating areas, enhancing accessibility, and updating stadium technology and security systems to meet international FIFA standards."
+        ]
+      },
+      {
+        "titulo": "How will BC Place be used for the 2026 World Cup?",
+        "parrafos": [
+          "BC Place will host five group stage matches scheduled for June 13, 18, 21, 24, and 26. The venue will host two matches involving the Canadian national team and one match featuring the USA. Additionally, a Round of 32 match will take place on July 2, and it will serve as the venue for Round of 16 matches on July 7."
+        ]
+      },
+      {
+        "titulo": "What hours will the 2026 World Cup games at BC Place be broadcast?",
+        "parrafos": [
+          "The 2026 World Cup matches at BC Place in Vancouver, Canada, are likely to be played at 12:00, 15:00, 18:00, and 21:00 local time (Pacific Time). Converting these times to UK time (BST), the matches will be available for viewing at 20:00, 23:00, 02:00, and 05:00 the following day. In Australia (AEST), they will be available for viewing at 05:00, 08:00, 11:00, and 14:00 the following day. So fans in the UK will be able to watch the matches in the evening, at night, and early in the morning. Fans in Australia will watch the matches in the morning and early afternoon the following day."
+        ]
+      },
+      {
+        "titulo": "Where is BC Place, the 2026 World Cup stadium, located?",
+        "parrafos": [
+          "BC Place, the 2026 World Cup stadium, is located in Vancouver, British Columbia. The venue is situated in downtown Vancouver at 777 Pacific Boulevard. Due to its central location, BC Place is easily accessible to both city residents and visitors, with convenient transportation connections including SkyTrain and buses."
+        ]
+      },
+      {
+        "titulo": "What features characterize BC Place, the 2026 World Cup stadium?",
+        "parrafos": [
+          "Opened on June 19, 1983, BC Place originally featured an air-supported dome roof, then the largest of its kind worldwide. On January 5, 2007, snow accumulated on the roof despite strict guidelines against ice accumulation and structural warnings regarding ice accumulation. Accumulation caused the ETFE fabric cover of the roof to tear near Gate G on the south side where the roof meets the top of the concrete basin. The tear quickly grew as air escaped through it, and maintenance staff deliberately controlled the release of air to preserve the integrity of the undamaged roof fabric panels. No one was injured during the incident, although rain and melted snow flooded the basin and therefore had to be pumped.",
+          "After the Winter Olympics in 2010, it was closed for 16 months as part of a comprehensive revitalization centered on replacing the inflated roof with a retractable roof, supported by lines. After completion of the construction, the stadium's new roof was also the largest of its kind. Upgraded stadium also has the second largest centrally-hung high-resolution scoreboard in North America, after the one at AT&T Stadium.",
+          "This website is not affiliated with or endorsed by the tournament organizers or FIFA. Tickets are sold through our ticket marketplace which feeds from integrations with ticket aggregators",
+          "You can learn more about BC Place from the presentation of this stadium on our site"
+        ]
+      }
+    ]
+  },
+  "perfil": {
+    "url": "https://stadiumdb.com/stadiums/can/bc_place",
+    "nombre": "BC Place",
+    "resumen_tabla": {
+      "capacity": "52 465",
+      "capacity_detalle": "21 500 (MLS capacity)",
+      "capacity_detalle_detalle": "1300 (Business seats)",
+      "country": "Canada",
+      "city": "Vancouver",
+      "clubs": "Vancouver Whitecaps FC, BC Lions",
+      "inauguration": "19.06.1983",
+      "construction": "04.1981 - 05.1983",
+      "renovations": "2008-2011",
+      "cost": "126 mln CAD (1983), 563 mln CAD (2011)",
+      "design": "Stantec Architecture Ltd. (1983), Schleich, Bergermann und Partners (2011)",
+      "contractor": "PCL Westcoast Constructors Inc.",
+      "address": "777 Pacific Blvd, Vancouver, British Columbia V6B 4Y8, Canada"
+    },
+    "secciones": []
+  },
+  "imagenes": [
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place20.jpg",
+      "archivo": "imagenes/bc_place20.jpg",
+      "fecha": "",
+      "atribucion": "2021 © Instagram: @trishyjewison",
+      "alt": "BC Place: 1350x1080px, 553 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place20m.jpg",
+      "archivo": "imagenes/bc_place20m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place21.jpg",
+      "archivo": "imagenes/bc_place21.jpg",
+      "fecha": "",
+      "atribucion": "2020 © Instagram: @trishyjewison",
+      "alt": "BC Place: 1350x1080px, 486 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place21m.jpg",
+      "archivo": "imagenes/bc_place21m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place22.jpg",
+      "archivo": "imagenes/bc_place22.jpg",
+      "fecha": "",
+      "atribucion": "2020 © Instagram: @trishyjewison",
+      "alt": "BC Place: 1350x1080px, 311 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place22m.jpg",
+      "archivo": "imagenes/bc_place22m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place23.jpg",
+      "archivo": "imagenes/bc_place23.jpg",
+      "fecha": "",
+      "atribucion": "2021 © Instagram: @trishyjewison",
+      "alt": "BC Place: 1350x1080px, 483 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place23m.jpg",
+      "archivo": "imagenes/bc_place23m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place24.jpg",
+      "archivo": "imagenes/bc_place24.jpg",
+      "fecha": "",
+      "atribucion": "2021 © Instagram: @trishyjewison",
+      "alt": "BC Place: 1350x1080px, 490 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place24m.jpg",
+      "archivo": "imagenes/bc_place24m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place25.jpg",
+      "archivo": "imagenes/bc_place25.jpg",
+      "fecha": "",
+      "atribucion": "2021 © Instagram: @trishyjewison",
+      "alt": "BC Place: 1350x1080px, 480 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place25m.jpg",
+      "archivo": "imagenes/bc_place25m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place26.jpg",
+      "archivo": "imagenes/bc_place26.jpg",
+      "fecha": "",
+      "atribucion": "2020 © Instagram: @vancitypixels",
+      "alt": "BC Place: 810x1080px, 253 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place26m.jpg",
+      "archivo": "imagenes/bc_place26m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place27.jpg",
+      "archivo": "imagenes/bc_place27.jpg",
+      "fecha": "",
+      "atribucion": "2020 © Instagram: @blackbirdindustries",
+      "alt": "BC Place: 1350x1080px, 391 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place27m.jpg",
+      "archivo": "imagenes/bc_place27m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place28.jpg",
+      "archivo": "imagenes/bc_place28.jpg",
+      "fecha": "",
+      "atribucion": "2020 © Instagram: @titstothewind",
+      "alt": "BC Place: 1351x1080px, 327 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place28m.jpg",
+      "archivo": "imagenes/bc_place28m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place29.jpg",
+      "archivo": "imagenes/bc_place29.jpg",
+      "fecha": "",
+      "atribucion": "2021 © Instagram: @trishyjewison",
+      "alt": "BC Place: 1350x1080px, 348 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place29m.jpg",
+      "archivo": "imagenes/bc_place29m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place30.jpg",
+      "archivo": "imagenes/bc_place30.jpg",
+      "fecha": "",
+      "atribucion": "2020 © Instagram: @trishyjewison",
+      "alt": "BC Place: 1204x1080px, 176 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place30m.jpg",
+      "archivo": "imagenes/bc_place30m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place31.jpg",
+      "archivo": "imagenes/bc_place31.jpg",
+      "fecha": "",
+      "atribucion": "2020 © Instagram: @siingghs",
+      "alt": "BC Place: 1350x1080px, 326 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place31m.jpg",
+      "archivo": "imagenes/bc_place31m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place32.jpg",
+      "archivo": "imagenes/bc_place32.jpg",
+      "fecha": "20.02.2021",
+      "atribucion": "© Instagram: @little_stephy0925",
+      "alt": "BC Place: 1080x1920px, 364 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place32m.jpg",
+      "archivo": "imagenes/bc_place32m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place33.jpg",
+      "archivo": "imagenes/bc_place33.jpg",
+      "fecha": "",
+      "atribucion": "2019 © Instagram: @inspirevancity",
+      "alt": "BC Place: 1080x1080px, 161 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place33m.jpg",
+      "archivo": "imagenes/bc_place33m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place34.jpg",
+      "archivo": "imagenes/bc_place34.jpg",
+      "fecha": "",
+      "atribucion": "2019 © Instagram: @inspirevancity",
+      "alt": "BC Place: 1080x1080px, 168 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place34m.jpg",
+      "archivo": "imagenes/bc_place34m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place35.jpg",
+      "archivo": "imagenes/bc_place35.jpg",
+      "fecha": "",
+      "atribucion": "2020 © Instagram: @trishyjewison",
+      "alt": "BC Place: 1350x1080px, 282 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place35m.jpg",
+      "archivo": "imagenes/bc_place35m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place36.jpg",
+      "archivo": "imagenes/bc_place36.jpg",
+      "fecha": "",
+      "atribucion": "2021 © Instagram: @trishyjewison",
+      "alt": "BC Place: 1350x1080px, 342 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place36m.jpg",
+      "archivo": "imagenes/bc_place36m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place37.jpg",
+      "archivo": "imagenes/bc_place37.jpg",
+      "fecha": "",
+      "atribucion": "2020 © Instagram: @trishyjewison",
+      "alt": "BC Place: 1350x1080px, 229 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place37m.jpg",
+      "archivo": "imagenes/bc_place37m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place38.jpg",
+      "archivo": "imagenes/bc_place38.jpg",
+      "fecha": "",
+      "atribucion": "2019 © Instagram: @trishyjewison",
+      "alt": "BC Place: 1350x1080px, 239 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place38m.jpg",
+      "archivo": "imagenes/bc_place38m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place39.jpg",
+      "archivo": "imagenes/bc_place39.jpg",
+      "fecha": "",
+      "atribucion": "2019 © Instagram: @trishyjewison",
+      "alt": "BC Place: 1350x1080px, 196 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place39m.jpg",
+      "archivo": "imagenes/bc_place39m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place40.jpg",
+      "archivo": "imagenes/bc_place40.jpg",
+      "fecha": "",
+      "atribucion": "2019 © Instagram: @trishyjewison",
+      "alt": "BC Place: 1350x1080px, 289 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place40m.jpg",
+      "archivo": "imagenes/bc_place40m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place41.jpg",
+      "archivo": "imagenes/bc_place41.jpg",
+      "fecha": "",
+      "atribucion": "2020 © Instagram: @ctl7__",
+      "alt": "BC Place: 720x1080px, 157 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place41m.jpg",
+      "archivo": "imagenes/bc_place41m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place42.jpg",
+      "archivo": "imagenes/bc_place42.jpg",
+      "fecha": "",
+      "atribucion": "2020 © Instagram: @_von07",
+      "alt": "BC Place: 864x1080px, 189 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place42m.jpg",
+      "archivo": "imagenes/bc_place42m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place44.jpg",
+      "archivo": "imagenes/bc_place44.jpg",
+      "fecha": "08.03.2019",
+      "atribucion": "© Instagram: @little_stephy0925",
+      "alt": "BC Place: 1280x1920px, 616 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place44m.jpg",
+      "archivo": "imagenes/bc_place44m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place43.jpg",
+      "archivo": "imagenes/bc_place43.jpg",
+      "fecha": "",
+      "atribucion": "2019 © Instagram: @inspirevancity",
+      "alt": "BC Place: 1080x1080px, 235 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place43m.jpg",
+      "archivo": "imagenes/bc_place43m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place45.jpg",
+      "archivo": "imagenes/bc_place45.jpg",
+      "fecha": "",
+      "atribucion": "2019 © Instagram: @inspirevancity",
+      "alt": "BC Place: 1080x1080px, 254 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place45m.jpg",
+      "archivo": "imagenes/bc_place45m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place46.jpg",
+      "archivo": "imagenes/bc_place46.jpg",
+      "fecha": "",
+      "atribucion": "2020 © Instagram: @trishyjewison",
+      "alt": "BC Place: 1080x1080px, 166 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place46m.jpg",
+      "archivo": "imagenes/bc_place46m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place05.jpg",
+      "archivo": "imagenes/bc_place05.jpg",
+      "fecha": "30.09.2011",
+      "atribucion": "© One95 (cc: by-sa)",
+      "alt": "BC Place: 765x1024px, 136 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place05m.jpg",
+      "archivo": "imagenes/bc_place05m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place47.jpg",
+      "archivo": "imagenes/bc_place47.jpg",
+      "fecha": "13.06.2015",
+      "atribucion": "© GoToVan ( CC BY 2.0 )",
+      "alt": "BC Place: 1000x1500px, 470 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place47m.jpg",
+      "archivo": "imagenes/bc_place47m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place06.jpg",
+      "archivo": "imagenes/bc_place06.jpg",
+      "fecha": "30.09.2011",
+      "atribucion": "© Esmir Milavic (cc: by-nc-nd)",
+      "alt": "BC Place: 683x1024px, 120 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place06m.jpg",
+      "archivo": "imagenes/bc_place06m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place07.jpg",
+      "archivo": "imagenes/bc_place07.jpg",
+      "fecha": "30.09.2011",
+      "atribucion": "© Esmir Milavic (cc: by-nc-nd)",
+      "alt": "BC Place: 683x1024px, 141 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place07m.jpg",
+      "archivo": "imagenes/bc_place07m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place08.jpg",
+      "archivo": "imagenes/bc_place08.jpg",
+      "fecha": "30.09.2011",
+      "atribucion": "© Esmir Milavic (cc: by-nc-nd)",
+      "alt": "BC Place: 681x1024px, 137 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place08m.jpg",
+      "archivo": "imagenes/bc_place08m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place09.jpg",
+      "archivo": "imagenes/bc_place09.jpg",
+      "fecha": "30.09.2011",
+      "atribucion": "© Esmir Milavic (cc: by-nc-nd)",
+      "alt": "BC Place: 683x1024px, 81 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place09m.jpg",
+      "archivo": "imagenes/bc_place09m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place10.jpg",
+      "archivo": "imagenes/bc_place10.jpg",
+      "fecha": "30.09.2011",
+      "atribucion": "© Esmir Milavic (cc: by-nc-nd)",
+      "alt": "BC Place: 683x1024px, 160 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place10m.jpg",
+      "archivo": "imagenes/bc_place10m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place11.jpg",
+      "archivo": "imagenes/bc_place11.jpg",
+      "fecha": "30.09.2011",
+      "atribucion": "© Esmir Milavic (cc: by-nc-nd)",
+      "alt": "BC Place: 641x1024px, 138 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place11m.jpg",
+      "archivo": "imagenes/bc_place11m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place12.jpg",
+      "archivo": "imagenes/bc_place12.jpg",
+      "fecha": "30.09.2011",
+      "atribucion": "© Stephen Zopf (cc: by-nc-sa)",
+      "alt": "BC Place: 768x1024px, 135 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place12m.jpg",
+      "archivo": "imagenes/bc_place12m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place13.jpg",
+      "archivo": "imagenes/bc_place13.jpg",
+      "fecha": "30.09.2011",
+      "atribucion": "© Stephen Zopf (cc: by-nc-sa)",
+      "alt": "BC Place: 768x1024px, 170 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place13m.jpg",
+      "archivo": "imagenes/bc_place13m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place14.jpg",
+      "archivo": "imagenes/bc_place14.jpg",
+      "fecha": "02.10.2011",
+      "atribucion": "© Christian Paul (cc: by)",
+      "alt": "BC Place: 768x1024px, 129 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place14m.jpg",
+      "archivo": "imagenes/bc_place14m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place15.jpg",
+      "archivo": "imagenes/bc_place15.jpg",
+      "fecha": "02.10.2011",
+      "atribucion": "© AFTN Canada",
+      "alt": "BC Place: 768x1024px, 209 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place15m.jpg",
+      "archivo": "imagenes/bc_place15m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place16.jpg",
+      "archivo": "imagenes/bc_place16.jpg",
+      "fecha": "02.10.2011",
+      "atribucion": "© AFTN Canada",
+      "alt": "BC Place: 768x1024px, 169 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place16m.jpg",
+      "archivo": "imagenes/bc_place16m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place17.jpg",
+      "archivo": "imagenes/bc_place17.jpg",
+      "fecha": "02.10.2011",
+      "atribucion": "© AFTN Canada",
+      "alt": "BC Place: 768x1024px, 192 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place17m.jpg",
+      "archivo": "imagenes/bc_place17m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place18.jpg",
+      "archivo": "imagenes/bc_place18.jpg",
+      "fecha": "02.10.2011",
+      "atribucion": "© AFTN Canada",
+      "alt": "BC Place: 768x1024px, 170 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place18m.jpg",
+      "archivo": "imagenes/bc_place18m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place20.jpg",
+      "archivo": "imagenes/bc_place20.jpg",
+      "fecha": "",
+      "atribucion": "2021 © Instagram: @trishyjewison",
+      "alt": "BC Place: 1350x1080px, 553 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place20m.jpg",
+      "archivo": "imagenes/bc_place20m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place21.jpg",
+      "archivo": "imagenes/bc_place21.jpg",
+      "fecha": "",
+      "atribucion": "2020 © Instagram: @trishyjewison",
+      "alt": "BC Place: 1350x1080px, 486 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place21m.jpg",
+      "archivo": "imagenes/bc_place21m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place22.jpg",
+      "archivo": "imagenes/bc_place22.jpg",
+      "fecha": "",
+      "atribucion": "2020 © Instagram: @trishyjewison",
+      "alt": "BC Place: 1350x1080px, 311 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place22m.jpg",
+      "archivo": "imagenes/bc_place22m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place23.jpg",
+      "archivo": "imagenes/bc_place23.jpg",
+      "fecha": "",
+      "atribucion": "2021 © Instagram: @trishyjewison",
+      "alt": "BC Place: 1350x1080px, 483 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place23m.jpg",
+      "archivo": "imagenes/bc_place23m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place24.jpg",
+      "archivo": "imagenes/bc_place24.jpg",
+      "fecha": "",
+      "atribucion": "2021 © Instagram: @trishyjewison",
+      "alt": "BC Place: 1350x1080px, 490 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place24m.jpg",
+      "archivo": "imagenes/bc_place24m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place25.jpg",
+      "archivo": "imagenes/bc_place25.jpg",
+      "fecha": "",
+      "atribucion": "2021 © Instagram: @trishyjewison",
+      "alt": "BC Place: 1350x1080px, 480 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place25m.jpg",
+      "archivo": "imagenes/bc_place25m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place26.jpg",
+      "archivo": "imagenes/bc_place26.jpg",
+      "fecha": "",
+      "atribucion": "2020 © Instagram: @vancitypixels",
+      "alt": "BC Place: 810x1080px, 253 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place26m.jpg",
+      "archivo": "imagenes/bc_place26m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place27.jpg",
+      "archivo": "imagenes/bc_place27.jpg",
+      "fecha": "",
+      "atribucion": "2020 © Instagram: @blackbirdindustries",
+      "alt": "BC Place: 1350x1080px, 391 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place27m.jpg",
+      "archivo": "imagenes/bc_place27m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place28.jpg",
+      "archivo": "imagenes/bc_place28.jpg",
+      "fecha": "",
+      "atribucion": "2020 © Instagram: @titstothewind",
+      "alt": "BC Place: 1351x1080px, 327 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place28m.jpg",
+      "archivo": "imagenes/bc_place28m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place29.jpg",
+      "archivo": "imagenes/bc_place29.jpg",
+      "fecha": "",
+      "atribucion": "2021 © Instagram: @trishyjewison",
+      "alt": "BC Place: 1350x1080px, 348 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place29m.jpg",
+      "archivo": "imagenes/bc_place29m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place30.jpg",
+      "archivo": "imagenes/bc_place30.jpg",
+      "fecha": "",
+      "atribucion": "2020 © Instagram: @trishyjewison",
+      "alt": "BC Place: 1204x1080px, 176 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place30m.jpg",
+      "archivo": "imagenes/bc_place30m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place31.jpg",
+      "archivo": "imagenes/bc_place31.jpg",
+      "fecha": "",
+      "atribucion": "2020 © Instagram: @siingghs",
+      "alt": "BC Place: 1350x1080px, 326 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place31m.jpg",
+      "archivo": "imagenes/bc_place31m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place32.jpg",
+      "archivo": "imagenes/bc_place32.jpg",
+      "fecha": "20.02.2021",
+      "atribucion": "© Instagram: @little_stephy0925",
+      "alt": "BC Place: 1080x1920px, 364 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place32m.jpg",
+      "archivo": "imagenes/bc_place32m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place33.jpg",
+      "archivo": "imagenes/bc_place33.jpg",
+      "fecha": "",
+      "atribucion": "2019 © Instagram: @inspirevancity",
+      "alt": "BC Place: 1080x1080px, 161 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place33m.jpg",
+      "archivo": "imagenes/bc_place33m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place34.jpg",
+      "archivo": "imagenes/bc_place34.jpg",
+      "fecha": "",
+      "atribucion": "2019 © Instagram: @inspirevancity",
+      "alt": "BC Place: 1080x1080px, 168 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place34m.jpg",
+      "archivo": "imagenes/bc_place34m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place35.jpg",
+      "archivo": "imagenes/bc_place35.jpg",
+      "fecha": "",
+      "atribucion": "2020 © Instagram: @trishyjewison",
+      "alt": "BC Place: 1350x1080px, 282 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place35m.jpg",
+      "archivo": "imagenes/bc_place35m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place36.jpg",
+      "archivo": "imagenes/bc_place36.jpg",
+      "fecha": "",
+      "atribucion": "2021 © Instagram: @trishyjewison",
+      "alt": "BC Place: 1350x1080px, 342 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place36m.jpg",
+      "archivo": "imagenes/bc_place36m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place37.jpg",
+      "archivo": "imagenes/bc_place37.jpg",
+      "fecha": "",
+      "atribucion": "2020 © Instagram: @trishyjewison",
+      "alt": "BC Place: 1350x1080px, 229 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place37m.jpg",
+      "archivo": "imagenes/bc_place37m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place38.jpg",
+      "archivo": "imagenes/bc_place38.jpg",
+      "fecha": "",
+      "atribucion": "2019 © Instagram: @trishyjewison",
+      "alt": "BC Place: 1350x1080px, 239 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place38m.jpg",
+      "archivo": "imagenes/bc_place38m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place39.jpg",
+      "archivo": "imagenes/bc_place39.jpg",
+      "fecha": "",
+      "atribucion": "2019 © Instagram: @trishyjewison",
+      "alt": "BC Place: 1350x1080px, 196 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place39m.jpg",
+      "archivo": "imagenes/bc_place39m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place40.jpg",
+      "archivo": "imagenes/bc_place40.jpg",
+      "fecha": "",
+      "atribucion": "2019 © Instagram: @trishyjewison",
+      "alt": "BC Place: 1350x1080px, 289 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place40m.jpg",
+      "archivo": "imagenes/bc_place40m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place41.jpg",
+      "archivo": "imagenes/bc_place41.jpg",
+      "fecha": "",
+      "atribucion": "2020 © Instagram: @ctl7__",
+      "alt": "BC Place: 720x1080px, 157 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place41m.jpg",
+      "archivo": "imagenes/bc_place41m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place42.jpg",
+      "archivo": "imagenes/bc_place42.jpg",
+      "fecha": "",
+      "atribucion": "2020 © Instagram: @_von07",
+      "alt": "BC Place: 864x1080px, 189 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place42m.jpg",
+      "archivo": "imagenes/bc_place42m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place44.jpg",
+      "archivo": "imagenes/bc_place44.jpg",
+      "fecha": "08.03.2019",
+      "atribucion": "© Instagram: @little_stephy0925",
+      "alt": "BC Place: 1280x1920px, 616 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place44m.jpg",
+      "archivo": "imagenes/bc_place44m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place43.jpg",
+      "archivo": "imagenes/bc_place43.jpg",
+      "fecha": "",
+      "atribucion": "2019 © Instagram: @inspirevancity",
+      "alt": "BC Place: 1080x1080px, 235 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place43m.jpg",
+      "archivo": "imagenes/bc_place43m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place45.jpg",
+      "archivo": "imagenes/bc_place45.jpg",
+      "fecha": "",
+      "atribucion": "2019 © Instagram: @inspirevancity",
+      "alt": "BC Place: 1080x1080px, 254 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place45m.jpg",
+      "archivo": "imagenes/bc_place45m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place46.jpg",
+      "archivo": "imagenes/bc_place46.jpg",
+      "fecha": "",
+      "atribucion": "2020 © Instagram: @trishyjewison",
+      "alt": "BC Place: 1080x1080px, 166 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place46m.jpg",
+      "archivo": "imagenes/bc_place46m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place05.jpg",
+      "archivo": "imagenes/bc_place05.jpg",
+      "fecha": "30.09.2011",
+      "atribucion": "© One95 (cc: by-sa)",
+      "alt": "BC Place: 765x1024px, 136 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place05m.jpg",
+      "archivo": "imagenes/bc_place05m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place47.jpg",
+      "archivo": "imagenes/bc_place47.jpg",
+      "fecha": "13.06.2015",
+      "atribucion": "© GoToVan ( CC BY 2.0 )",
+      "alt": "BC Place: 1000x1500px, 470 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place47m.jpg",
+      "archivo": "imagenes/bc_place47m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place06.jpg",
+      "archivo": "imagenes/bc_place06.jpg",
+      "fecha": "30.09.2011",
+      "atribucion": "© Esmir Milavic (cc: by-nc-nd)",
+      "alt": "BC Place: 683x1024px, 120 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place06m.jpg",
+      "archivo": "imagenes/bc_place06m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place07.jpg",
+      "archivo": "imagenes/bc_place07.jpg",
+      "fecha": "30.09.2011",
+      "atribucion": "© Esmir Milavic (cc: by-nc-nd)",
+      "alt": "BC Place: 683x1024px, 141 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place07m.jpg",
+      "archivo": "imagenes/bc_place07m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place08.jpg",
+      "archivo": "imagenes/bc_place08.jpg",
+      "fecha": "30.09.2011",
+      "atribucion": "© Esmir Milavic (cc: by-nc-nd)",
+      "alt": "BC Place: 681x1024px, 137 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place08m.jpg",
+      "archivo": "imagenes/bc_place08m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place09.jpg",
+      "archivo": "imagenes/bc_place09.jpg",
+      "fecha": "30.09.2011",
+      "atribucion": "© Esmir Milavic (cc: by-nc-nd)",
+      "alt": "BC Place: 683x1024px, 81 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place09m.jpg",
+      "archivo": "imagenes/bc_place09m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place10.jpg",
+      "archivo": "imagenes/bc_place10.jpg",
+      "fecha": "30.09.2011",
+      "atribucion": "© Esmir Milavic (cc: by-nc-nd)",
+      "alt": "BC Place: 683x1024px, 160 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place10m.jpg",
+      "archivo": "imagenes/bc_place10m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place11.jpg",
+      "archivo": "imagenes/bc_place11.jpg",
+      "fecha": "30.09.2011",
+      "atribucion": "© Esmir Milavic (cc: by-nc-nd)",
+      "alt": "BC Place: 641x1024px, 138 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place11m.jpg",
+      "archivo": "imagenes/bc_place11m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place12.jpg",
+      "archivo": "imagenes/bc_place12.jpg",
+      "fecha": "30.09.2011",
+      "atribucion": "© Stephen Zopf (cc: by-nc-sa)",
+      "alt": "BC Place: 768x1024px, 135 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place12m.jpg",
+      "archivo": "imagenes/bc_place12m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place13.jpg",
+      "archivo": "imagenes/bc_place13.jpg",
+      "fecha": "30.09.2011",
+      "atribucion": "© Stephen Zopf (cc: by-nc-sa)",
+      "alt": "BC Place: 768x1024px, 170 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place13m.jpg",
+      "archivo": "imagenes/bc_place13m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place14.jpg",
+      "archivo": "imagenes/bc_place14.jpg",
+      "fecha": "02.10.2011",
+      "atribucion": "© Christian Paul (cc: by)",
+      "alt": "BC Place: 768x1024px, 129 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place14m.jpg",
+      "archivo": "imagenes/bc_place14m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place15.jpg",
+      "archivo": "imagenes/bc_place15.jpg",
+      "fecha": "02.10.2011",
+      "atribucion": "© AFTN Canada",
+      "alt": "BC Place: 768x1024px, 209 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place15m.jpg",
+      "archivo": "imagenes/bc_place15m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place16.jpg",
+      "archivo": "imagenes/bc_place16.jpg",
+      "fecha": "02.10.2011",
+      "atribucion": "© AFTN Canada",
+      "alt": "BC Place: 768x1024px, 169 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place16m.jpg",
+      "archivo": "imagenes/bc_place16m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place17.jpg",
+      "archivo": "imagenes/bc_place17.jpg",
+      "fecha": "02.10.2011",
+      "atribucion": "© AFTN Canada",
+      "alt": "BC Place: 768x1024px, 192 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place17m.jpg",
+      "archivo": "imagenes/bc_place17m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place18.jpg",
+      "archivo": "imagenes/bc_place18.jpg",
+      "fecha": "02.10.2011",
+      "atribucion": "© AFTN Canada",
+      "alt": "BC Place: 768x1024px, 170 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/can/bc_place/bc_place18m.jpg",
+      "archivo": "imagenes/bc_place18m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    }
+  ],
+  "total_imagenes": 168,
+  "noticias_relacionadas": [],
+  "notas_legales": "Textos e imágenes © sus autores / StadiumDB. Revisar licencias antes de publicar. Solo archivo de trabajo interno."
+}

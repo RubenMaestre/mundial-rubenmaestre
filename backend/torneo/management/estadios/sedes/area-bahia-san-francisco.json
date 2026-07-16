@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "modelo": "torneo.Sede",
+  "generado_at": "2026-05-28T14:00:15.690955+00:00",
+  "fuente_stadiumdb": "levis_stadium",
+  "nombre": "Área de la Bahía de San Francisco",
+  "slug": "area-bahia-san-francisco",
+  "ciudad_principal": "San Francisco",
+  "ciudad_estadio": "Santa Clara",
+  "region_estado": "California",
+  "codigo_pais": "US",
+  "latitud": 37.7749,
+  "longitud": -122.4194,
+  "zona_horaria": "America/Los_Angeles",
+  "descripcion": "El Área de la Bahía de San Francisco es una de las regiones más emblemáticas de California, conocida por su vibrante cultura, su innovador ecosistema tecnológico en Silicon Valley, y sus icónicos paisajes que incluyen el famoso Puente Golden Gate. Es un destino turístico popular que ofrece una rica mezcla de historia, arquitectura, gastronomía y entretenimiento.",
+  "contexto_mundialista": "Santa Clara, situada en el corazón de Silicon Valley, será un punto clave durante el Mundial 2026. Al estar en una de las zonas metropolitanas más accesibles y turísticas de Estados Unidos, se anticipa que la región atraerá a muchos aficionados del fútbol internacional. La importancia de ser sede de un evento de tal magnitud resalta la capacidad de la región para albergar encuentros deportivos de clase mundial.",
+  "clima_general": "El clima de la región es mediterráneo, caracterizado por inviernos suaves y lluviosos, y veranos cálidos y secos. En junio y julio, precisamente durante el Mundial, las temperaturas suelen ser agradables, ideales para disfrutar de eventos al aire libre.",
+  "activa": true,
+  "imagen_principal": "/sedes/san_francisco.jpg"
+}

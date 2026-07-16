@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "modelo": "torneo.Sede",
+  "generado_at": "2026-05-28T13:59:08.613937+00:00",
+  "fuente_stadiumdb": "cowboys_stadium",
+  "nombre": "Dallas / Fort Worth",
+  "slug": "dallas-fort-worth",
+  "ciudad_principal": "Dallas",
+  "ciudad_estadio": "Arlington",
+  "region_estado": "Texas",
+  "codigo_pais": "US",
+  "latitud": 32.7767,
+  "longitud": -96.797,
+  "zona_horaria": "America/Chicago",
+  "descripcion": "Dallas y Fort Worth forman parte de una extensa área metropolitana en Texas, conocida por su combinación de cultura urbana y tradiciones del viejo oeste. Es una región dinámica y diversa con una fuerte presencia económica y cultural.",
+  "contexto_mundialista": "La región de Dallas / Fort Worth es un centro neurálgico en el norte de Texas, facilitando acceso a eventos internacionales como la Copa Mundial de la FIFA 2026. Es conocida por su infraestructura moderna y su capacidad para albergar eventos masivos, haciendo de ella un lugar ideal para el fútbol mundialista.",
+  "clima_general": "El clima en Dallas/Fort Worth es cálido y a menudo caluroso durante el verano, con temperaturas que pueden superar los 35°C. Se recomienda a los visitantes llevar ropa ligera y mantenerse hidratados durante su estadía.",
+  "activa": true,
+  "imagen_principal": "/sedes/dallas.jpg"
+}

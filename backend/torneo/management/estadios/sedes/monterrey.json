@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "modelo": "torneo.Sede",
+  "generado_at": "2026-05-28T14:02:45.869261+00:00",
+  "fuente_stadiumdb": "estadio_bbva_bancomer",
+  "nombre": "Monterrey",
+  "slug": "monterrey",
+  "ciudad_principal": "Monterrey",
+  "ciudad_estadio": "Guadalupe",
+  "region_estado": "Nuevo León",
+  "codigo_pais": "MX",
+  "latitud": 25.6866,
+  "longitud": -100.3161,
+  "zona_horaria": "America/Monterrey",
+  "descripcion": "Monterrey es una ciudad industrial y moderna situada en el noreste de México. Es conocida por su vibrante economía, que la convierte en un importante centro de negocios en el país. Ofrece una rica gastronomía, cultura y una impresionante vista a la Sierra Madre Oriental.",
+  "contexto_mundialista": "Monterrey es una ciudad clave para el Mundial 2026 en México, aportando infraestructura de primer nivel con el Estadio BBVA. Este recinto acogerá varios partidos de la fase de grupos y un encuentro de dieciseisavos de final.",
+  "clima_general": "El clima en Monterrey durante junio es caluroso, con temperaturas que varían entre los 23°C y los 35°C, y ocasionales lluvias.",
+  "activa": true,
+  "imagen_principal": "/sedes/monterrey.jpg"
+}

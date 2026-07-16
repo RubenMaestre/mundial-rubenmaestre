@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "modelo": "torneo.Sede",
+  "generado_at": "2026-05-28T13:59:53.517331+00:00",
+  "fuente_stadiumdb": "estadio_omnilife",
+  "nombre": "Guadalajara",
+  "slug": "guadalajara",
+  "ciudad_principal": "Guadalajara",
+  "ciudad_estadio": "Zapopan",
+  "region_estado": "Jalisco",
+  "codigo_pais": "MX",
+  "latitud": 20.6597,
+  "longitud": -103.3496,
+  "zona_horaria": "America/Mexico_City",
+  "descripcion": "Guadalajara, la capital del estado de Jalisco, es conocida como el corazón cultural de México. Ofrece una mezcla vibrante de tradiciones históricas y modernidad dinámica, siendo famosa por el mariachi, el tequila y una rica escena culinaria. La ciudad es un importante centro económico y turístico, con numerosos museos y galerías de arte.",
+  "contexto_mundialista": "Durante el Mundial 2026, Guadalajara será una de las ciudades anfitrionas en México. Su fácil acceso gracias al Aeropuerto Internacional de Guadalajara facilitará la llegada de hinchas tanto nacionales como internacionales para disfrutar de los partidos y la cultura local.",
+  "clima_general": "Guadalajara tiene un clima templado cálido. En junio, las temperaturas pueden oscilar entre los 15°C y 30°C, acompañado usualmente por lluvias por las tardes debido a la temporada de lluvias.",
+  "activa": true,
+  "imagen_principal": "/sedes/guadalajara.jpg"
+}

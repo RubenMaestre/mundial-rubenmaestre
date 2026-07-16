@@ -1,0 +1,2534 @@
+{
+  "version": 1,
+  "scraped_at": "2026-05-28T13:40:09.670029+00:00",
+  "fuente": {
+    "sitio": "stadiumdb.com",
+    "indice": "https://stadiumdb.com/tournaments/world_cup/2026",
+    "torneo": "https://stadiumdb.com/tournaments/world_cup/2026/estadio_bbva_bancomer",
+    "perfil": "https://stadiumdb.com/stadiums/mex/estadio_bbva_bancomer"
+  },
+  "slug": "estadio_bbva_bancomer",
+  "pais_imagenes_stadiumdb": "mex",
+  "indice": {
+    "nombre_torneo": "Estadio Monterrey",
+    "slug_torneo": "estadio_bbva_bancomer",
+    "url_torneo": "https://stadiumdb.com/tournaments/world_cup/2026/estadio_bbva_bancomer",
+    "ciudad": "Guadalupe",
+    "pais_tabla": "",
+    "codigo_pais_iso": "mx",
+    "capacidad_torneo": 53500
+  },
+  "torneo": {
+    "url": "https://stadiumdb.com/tournaments/world_cup/2026/estadio_bbva_bancomer",
+    "nombre_fifa": "Estadio Monterrey",
+    "nombre_real_hint": "",
+    "url_perfil": "https://stadiumdb.com/stadiums/mex/estadio_bbva_bancomer",
+    "resumen_tabla": {
+      "tournament_capacity": "53 500",
+      "country": "Mexico",
+      "city": "Guadalupe",
+      "clubs": "CF Monterrey (Rayados)"
+    },
+    "partidos_en_estadio": [
+      {
+        "fixture": "Sweden – Tunisia",
+        "asistencia": "",
+        "fecha_local": "14 June 8:00 PM UTC−6",
+        "fase": "Group F",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-tunisia-vs-to-be-defined"
+      },
+      {
+        "fixture": "Tunisia – Japan",
+        "asistencia": "",
+        "fecha_local": "20 June 10:00 PM UTC−6",
+        "fase": "Group F",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-japan-vs-tunisia"
+      },
+      {
+        "fixture": "South Africa – South Korea",
+        "asistencia": "",
+        "fecha_local": "24 June 7:00 PM UTC−6",
+        "fase": "Group A",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-south-korea-vs-south-africa"
+      },
+      {
+        "fixture": "1F – 2C",
+        "asistencia": "",
+        "fecha_local": "29 June 7:00 PM UTC−6",
+        "fase": "Round of 32",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-round-of-32-monterrey-29-06"
+      }
+    ],
+    "introduccion": [],
+    "secciones": [
+      {
+        "titulo": "What matches will take place at Estadio Monterrey during the 2026 World Cup?",
+        "parrafos": [],
+        "bloque_h2": "Estadio Monterrey – tournament stadium description"
+      },
+      {
+        "titulo": "What will Estadio BBVA be called during the 2026 World Cup?",
+        "parrafos": [
+          "During the 2026 World Cup, Estadio BBVA will be called Estadio Monterrey. This name change is in line with FIFA's practices, which require the use of neutral stadium names during international tournaments. The aim of these regulations is to avoid conflicts with the tournament's official sponsors and to ensure that the names of sports venues do not promote specific commercial brands unrelated to the event. The name Estadio Monterrey refers to the location of the stadium, the Mexican metropolis of Monterrey."
+        ]
+      },
+      {
+        "titulo": "What changes will have to take place at Estadio BBVA before the 2026 World Cup?",
+        "parrafos": [
+          "In preparation for hosting the 2026 FIFA World Cup, Estadio BBVA has decided to install a state-of-the-art LED sports lighting system from Musco Lighting. The customised system will upgrade the lighting to FIFA Lighting Standard A, enable dimming, reduce energy consumption by more than 40 per cent and enhance the fan experience with colour-changing light shows.",
+          "Prior to the start of the World Cup, all stadiums will have to undergo tests to demonstrate whether they meet the detailed FIFA requirements for such a major event. Changes made to the venues as a result could include upgrades to the pitch surface, seating improvements, improved accessibility and updates to stadium technology and security systems to ensure the arenas meet FIFA's international standards."
+        ]
+      },
+      {
+        "titulo": "How will Estadio BBVA be used for the 2026 World Cup?",
+        "parrafos": [
+          "Estadio BBVA, in Guadalupe, will host four matches during the 2026 FIFA World Cup. The plan is to play three group stage matches, which will take place on June 14, 20 and 24 and one round of 32 match, which is scheduled for June 29."
+        ]
+      },
+      {
+        "titulo": "What hours will the 2026 World Cup games at Estadio BBVA be broadcast?",
+        "parrafos": [
+          "The 2026 World Cup matches at Estadio BBVA in Guadalupe are likely to be played at 12:00, 15:00, 18:00 and 21:00 local time (Central Time). Converting these times to UK time (BST), the matches will be available for viewing at 18:00, 21:00, 00:00 and 03:00 the following day, respectively. In Australia (AEST), they will be available for viewing at 03:00, 06:00, 09:00 and 12:00 the following day."
+        ]
+      },
+      {
+        "titulo": "Where is Estadio BBVA, the stadium for the 2026 World Cup, located?",
+        "parrafos": [
+          "Estadio BBVA is located in the city of Guadalupe, in the state of Nuevo León, which lies in the north-east of Mexico. Guadalupe is part of the greater Monterrey metropolitan area, making it an integral part of this dynamic region. The stadium is located about 10 kilometres east of downtown Monterrey, adjacent to residential and commercial areas, making it easily accessible to residents and tourists. The state of Nuevo León is one of the most economically developed regions in Mexico. It is known for its heavy industry, manufacturing and technology. Monterrey, the state's capital, is often referred to as the ‘city of industry’ because of its economic and business importance."
+        ]
+      },
+      {
+        "titulo": "What features Estadio BBVA, the 2026 World Cup stadium?",
+        "parrafos": [
+          "Already in the design phase since 2008 and under construction since 2011, then with delays on the construction itself. CF Monterrey fans waited many years for this stadium and lived to see it in the summer of 2015. The inauguration thus coincided with the club's 70th anniversary celebrations. The Estadio de Futbol de Monterrey, commercially named Estadio BBVA Bancomer, is the largest modern stadium in Mexico built without private funding. It is the result of a partnership between CF Monterrey and food giant FEMSA (owner of the club and the facility at the same time). From start to finish, the investor's stated price tag was kept at $200 million. Aesthetically, the stadium is a mix of interesting associations associated with Monterrey. The extensive use of aluminium sheeting on the façade is meant to refer to the city's metallurgical traditions. The sheet metal and shape are also meant to be associated with the beer vats for which Monterrey is known.",
+          "This website is not affiliated with or endorsed by the tournament organizers or FIFA. Tickets are sold through our ticket marketplace which feeds from integrations with ticket aggregators",
+          "You can learn more about Estadio BBVA from the presentation of this stadium on our site"
+        ]
+      }
+    ]
+  },
+  "perfil": {
+    "url": "https://stadiumdb.com/stadiums/mex/estadio_bbva_bancomer",
+    "nombre": "Estadio BBVA (Estadio de Futbol de Monterrey)",
+    "resumen_tabla": {
+      "capacity": "53 500",
+      "country": "Mexico",
+      "city": "Guadalupe",
+      "clubs": "CF Monterrey (Rayados)",
+      "other_names": "Estadio BBVA Bancomer (2015-2019)",
+      "inauguration": "01/08/2015",
+      "opening_game": "02/08/2015 (CF Monterrey - SL Benfica)",
+      "construction": "10/2011 - 31/07/2015",
+      "cost": "$ 200 million",
+      "design": "Populous, VFO Arquitectos",
+      "design_time": "2008-2011",
+      "contractor": "Grupo Garza Ponce"
+    },
+    "secciones": []
+  },
+  "imagenes": [
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer110.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer110.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 184 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer110m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer110m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer109.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer109.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 182 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer109m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer109m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer114.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer114.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 179 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer114m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer114m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer105.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer105.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 115 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer105m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer105m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer106.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer106.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 102 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer106m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer106m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer92.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer92.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 256 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer92m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer92m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer91.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer91.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 234 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer91m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer91m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer90.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer90.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 168 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer90m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer90m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer76.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer76.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 160 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer76m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer76m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer101.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer101.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 116 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer101m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer101m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer75.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer75.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 134 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer75m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer75m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer89.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer89.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 155 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer89m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer89m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer77.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer77.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 170 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer77m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer77m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer83.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer83.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 234 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer83m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer83m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer82.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer82.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 269 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer82m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer82m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer81.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer81.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 247 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer81m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer81m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer78.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer78.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 238 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer78m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer78m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer79.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer79.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 208 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer79m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer79m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer80.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer80.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 219 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer80m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer80m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer111.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer111.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 213 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer111m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer111m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer98.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer98.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 197 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer98m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer98m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer147.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer147.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 181 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer147m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer147m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer148.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer148.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 184 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer148m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer148m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer149.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer149.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 181 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer149m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer149m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer151.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer151.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 175 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer151m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer151m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer150.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer150.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 142 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer150m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer150m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer152.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer152.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 140 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer152m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer152m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer139.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer139.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 109 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer139m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer139m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer144.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer144.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 113 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer144m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer144m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer145.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer145.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 134 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer145m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer145m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer136.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer136.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 146 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer136m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer136m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer134.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer134.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 174 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer134m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer134m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer142.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer142.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 133 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer142m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer142m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer132.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer132.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 118 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer132m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer132m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer137.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer137.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 105 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer137m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer137m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer138.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer138.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 131 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer138m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer138m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer102.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer102.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 122 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer102m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer102m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer103.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer103.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 106 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer103m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer103m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer104.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer104.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 98 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer104m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer104m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer84.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer84.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 136 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer84m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer84m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer85.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer85.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 100 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer85m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer85m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer99.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer99.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 105 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer99m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer99m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer93.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer93.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 174 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer93m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer93m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer94.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer94.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 185 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer94m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer94m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer95.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer95.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 215 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer95m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer95m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer96.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer96.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 209 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer96m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer96m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer97.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer97.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 228 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer97m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer97m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer87.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer87.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 250 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer87m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer87m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer115.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer115.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 166 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer115m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer115m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer107.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer107.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 159 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer107m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer107m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer108.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer108.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 155 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer108m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer108m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer125.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer125.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 139 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer125m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer125m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer127.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer127.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 111 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer127m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer127m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer113.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer113.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 115 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer113m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer113m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer117.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer117.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 155 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer117m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer117m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer116.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer116.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 168 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer116m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer116m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer118.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer118.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 163 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer118m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer118m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer119.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer119.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 147 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer119m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer119m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer120.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer120.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 121 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer120m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer120m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer121.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer121.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 121 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer121m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer121m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer122.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer122.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 107 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer122m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer122m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer124.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer124.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 134 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer124m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer124m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer123.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer123.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 127 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer123m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer123m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer128.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer128.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 210 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer128m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer128m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer129.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer129.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 196 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer129m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer129m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer130.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer130.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 135 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer130m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer130m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer131.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer131.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 105 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer131m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer131m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer07.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer07.jpg",
+      "fecha": "01.08.2015",
+      "atribucion": "© Presidencia de la Republica",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 478x1024px, 68 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer07m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer07m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer21.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer21.jpg",
+      "fecha": "02.08.2015",
+      "atribucion": "© t-100 .",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1500px, 189 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer21m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer21m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer08.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer08.jpg",
+      "fecha": "01.08.2015",
+      "atribucion": "© Presidencia de la Republica",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 672x1024px, 126 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer08m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer08m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer09.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer09.jpg",
+      "fecha": "01.08.2015",
+      "atribucion": "© Presidencia de la Republica",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 632x1024px, 119 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer09m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer09m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer10.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer10.jpg",
+      "fecha": "17.09.2015",
+      "atribucion": "© Rick González (cc: by)",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 844x2048px, 535 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer10m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer10m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer73.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer73.jpg",
+      "fecha": "13.05.2017",
+      "atribucion": "© Eduardo Saldaña ( CC BY 2.0 )",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 771x2000px, 234 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer73m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer73m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer19.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer19.jpg",
+      "fecha": "26.09.2015",
+      "atribucion": "© Clemente Saenz Rosas",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 900x1600px, 373 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer19m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer19m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer18.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer18.jpg",
+      "fecha": "26.09.2015",
+      "atribucion": "© Clemente Saenz Rosas",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 512x2048px, 252 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer18m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer18m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer110.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer110.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 184 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer110m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer110m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer109.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer109.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 182 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer109m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer109m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer114.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer114.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 179 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer114m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer114m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer105.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer105.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 115 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer105m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer105m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer106.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer106.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 102 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer106m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer106m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer92.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer92.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 256 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer92m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer92m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer91.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer91.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 234 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer91m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer91m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer90.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer90.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 168 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer90m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer90m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer76.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer76.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 160 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer76m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer76m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer101.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer101.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 116 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer101m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer101m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer75.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer75.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 134 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer75m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer75m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer89.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer89.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 155 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer89m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer89m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer77.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer77.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 170 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer77m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer77m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer83.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer83.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 234 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer83m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer83m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer82.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer82.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 269 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer82m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer82m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer81.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer81.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 247 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer81m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer81m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer78.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer78.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 238 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer78m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer78m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer79.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer79.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 208 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer79m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer79m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer80.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer80.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 219 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer80m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer80m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer111.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer111.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 213 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer111m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer111m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer98.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer98.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 197 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer98m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer98m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer147.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer147.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 181 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer147m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer147m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer148.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer148.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 184 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer148m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer148m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer149.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer149.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 181 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer149m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer149m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer151.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer151.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 175 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer151m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer151m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer150.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer150.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 142 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer150m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer150m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer152.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer152.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 140 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer152m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer152m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer139.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer139.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 109 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer139m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer139m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer144.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer144.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 113 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer144m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer144m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer145.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer145.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 134 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer145m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer145m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer136.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer136.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 146 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer136m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer136m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer134.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer134.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 174 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer134m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer134m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer142.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer142.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 133 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer142m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer142m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer132.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer132.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 118 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer132m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer132m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer137.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer137.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 105 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer137m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer137m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer138.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer138.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 131 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer138m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer138m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer102.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer102.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 122 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer102m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer102m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer103.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer103.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 106 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer103m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer103m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer104.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer104.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 98 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer104m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer104m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer84.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer84.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 136 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer84m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer84m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer85.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer85.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 100 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer85m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer85m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer99.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer99.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 105 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer99m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer99m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer93.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer93.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 174 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer93m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer93m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer94.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer94.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 185 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer94m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer94m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer95.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer95.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 215 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer95m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer95m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer96.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer96.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 209 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer96m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer96m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer97.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer97.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 228 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer97m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer97m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer87.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer87.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 250 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer87m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer87m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer115.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer115.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 166 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer115m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer115m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer107.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer107.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 159 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer107m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer107m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer108.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer108.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 155 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer108m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer108m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer125.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer125.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 139 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer125m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer125m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer127.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer127.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 111 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer127m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer127m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer113.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer113.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 115 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer113m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer113m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer117.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer117.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 155 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer117m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer117m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer116.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer116.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 168 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer116m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer116m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer118.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer118.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 163 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer118m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer118m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer119.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer119.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 147 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer119m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer119m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer120.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer120.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 121 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer120m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer120m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer121.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer121.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 121 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer121m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer121m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer122.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer122.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 107 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer122m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer122m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer124.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer124.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 134 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer124m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer124m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer123.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer123.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 127 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer123m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer123m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer128.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer128.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 210 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer128m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer128m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer129.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer129.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 196 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer129m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer129m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer130.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer130.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 135 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer130m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer130m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer131.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer131.jpg",
+      "fecha": "30.11.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1778px, 105 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer131m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer131m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer07.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer07.jpg",
+      "fecha": "01.08.2015",
+      "atribucion": "© Presidencia de la Republica",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 478x1024px, 68 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer07m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer07m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer21.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer21.jpg",
+      "fecha": "02.08.2015",
+      "atribucion": "© t-100 .",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 1000x1500px, 189 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer21m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer21m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer08.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer08.jpg",
+      "fecha": "01.08.2015",
+      "atribucion": "© Presidencia de la Republica",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 672x1024px, 126 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer08m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer08m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer09.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer09.jpg",
+      "fecha": "01.08.2015",
+      "atribucion": "© Presidencia de la Republica",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 632x1024px, 119 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer09m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer09m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer10.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer10.jpg",
+      "fecha": "17.09.2015",
+      "atribucion": "© Rick González (cc: by)",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 844x2048px, 535 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer10m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer10m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer73.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer73.jpg",
+      "fecha": "13.05.2017",
+      "atribucion": "© Eduardo Saldaña ( CC BY 2.0 )",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 771x2000px, 234 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer73m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer73m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer19.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer19.jpg",
+      "fecha": "26.09.2015",
+      "atribucion": "© Clemente Saenz Rosas",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 900x1600px, 373 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer19m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer19m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer18.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer18.jpg",
+      "fecha": "26.09.2015",
+      "atribucion": "© Clemente Saenz Rosas",
+      "alt": "Estadio BBVA (Estadio de Futbol de Monterrey): 512x2048px, 252 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_bbva_bancomer/estadio_bbva_bancomer18m.jpg",
+      "archivo": "imagenes/estadio_bbva_bancomer18m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    }
+  ],
+  "total_imagenes": 300,
+  "noticias_relacionadas": [],
+  "notas_legales": "Textos e imágenes © sus autores / StadiumDB. Revisar licencias antes de publicar. Solo archivo de trabajo interno."
+}

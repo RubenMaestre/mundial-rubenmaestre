@@ -1,0 +1,1123 @@
+{
+  "version": 1,
+  "scraped_at": "2026-05-28T13:40:14.936303+00:00",
+  "fuente": {
+    "sitio": "stadiumdb.com",
+    "indice": "https://stadiumdb.com/tournaments/world_cup/2026",
+    "torneo": "https://stadiumdb.com/tournaments/world_cup/2026/estadio_omnilife",
+    "perfil": ""
+  },
+  "slug": "estadio_omnilife",
+  "pais_imagenes_stadiumdb": "mex",
+  "indice": {
+    "nombre_torneo": "Estadio Guadalajara",
+    "slug_torneo": "estadio_omnilife",
+    "url_torneo": "https://stadiumdb.com/tournaments/world_cup/2026/estadio_omnilife",
+    "ciudad": "Zapopan",
+    "pais_tabla": "",
+    "codigo_pais_iso": "mx",
+    "capacidad_torneo": 48000
+  },
+  "torneo": {
+    "url": "https://stadiumdb.com/tournaments/world_cup/2026/estadio_omnilife",
+    "nombre_fifa": "Estadio Guadalajara",
+    "nombre_real_hint": "",
+    "url_perfil": "",
+    "resumen_tabla": {
+      "tournament_capacity": "48 000",
+      "country": "Mexico",
+      "city": "Zapopan",
+      "clubs": "Club Deportivo Guadalajara"
+    },
+    "partidos_en_estadio": [
+      {
+        "fixture": "South Korea – Czech Republic",
+        "asistencia": "",
+        "fecha_local": "11 June 8:00 PM UTC−6",
+        "fase": "Group A",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-south-korea-vs-to-be-defined"
+      },
+      {
+        "fixture": "Mexico – South Korea",
+        "asistencia": "",
+        "fecha_local": "18 June 7:00 PM UTC−6",
+        "fase": "Group A",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-mexico-vs-south-korea"
+      },
+      {
+        "fixture": "Colombia – DR Congo",
+        "asistencia": "",
+        "fecha_local": "23 June 8:00 PM UTC−6",
+        "fase": "Group K",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-colombia-vs-to-be-defined"
+      },
+      {
+        "fixture": "Uruguay – Spain",
+        "asistencia": "",
+        "fecha_local": "26 June 6:00 PM UTC−6",
+        "fase": "Group H",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-spain-vs-uruguay"
+      }
+    ],
+    "introduccion": [],
+    "secciones": [
+      {
+        "titulo": "What matches will take place at Estadio Guadalajara during the 2026 World Cup?",
+        "parrafos": [],
+        "bloque_h2": "Estadio Guadalajara – tournament stadium description"
+      },
+      {
+        "titulo": "What will Estadio Akron be called during the 2026 World Cup?",
+        "parrafos": [
+          "During the 2026 World Cup, Estadio Akron will be called Estadio Guadalajara. This name change is in line with FIFA's practices, which require the use of neutral stadium names during international tournaments. The aim of these regulations is to avoid conflicts with the tournament's official sponsors and to ensure that the names of sports venues do not promote specific commercial brands unrelated to the event. The name Estadio Guadalajara refers to the location of the stadium, the Mexican metropolis of Guadalajara."
+        ]
+      },
+      {
+        "titulo": "What changes will need to take place at Estadio Akron before the 2026 World Cup?",
+        "parrafos": [
+          "Before the World Cup begins, all stadiums will have to undergo tests to demonstrate whether they meet the detailed FIFA requirements for such a major event. Changes made to the venues as a result could include upgrades to the pitch surface, seating improvements, accessibility improvements and updates to stadium technology and security systems to ensure the arenas meet FIFA's international standards."
+        ]
+      },
+      {
+        "titulo": "How will Estadio Akron be used for the 2026 World Cup?",
+        "parrafos": [
+          "Estadio Acron in Zapopan, will host four matches during the 2026 FIFA World Cup, with four group stage matches scheduled to be played on June 11, 18, 23 and 26."
+        ]
+      },
+      {
+        "titulo": "What hours will the 2026 World Cup games at Estadio Akron be broadcast?",
+        "parrafos": [
+          "The 2026 World Cup matches at Estadio Akron in Zapopan are likely to be played at 12:00, 15:00, 18:00 and 21:00 local time (Central Time). Converting these times to UK time (BST), the matches will be available for viewing at 18:00, 21:00, 00:00 and 03:00 the following day, respectively. In Australia (AEST), they will be available for viewing at 03:00, 06:00, 09:00 and 12:00 the following day."
+        ]
+      },
+      {
+        "titulo": "Where is Estadio Akron, the stadium for the 2026 World Cup, located?",
+        "parrafos": [
+          "Estadio Akron is located in Zapopan, in the state of Jalisco, Mexico. Zapopan is part of the metropolis of Guadalajara, one of Mexico's most important cities, known for its rich history and dynamic economy. The region is characterised by a diverse landscape, including mountains, valleys and lakes. Guadalajara is the cultural centre of Mexico, offering numerous museums, art galleries and festivals. It is also an important transport hub with Miguel Hidalgo y Costilla International Airport, making it easy to access for both local and foreign fans."
+        ]
+      },
+      {
+        "titulo": "What features Estadio Akron, the 2026 World Cup stadium?",
+        "parrafos": [
+          "Construction began in February 2004, less than two years after millionaire Jorge Vergara took over the Chivas club. However, it was held up for financial reasons and was only completed in 2010. The budget, estimated at $126 million, eventually reached around $149 million, but this is still a relatively small sum considering the capacity of almost 50,000 spectators and the extensive commercial area. A unique feature of the stadium is the artificial hill that covered the back of the stands. Cast-in-place concrete slabs covered some 70,000 m2 of grass.",
+          "This website is not affiliated with or endorsed by the tournament organizers or FIFA. Tickets are sold through our ticket marketplace which feeds from integrations with ticket aggregators",
+          "You can learn more about Estadio Akron from the presentation of this stadium on our site"
+        ]
+      }
+    ]
+  },
+  "perfil": null,
+  "imagenes": [
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife25.jpg",
+      "archivo": "imagenes/estadio_omnilife25.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 217 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife25m.jpg",
+      "archivo": "imagenes/estadio_omnilife25m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife26.jpg",
+      "archivo": "imagenes/estadio_omnilife26.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 213 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife26m.jpg",
+      "archivo": "imagenes/estadio_omnilife26m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife27.jpg",
+      "archivo": "imagenes/estadio_omnilife27.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 193 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife27m.jpg",
+      "archivo": "imagenes/estadio_omnilife27m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife31.jpg",
+      "archivo": "imagenes/estadio_omnilife31.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 120 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife31m.jpg",
+      "archivo": "imagenes/estadio_omnilife31m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife32.jpg",
+      "archivo": "imagenes/estadio_omnilife32.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 135 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife32m.jpg",
+      "archivo": "imagenes/estadio_omnilife32m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife33.jpg",
+      "archivo": "imagenes/estadio_omnilife33.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 147 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife33m.jpg",
+      "archivo": "imagenes/estadio_omnilife33m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife37.jpg",
+      "archivo": "imagenes/estadio_omnilife37.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 156 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife37m.jpg",
+      "archivo": "imagenes/estadio_omnilife37m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife36.jpg",
+      "archivo": "imagenes/estadio_omnilife36.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 152 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife36m.jpg",
+      "archivo": "imagenes/estadio_omnilife36m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife35.jpg",
+      "archivo": "imagenes/estadio_omnilife35.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 156 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife35m.jpg",
+      "archivo": "imagenes/estadio_omnilife35m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife34.jpg",
+      "archivo": "imagenes/estadio_omnilife34.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 147 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife34m.jpg",
+      "archivo": "imagenes/estadio_omnilife34m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife38.jpg",
+      "archivo": "imagenes/estadio_omnilife38.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 143 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife38m.jpg",
+      "archivo": "imagenes/estadio_omnilife38m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife39.jpg",
+      "archivo": "imagenes/estadio_omnilife39.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 134 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife39m.jpg",
+      "archivo": "imagenes/estadio_omnilife39m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife67.jpg",
+      "archivo": "imagenes/estadio_omnilife67.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 200 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife67m.jpg",
+      "archivo": "imagenes/estadio_omnilife67m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife66.jpg",
+      "archivo": "imagenes/estadio_omnilife66.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 210 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife66m.jpg",
+      "archivo": "imagenes/estadio_omnilife66m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife65.jpg",
+      "archivo": "imagenes/estadio_omnilife65.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 207 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife65m.jpg",
+      "archivo": "imagenes/estadio_omnilife65m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife54.jpg",
+      "archivo": "imagenes/estadio_omnilife54.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 186 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife54m.jpg",
+      "archivo": "imagenes/estadio_omnilife54m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife55.jpg",
+      "archivo": "imagenes/estadio_omnilife55.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 158 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife55m.jpg",
+      "archivo": "imagenes/estadio_omnilife55m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife56.jpg",
+      "archivo": "imagenes/estadio_omnilife56.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 186 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife56m.jpg",
+      "archivo": "imagenes/estadio_omnilife56m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife51.jpg",
+      "archivo": "imagenes/estadio_omnilife51.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 167 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife51m.jpg",
+      "archivo": "imagenes/estadio_omnilife51m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife50.jpg",
+      "archivo": "imagenes/estadio_omnilife50.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 161 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife50m.jpg",
+      "archivo": "imagenes/estadio_omnilife50m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife49.jpg",
+      "archivo": "imagenes/estadio_omnilife49.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 141 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife49m.jpg",
+      "archivo": "imagenes/estadio_omnilife49m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife68.jpg",
+      "archivo": "imagenes/estadio_omnilife68.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 158 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife68m.jpg",
+      "archivo": "imagenes/estadio_omnilife68m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife61.jpg",
+      "archivo": "imagenes/estadio_omnilife61.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 170 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife61m.jpg",
+      "archivo": "imagenes/estadio_omnilife61m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife69.jpg",
+      "archivo": "imagenes/estadio_omnilife69.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 176 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife69m.jpg",
+      "archivo": "imagenes/estadio_omnilife69m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife59.jpg",
+      "archivo": "imagenes/estadio_omnilife59.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 166 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife59m.jpg",
+      "archivo": "imagenes/estadio_omnilife59m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife60.jpg",
+      "archivo": "imagenes/estadio_omnilife60.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 192 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife60m.jpg",
+      "archivo": "imagenes/estadio_omnilife60m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife57.jpg",
+      "archivo": "imagenes/estadio_omnilife57.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 207 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife57m.jpg",
+      "archivo": "imagenes/estadio_omnilife57m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife58.jpg",
+      "archivo": "imagenes/estadio_omnilife58.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 152 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife58m.jpg",
+      "archivo": "imagenes/estadio_omnilife58m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife62.jpg",
+      "archivo": "imagenes/estadio_omnilife62.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 152 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife62m.jpg",
+      "archivo": "imagenes/estadio_omnilife62m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife63.jpg",
+      "archivo": "imagenes/estadio_omnilife63.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 160 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife63m.jpg",
+      "archivo": "imagenes/estadio_omnilife63m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife28.jpg",
+      "archivo": "imagenes/estadio_omnilife28.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 121 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife28m.jpg",
+      "archivo": "imagenes/estadio_omnilife28m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife29.jpg",
+      "archivo": "imagenes/estadio_omnilife29.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 124 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife29m.jpg",
+      "archivo": "imagenes/estadio_omnilife29m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife30.jpg",
+      "archivo": "imagenes/estadio_omnilife30.jpg",
+      "fecha": "01.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 184 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife30m.jpg",
+      "archivo": "imagenes/estadio_omnilife30m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife64.jpg",
+      "archivo": "imagenes/estadio_omnilife64.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 184 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife64m.jpg",
+      "archivo": "imagenes/estadio_omnilife64m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife53.jpg",
+      "archivo": "imagenes/estadio_omnilife53.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 179 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife53m.jpg",
+      "archivo": "imagenes/estadio_omnilife53m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife52.jpg",
+      "archivo": "imagenes/estadio_omnilife52.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 182 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife52m.jpg",
+      "archivo": "imagenes/estadio_omnilife52m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife40.jpg",
+      "archivo": "imagenes/estadio_omnilife40.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 144 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife40m.jpg",
+      "archivo": "imagenes/estadio_omnilife40m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife41.jpg",
+      "archivo": "imagenes/estadio_omnilife41.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 129 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife41m.jpg",
+      "archivo": "imagenes/estadio_omnilife41m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife42.jpg",
+      "archivo": "imagenes/estadio_omnilife42.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 150 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife42m.jpg",
+      "archivo": "imagenes/estadio_omnilife42m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife43.jpg",
+      "archivo": "imagenes/estadio_omnilife43.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 187 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife43m.jpg",
+      "archivo": "imagenes/estadio_omnilife43m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife44.jpg",
+      "archivo": "imagenes/estadio_omnilife44.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 185 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife44m.jpg",
+      "archivo": "imagenes/estadio_omnilife44m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife45.jpg",
+      "archivo": "imagenes/estadio_omnilife45.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 188 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife45m.jpg",
+      "archivo": "imagenes/estadio_omnilife45m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife46.jpg",
+      "archivo": "imagenes/estadio_omnilife46.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 168 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife46m.jpg",
+      "archivo": "imagenes/estadio_omnilife46m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife47.jpg",
+      "archivo": "imagenes/estadio_omnilife47.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 134 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife47m.jpg",
+      "archivo": "imagenes/estadio_omnilife47m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife48.jpg",
+      "archivo": "imagenes/estadio_omnilife48.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 124 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife48m.jpg",
+      "archivo": "imagenes/estadio_omnilife48m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife70.jpg",
+      "archivo": "imagenes/estadio_omnilife70.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 146 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife70m.jpg",
+      "archivo": "imagenes/estadio_omnilife70m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife71.jpg",
+      "archivo": "imagenes/estadio_omnilife71.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 127 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife71m.jpg",
+      "archivo": "imagenes/estadio_omnilife71m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife72.jpg",
+      "archivo": "imagenes/estadio_omnilife72.jpg",
+      "fecha": "02.12.2023",
+      "atribucion": "© Grzegorz Kaliciak",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1778px, 124 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife72m.jpg",
+      "archivo": "imagenes/estadio_omnilife72m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife10.jpg",
+      "archivo": "imagenes/estadio_omnilife10.jpg",
+      "fecha": "02.09.2014",
+      "atribucion": "© Patricio Saldivar",
+      "alt": "Estadio Akron (El Templo Mayor): 911x1600px, 266 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife10m.jpg",
+      "archivo": "imagenes/estadio_omnilife10m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife11.jpg",
+      "archivo": "imagenes/estadio_omnilife11.jpg",
+      "fecha": "02.09.2014",
+      "atribucion": "© Patricio Saldivar",
+      "alt": "Estadio Akron (El Templo Mayor): 1067x1600px, 322 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife11m.jpg",
+      "archivo": "imagenes/estadio_omnilife11m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife12.jpg",
+      "archivo": "imagenes/estadio_omnilife12.jpg",
+      "fecha": "02.09.2014",
+      "atribucion": "© Patricio Saldivar",
+      "alt": "Estadio Akron (El Templo Mayor): 1067x1600px, 321 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife12m.jpg",
+      "archivo": "imagenes/estadio_omnilife12m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife23.jpg",
+      "archivo": "imagenes/estadio_omnilife23.jpg",
+      "fecha": "02.09.2014",
+      "atribucion": "© Patricio Saldivar",
+      "alt": "Estadio Akron (El Templo Mayor): 1067x1600px, 222 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife23m.jpg",
+      "archivo": "imagenes/estadio_omnilife23m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife15.jpg",
+      "archivo": "imagenes/estadio_omnilife15.jpg",
+      "fecha": "",
+      "atribucion": "07.2010 © rodro85",
+      "alt": "Estadio Akron (El Templo Mayor): 532x800px, 103 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife15m.jpg",
+      "archivo": "imagenes/estadio_omnilife15m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife16.jpg",
+      "archivo": "imagenes/estadio_omnilife16.jpg",
+      "fecha": "",
+      "atribucion": "07.2010 © rodro85",
+      "alt": "Estadio Akron (El Templo Mayor): 530x800px, 84 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife16m.jpg",
+      "archivo": "imagenes/estadio_omnilife16m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife17.jpg",
+      "archivo": "imagenes/estadio_omnilife17.jpg",
+      "fecha": "",
+      "atribucion": "07.2010 © rodro85",
+      "alt": "Estadio Akron (El Templo Mayor): 533x800px, 70 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife17m.jpg",
+      "archivo": "imagenes/estadio_omnilife17m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife18.jpg",
+      "archivo": "imagenes/estadio_omnilife18.jpg",
+      "fecha": "",
+      "atribucion": "07.2010 © rodro85",
+      "alt": "Estadio Akron (El Templo Mayor): 532x800px, 82 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife18m.jpg",
+      "archivo": "imagenes/estadio_omnilife18m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife24.jpg",
+      "archivo": "imagenes/estadio_omnilife24.jpg",
+      "fecha": "18.08.2011",
+      "atribucion": "© Antonio Zurita",
+      "alt": "Estadio Akron (El Templo Mayor): 898x1600px, 219 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife24m.jpg",
+      "archivo": "imagenes/estadio_omnilife24m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife73.jpg",
+      "archivo": "imagenes/estadio_omnilife73.jpg",
+      "fecha": "02.07.2022",
+      "atribucion": "© Alejan98",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1774px, 210 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife73m.jpg",
+      "archivo": "imagenes/estadio_omnilife73m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife74.jpg",
+      "archivo": "imagenes/estadio_omnilife74.jpg",
+      "fecha": "02.07.2022",
+      "atribucion": "© Alejan98",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1773px, 250 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife74m.jpg",
+      "archivo": "imagenes/estadio_omnilife74m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife75.jpg",
+      "archivo": "imagenes/estadio_omnilife75.jpg",
+      "fecha": "02.07.2022",
+      "atribucion": "© Alejan98",
+      "alt": "Estadio Akron (El Templo Mayor): 1000x1622px, 228 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife75m.jpg",
+      "archivo": "imagenes/estadio_omnilife75m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife02.jpg",
+      "archivo": "imagenes/estadio_omnilife02.jpg",
+      "fecha": "",
+      "atribucion": "© Daniel Arechiga",
+      "alt": "Estadio Akron (El Templo Mayor): 486x1024px, 105 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife02m.jpg",
+      "archivo": "imagenes/estadio_omnilife02m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife03.jpg",
+      "archivo": "imagenes/estadio_omnilife03.jpg",
+      "fecha": "",
+      "atribucion": "© Daniel Arechiga",
+      "alt": "Estadio Akron (El Templo Mayor): 325x1024px, 75 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife03m.jpg",
+      "archivo": "imagenes/estadio_omnilife03m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife04.jpg",
+      "archivo": "imagenes/estadio_omnilife04.jpg",
+      "fecha": "",
+      "atribucion": "© Daniel Arechiga",
+      "alt": "Estadio Akron (El Templo Mayor): 322x1024px, 77 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/mex/estadio_omnilife/estadio_omnilife04m.jpg",
+      "archivo": "imagenes/estadio_omnilife04m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    }
+  ],
+  "total_imagenes": 126,
+  "noticias_relacionadas": [],
+  "notas_legales": "Textos e imágenes © sus autores / StadiumDB. Revisar licencias antes de publicar. Solo archivo de trabajo interno."
+}

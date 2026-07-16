@@ -1,0 +1,118 @@
+{
+  "scraped_at": "2026-05-28T13:40:21.609045+00:00",
+  "total": 16,
+  "estadios": [
+    {
+      "slug": "cowboys_stadium",
+      "nombre": "Dallas Stadium",
+      "imagenes": 248,
+      "partidos": 9,
+      "ok": true
+    },
+    {
+      "slug": "estadio_azteca",
+      "nombre": "Mexico City Stadium",
+      "imagenes": 236,
+      "partidos": 5,
+      "ok": true
+    },
+    {
+      "slug": "meadowlands_stadium",
+      "nombre": "New York New Jersey Stadium",
+      "imagenes": 72,
+      "partidos": 8,
+      "ok": true
+    },
+    {
+      "slug": "mercedes_benz_stadium",
+      "nombre": "Atlanta Stadium",
+      "imagenes": 164,
+      "partidos": 8,
+      "ok": true
+    },
+    {
+      "slug": "arrowhead_stadium",
+      "nombre": "Kansas City Stadium",
+      "imagenes": 96,
+      "partidos": 6,
+      "ok": true
+    },
+    {
+      "slug": "reliant_stadium",
+      "nombre": "Houston Stadium",
+      "imagenes": 124,
+      "partidos": 7,
+      "ok": true
+    },
+    {
+      "slug": "levis_stadium",
+      "nombre": "San Francisco Bay Area Stadium",
+      "imagenes": 108,
+      "partidos": 6,
+      "ok": true
+    },
+    {
+      "slug": "sofi_stadium",
+      "nombre": "Los Angeles Stadium",
+      "imagenes": 372,
+      "partidos": 8,
+      "ok": true
+    },
+    {
+      "slug": "seahawks_stadium",
+      "nombre": "Seattle Stadium",
+      "imagenes": 84,
+      "partidos": 6,
+      "ok": true
+    },
+    {
+      "slug": "lincoln_financial_field",
+      "nombre": "Philadelphia Stadium",
+      "imagenes": 72,
+      "partidos": 6,
+      "ok": true
+    },
+    {
+      "slug": "dolphins_stadium",
+      "nombre": "Miami Stadium",
+      "imagenes": 148,
+      "partidos": 7,
+      "ok": true
+    },
+    {
+      "slug": "gillette_stadium",
+      "nombre": "Boston Stadium",
+      "imagenes": 144,
+      "partidos": 7,
+      "ok": true
+    },
+    {
+      "slug": "bc_place",
+      "nombre": "BC Place Vancouver",
+      "imagenes": 168,
+      "partidos": 7,
+      "ok": true
+    },
+    {
+      "slug": "estadio_bbva_bancomer",
+      "nombre": "Estadio Monterrey",
+      "imagenes": 300,
+      "partidos": 4,
+      "ok": true
+    },
+    {
+      "slug": "estadio_omnilife",
+      "nombre": "Estadio Guadalajara",
+      "imagenes": 126,
+      "partidos": 4,
+      "ok": true
+    },
+    {
+      "slug": "bmo_field",
+      "nombre": "Toronto Stadium",
+      "imagenes": 132,
+      "partidos": 6,
+      "ok": true
+    }
+  ]
+}

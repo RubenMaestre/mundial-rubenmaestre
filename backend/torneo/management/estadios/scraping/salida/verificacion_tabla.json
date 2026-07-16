@@ -1,0 +1,308 @@
+{
+  "fuente": "https://stadiumdb.com/tournaments/world_cup/2026",
+  "localizacion_tabla": {
+    "indice_tabla_en_pagina": 0,
+    "cabeceras": [
+      "Tournament name",
+      "City",
+      "Country",
+      "Tournament capacity"
+    ],
+    "num_filas": 16,
+    "num_enlaces_col0": 16,
+    "primeros_3_enlaces": [
+      {
+        "texto_enlace": "Dallas Stadium",
+        "href": "https://stadiumdb.com/tournaments/world_cup/2026/cowboys_stadium"
+      },
+      {
+        "texto_enlace": "Mexico City Stadium",
+        "href": "https://stadiumdb.com/tournaments/world_cup/2026/estadio_azteca"
+      },
+      {
+        "texto_enlace": "New York New Jersey Stadium",
+        "href": "https://stadiumdb.com/tournaments/world_cup/2026/meadowlands_stadium"
+      }
+    ]
+  },
+  "resumen": {
+    "filas": 16,
+    "coinciden_esperado": 16,
+    "enlaces_ok": 16,
+    "perfiles_encontrados": 15
+  },
+  "estadios": [
+    {
+      "nombre_torneo": "Dallas Stadium",
+      "slug_torneo": "cowboys_stadium",
+      "url_torneo": "https://stadiumdb.com/tournaments/world_cup/2026/cowboys_stadium",
+      "ciudad": "Arlington",
+      "codigo_pais_iso": "us",
+      "capacidad_torneo": 94000,
+      "enlace_ok": true,
+      "http_status": 200,
+      "url_perfil": "https://stadiumdb.com/stadiums/usa/cowboys_stadium",
+      "titulo_pagina": "StadiumDB.comstadium database",
+      "meta_torneo": {
+        "country": "United States of America",
+        "city": "Arlington",
+        "tournament capacity": "94 000"
+      }
+    },
+    {
+      "nombre_torneo": "Mexico City Stadium",
+      "slug_torneo": "estadio_azteca",
+      "url_torneo": "https://stadiumdb.com/tournaments/world_cup/2026/estadio_azteca",
+      "ciudad": "Mexico City",
+      "codigo_pais_iso": "mx",
+      "capacidad_torneo": 83000,
+      "enlace_ok": true,
+      "http_status": 200,
+      "url_perfil": "https://stadiumdb.com/stadiums/mex/estadio_azteca",
+      "titulo_pagina": "StadiumDB.comstadium database",
+      "meta_torneo": {
+        "country": "Mexico",
+        "city": "Mexico City",
+        "tournament capacity": "83 000"
+      }
+    },
+    {
+      "nombre_torneo": "New York New Jersey Stadium",
+      "slug_torneo": "meadowlands_stadium",
+      "url_torneo": "https://stadiumdb.com/tournaments/world_cup/2026/meadowlands_stadium",
+      "ciudad": "East Rutherford",
+      "codigo_pais_iso": "us",
+      "capacidad_torneo": 82500,
+      "enlace_ok": true,
+      "http_status": 200,
+      "url_perfil": "https://stadiumdb.com/stadiums/usa/meadowlands_stadium",
+      "titulo_pagina": "StadiumDB.comstadium database",
+      "meta_torneo": {
+        "country": "United States of America",
+        "city": "East Rutherford",
+        "tournament capacity": "82 500"
+      }
+    },
+    {
+      "nombre_torneo": "Atlanta Stadium",
+      "slug_torneo": "mercedes_benz_stadium",
+      "url_torneo": "https://stadiumdb.com/tournaments/world_cup/2026/mercedes_benz_stadium",
+      "ciudad": "Atlanta",
+      "codigo_pais_iso": "us",
+      "capacidad_torneo": 75000,
+      "enlace_ok": true,
+      "http_status": 200,
+      "url_perfil": "https://stadiumdb.com/stadiums/usa/mercedes_benz_stadium",
+      "titulo_pagina": "StadiumDB.comstadium database",
+      "meta_torneo": {
+        "country": "United States of America",
+        "city": "Atlanta",
+        "tournament capacity": "75 000"
+      }
+    },
+    {
+      "nombre_torneo": "Kansas City Stadium",
+      "slug_torneo": "arrowhead_stadium",
+      "url_torneo": "https://stadiumdb.com/tournaments/world_cup/2026/arrowhead_stadium",
+      "ciudad": "Kansas City",
+      "codigo_pais_iso": "us",
+      "capacidad_torneo": 73000,
+      "enlace_ok": true,
+      "http_status": 200,
+      "url_perfil": "https://stadiumdb.com/stadiums/usa/arrowhead_stadium",
+      "titulo_pagina": "StadiumDB.comstadium database",
+      "meta_torneo": {
+        "country": "United States of America",
+        "city": "Kansas City",
+        "tournament capacity": "73 000"
+      }
+    },
+    {
+      "nombre_torneo": "Houston Stadium",
+      "slug_torneo": "reliant_stadium",
+      "url_torneo": "https://stadiumdb.com/tournaments/world_cup/2026/reliant_stadium",
+      "ciudad": "Houston",
+      "codigo_pais_iso": "us",
+      "capacidad_torneo": 72000,
+      "enlace_ok": true,
+      "http_status": 200,
+      "url_perfil": "https://stadiumdb.com/stadiums/usa/reliant_stadium",
+      "titulo_pagina": "StadiumDB.comstadium database",
+      "meta_torneo": {
+        "country": "United States of America",
+        "city": "Houston",
+        "tournament capacity": "72 000"
+      }
+    },
+    {
+      "nombre_torneo": "San Francisco Bay Area Stadium",
+      "slug_torneo": "levis_stadium",
+      "url_torneo": "https://stadiumdb.com/tournaments/world_cup/2026/levis_stadium",
+      "ciudad": "Santa Clara",
+      "codigo_pais_iso": "us",
+      "capacidad_torneo": 71000,
+      "enlace_ok": true,
+      "http_status": 200,
+      "url_perfil": "https://stadiumdb.com/stadiums/usa/levis_stadium",
+      "titulo_pagina": "StadiumDB.comstadium database",
+      "meta_torneo": {
+        "country": "United States of America",
+        "city": "Santa Clara",
+        "tournament capacity": "71 000"
+      }
+    },
+    {
+      "nombre_torneo": "Los Angeles Stadium",
+      "slug_torneo": "sofi_stadium",
+      "url_torneo": "https://stadiumdb.com/tournaments/world_cup/2026/sofi_stadium",
+      "ciudad": "Inglewood",
+      "codigo_pais_iso": "us",
+      "capacidad_torneo": 70000,
+      "enlace_ok": true,
+      "http_status": 200,
+      "url_perfil": "https://stadiumdb.com/stadiums/usa/sofi_stadium",
+      "titulo_pagina": "StadiumDB.comstadium database",
+      "meta_torneo": {
+        "country": "United States of America",
+        "city": "Inglewood",
+        "tournament capacity": "70 000"
+      }
+    },
+    {
+      "nombre_torneo": "Seattle Stadium",
+      "slug_torneo": "seahawks_stadium",
+      "url_torneo": "https://stadiumdb.com/tournaments/world_cup/2026/seahawks_stadium",
+      "ciudad": "Seattle",
+      "codigo_pais_iso": "us",
+      "capacidad_torneo": 69000,
+      "enlace_ok": true,
+      "http_status": 200,
+      "url_perfil": "https://stadiumdb.com/stadiums/usa/seahawks_stadium",
+      "titulo_pagina": "StadiumDB.comstadium database",
+      "meta_torneo": {
+        "country": "United States of America",
+        "city": "Seattle",
+        "tournament capacity": "69 000"
+      }
+    },
+    {
+      "nombre_torneo": "Philadelphia Stadium",
+      "slug_torneo": "lincoln_financial_field",
+      "url_torneo": "https://stadiumdb.com/tournaments/world_cup/2026/lincoln_financial_field",
+      "ciudad": "Philadelphia",
+      "codigo_pais_iso": "us",
+      "capacidad_torneo": 69000,
+      "enlace_ok": true,
+      "http_status": 200,
+      "url_perfil": "https://stadiumdb.com/stadiums/usa/lincoln_financial_field",
+      "titulo_pagina": "StadiumDB.comstadium database",
+      "meta_torneo": {
+        "country": "United States of America",
+        "city": "Philadelphia",
+        "tournament capacity": "69 000"
+      }
+    },
+    {
+      "nombre_torneo": "Miami Stadium",
+      "slug_torneo": "dolphins_stadium",
+      "url_torneo": "https://stadiumdb.com/tournaments/world_cup/2026/dolphins_stadium",
+      "ciudad": "Miami",
+      "codigo_pais_iso": "us",
+      "capacidad_torneo": 65000,
+      "enlace_ok": true,
+      "http_status": 200,
+      "url_perfil": "https://stadiumdb.com/stadiums/usa/dolphins_stadium",
+      "titulo_pagina": "StadiumDB.comstadium database",
+      "meta_torneo": {
+        "country": "United States of America",
+        "city": "Miami",
+        "tournament capacity": "65 000"
+      }
+    },
+    {
+      "nombre_torneo": "Boston Stadium",
+      "slug_torneo": "gillette_stadium",
+      "url_torneo": "https://stadiumdb.com/tournaments/world_cup/2026/gillette_stadium",
+      "ciudad": "Foxborough",
+      "codigo_pais_iso": "us",
+      "capacidad_torneo": 65000,
+      "enlace_ok": true,
+      "http_status": 200,
+      "url_perfil": "https://stadiumdb.com/stadiums/usa/gillette_stadium",
+      "titulo_pagina": "StadiumDB.comstadium database",
+      "meta_torneo": {
+        "country": "United States of America",
+        "city": "Foxborough",
+        "tournament capacity": "65 000"
+      }
+    },
+    {
+      "nombre_torneo": "BC Place Vancouver",
+      "slug_torneo": "bc_place",
+      "url_torneo": "https://stadiumdb.com/tournaments/world_cup/2026/bc_place",
+      "ciudad": "Vancouver",
+      "codigo_pais_iso": "ca",
+      "capacidad_torneo": 54000,
+      "enlace_ok": true,
+      "http_status": 200,
+      "url_perfil": "https://stadiumdb.com/stadiums/can/bc_place",
+      "titulo_pagina": "StadiumDB.comstadium database",
+      "meta_torneo": {
+        "country": "Canada",
+        "city": "Vancouver",
+        "tournament capacity": "54 000"
+      }
+    },
+    {
+      "nombre_torneo": "Estadio Monterrey",
+      "slug_torneo": "estadio_bbva_bancomer",
+      "url_torneo": "https://stadiumdb.com/tournaments/world_cup/2026/estadio_bbva_bancomer",
+      "ciudad": "Guadalupe",
+      "codigo_pais_iso": "mx",
+      "capacidad_torneo": 53500,
+      "enlace_ok": true,
+      "http_status": 200,
+      "url_perfil": "https://stadiumdb.com/stadiums/mex/estadio_bbva_bancomer",
+      "titulo_pagina": "StadiumDB.comstadium database",
+      "meta_torneo": {
+        "country": "Mexico",
+        "city": "Guadalupe",
+        "tournament capacity": "53 500"
+      }
+    },
+    {
+      "nombre_torneo": "Estadio Guadalajara",
+      "slug_torneo": "estadio_omnilife",
+      "url_torneo": "https://stadiumdb.com/tournaments/world_cup/2026/estadio_omnilife",
+      "ciudad": "Zapopan",
+      "codigo_pais_iso": "mx",
+      "capacidad_torneo": 48000,
+      "enlace_ok": true,
+      "http_status": 200,
+      "url_perfil": null,
+      "titulo_pagina": "StadiumDB.comstadium database",
+      "meta_torneo": {
+        "country": "Mexico",
+        "city": "Zapopan",
+        "tournament capacity": "48 000"
+      }
+    },
+    {
+      "nombre_torneo": "Toronto Stadium",
+      "slug_torneo": "bmo_field",
+      "url_torneo": "https://stadiumdb.com/tournaments/world_cup/2026/bmo_field",
+      "ciudad": "Toronto",
+      "codigo_pais_iso": "ca",
+      "capacidad_torneo": 45000,
+      "enlace_ok": true,
+      "http_status": 200,
+      "url_perfil": "https://stadiumdb.com/stadiums/can/bmo_field",
+      "titulo_pagina": "StadiumDB.comstadium database",
+      "meta_torneo": {
+        "country": "Canada",
+        "city": "Toronto",
+        "tournament capacity": "45 000"
+      }
+    }
+  ]
+}

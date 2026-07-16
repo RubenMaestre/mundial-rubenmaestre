@@ -1,0 +1,917 @@
+{
+  "version": 1,
+  "scraped_at": "2026-05-28T13:39:16.197406+00:00",
+  "fuente": {
+    "sitio": "stadiumdb.com",
+    "indice": "https://stadiumdb.com/tournaments/world_cup/2026",
+    "torneo": "https://stadiumdb.com/tournaments/world_cup/2026/arrowhead_stadium",
+    "perfil": "https://stadiumdb.com/stadiums/usa/arrowhead_stadium"
+  },
+  "slug": "arrowhead_stadium",
+  "pais_imagenes_stadiumdb": "usa",
+  "indice": {
+    "nombre_torneo": "Kansas City Stadium",
+    "slug_torneo": "arrowhead_stadium",
+    "url_torneo": "https://stadiumdb.com/tournaments/world_cup/2026/arrowhead_stadium",
+    "ciudad": "Kansas City",
+    "pais_tabla": "",
+    "codigo_pais_iso": "us",
+    "capacidad_torneo": 73000
+  },
+  "torneo": {
+    "url": "https://stadiumdb.com/tournaments/world_cup/2026/arrowhead_stadium",
+    "nombre_fifa": "Kansas City Stadium",
+    "nombre_real_hint": "",
+    "url_perfil": "https://stadiumdb.com/stadiums/usa/arrowhead_stadium",
+    "resumen_tabla": {
+      "tournament_capacity": "73 000",
+      "country": "United States of America",
+      "city": "Kansas City",
+      "clubs": "Kansas City Chiefs"
+    },
+    "partidos_en_estadio": [
+      {
+        "fixture": "Argentina – Algeria",
+        "asistencia": "",
+        "fecha_local": "16 June 8:00 PM UTC−5",
+        "fase": "Group J",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-argentina-vs-algeria"
+      },
+      {
+        "fixture": "Ecuador – Curaçao",
+        "asistencia": "",
+        "fecha_local": "20 June 7:00 PM UTC−5",
+        "fase": "Group E",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-ecuador-vs-curacao"
+      },
+      {
+        "fixture": "Tunisia – Netherlands",
+        "asistencia": "",
+        "fecha_local": "25 June 6:00 PM UTC−5",
+        "fase": "Group F",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-tunisia-vs-netherlands"
+      },
+      {
+        "fixture": "Algeria – Austria",
+        "asistencia": "",
+        "fecha_local": "27 June 9:00 PM UTC−5",
+        "fase": "Group J",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-austria-vs-algeria"
+      },
+      {
+        "fixture": "1K – 3D/E/I/J/L",
+        "asistencia": "",
+        "fecha_local": "3 July 8:30 PM UTC−5",
+        "fase": "Round of 32",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-round-of-32-kansas-city-03-07"
+      },
+      {
+        "fixture": "–",
+        "asistencia": "",
+        "fecha_local": "11 July 8:00 PM UTC−5",
+        "fase": "Quarterfinal",
+        "url_entradas": "https://tickets.stadiumdb.com/world-cup-2026-quarterfinal-kansas-city"
+      }
+    ],
+    "introduccion": [],
+    "secciones": [
+      {
+        "titulo": "What matches will take place at Kansas City Stadium during the 2026 World Cup?",
+        "parrafos": [],
+        "bloque_h2": "Kansas City Stadium – tournament stadium description"
+      },
+      {
+        "titulo": "What will Arrowhead Stadium be called during the 2026 World Cup?",
+        "parrafos": [
+          "Arrowhead Stadium will be called Kansas City Stadium during the 2026 World Cup. This name change is in line with FIFA's practices, which require the use of neutral stadium names during international tournaments. The purpose of these regulations is to avoid conflicts with official tournament sponsors and to ensure that sports venue names do not promote specific commercial brands unrelated to the event. The name Kansas City Stadium refers to the location of the stadium, a city in the central US city of Kansas City, Missouri."
+        ]
+      },
+      {
+        "titulo": "What changes will need to take place at Arrowhead Stadium before the 2026 World Cup?",
+        "parrafos": [
+          "Prior to the 2026 FIFA World Cup, Arrowhead Stadium in Kansas City will undergo significant upgrades. The Kansas City Chiefs are planning an $800 million renovation of the third oldest stadium in the NFL. The scope of the renovation project would touch every aspect of the 52-year-old stadium. The two biggest changes to the stadium itself would be above and below it. For the first time since the stadium was built in 1972, the Chiefs plan to build a 360-degree upper grandstand, which would allow fans to move around the stadium more easily. It would also create more food and drink outlets, toilets and shopping areas, which would reduce congestion in other parts of the stadium. A new car park will be built to give players, VIPs and other special guests a better access point to the arena.",
+          "Prior to the start of the World Cup, all stadiums will have to undergo tests to demonstrate whether they meet the detailed FIFA requirements for such a major event. Changes made to the venues as a result could include upgrades to the pitch surface, seating enhancements, improved accessibility and updates to stadium technology and security systems to ensure the arenas meet FIFA's international standards."
+        ]
+      },
+      {
+        "titulo": "How will Arrowhead Stadium be used for the 2026 World Cup?",
+        "parrafos": [
+          "Arrowhead Stadium in Kansas City, Missouri, will host six matches during the 2026 FIFA World Cup, with four group stage matches scheduled for June 16, 20, 25 and 27, one round of 32 match scheduled for July 3 and a quarter-finals match scheduled for July 11."
+        ]
+      },
+      {
+        "titulo": "What hours will the 2026 World Cup games at Arrowhead Stadium be broadcast?",
+        "parrafos": [
+          "The 2026 World Cup matches at Arrowhead Stadium in Kansas City are likely to be played at 12:00, 15:00, 18:00 and 21:00 local time (Central Time). Converting these times to UK time (BST), the matches will be available for viewing at 18:00 and 21:00 and 00:00 and 03:00 the following day, respectively. In Australia (AEST), they will be available for viewing at 03:00, 06:00, 09:00 and 12:00 the following day. So fans in the UK will be able to watch the matches in the evening, and at night the following day. Fans in Australia will watch the matches in the night, in the morning and afternoon the following day."
+        ]
+      },
+      {
+        "titulo": "Where is Arrowhead Stadium, the stadium for the 2026 World Cup, located?",
+        "parrafos": [
+          "Arrowhead Stadium is located in the city of Kansas City, which lies on the border of two states, Missouri and Kansas, in the United States. Kansas City is one of the larger cities in the Midwest region, located on the Missouri River. The Kansas City region is known for its dynamic cultural scene, particularly in jazz music, and as a centre for culinary BBQ delicacies. The city is also an industrial and commercial centre, with a well-developed educational and entertainment infrastructure."
+        ]
+      },
+      {
+        "titulo": "What are the characteristics of Arrowhead Stadium, the 2026 World Cup stadium?",
+        "parrafos": [
+          "Started in 1968, construction culminated in the opening of the facilities just before the start of the season in 1972. Arrowhead Stadium has the distinctive shape of an elliptical bowl with semi-circular cut-outs on the north-west and south-east sides to accommodate oval screens. No other venue in the world has been formed in this way. Maintained in club red, three-storey stands surround the playing field on all sides. All of the stadium's lighting is located above the top floors of the two longer stands, due to the lack of a roof. Kansas City Chiefs Stadium is also known as one of the loudest venues in sports.",
+          "This website is not affiliated with or endorsed by the tournament organizers or FIFA. Tickets are sold through our ticket marketplace which feeds from integrations with ticket aggregators",
+          "You can learn more about Arrowhead Stadium from the presentation of this stadium on our site"
+        ]
+      }
+    ]
+  },
+  "perfil": {
+    "url": "https://stadiumdb.com/stadiums/usa/arrowhead_stadium",
+    "nombre": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex)",
+    "resumen_tabla": {
+      "capacity": "73 426",
+      "country": "United States of America",
+      "city": "Kansas City",
+      "clubs": "Kansas City Chiefs",
+      "inauguration": "12/08/1972 (Kansas City Chiefs – St. Louis Cardinals, NFL)",
+      "construction": "11/07/1968 – 07/1972",
+      "renovations": "2007–2010, 2019",
+      "record_attendance_football": "37,319 (USA – Costa Rica, 25/04/2001)",
+      "cost": "$ 43 million, $ 375 million (2010)",
+      "design": "Kivett and Myers",
+      "structural_engineer": "Bob D. Campbell & Co. Structural Engineers",
+      "contractor": "Sharp-Kidde-Webb Joint Venture",
+      "address": "1 Arrowhead Drive, Kansas City, MO"
+    },
+    "secciones": []
+  },
+  "imagenes": [
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium09.jpg",
+      "archivo": "imagenes/arrowhead_stadium09.jpg",
+      "fecha": "21.08.2011",
+      "atribucion": "© mtfrazier",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 1200x1600px, 542 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium09m.jpg",
+      "archivo": "imagenes/arrowhead_stadium09m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium10.jpg",
+      "archivo": "imagenes/arrowhead_stadium10.jpg",
+      "fecha": "21.08.2011",
+      "atribucion": "© mtfrazier",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 1200x1600px, 528 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium10m.jpg",
+      "archivo": "imagenes/arrowhead_stadium10m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium11.jpg",
+      "archivo": "imagenes/arrowhead_stadium11.jpg",
+      "fecha": "29.10.2010",
+      "atribucion": "© Kurt Ockelmann",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 1200x1600px, 345 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium11m.jpg",
+      "archivo": "imagenes/arrowhead_stadium11m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium12.jpg",
+      "archivo": "imagenes/arrowhead_stadium12.jpg",
+      "fecha": "14.12.2014",
+      "atribucion": "© elisfkc (cc: by-sa)",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 901x1600px, 295 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium12m.jpg",
+      "archivo": "imagenes/arrowhead_stadium12m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium13.jpg",
+      "archivo": "imagenes/arrowhead_stadium13.jpg",
+      "fecha": "29.10.2010",
+      "atribucion": "© Kurt Ockelmann",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 1200x1600px, 362 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium13m.jpg",
+      "archivo": "imagenes/arrowhead_stadium13m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium14.jpg",
+      "archivo": "imagenes/arrowhead_stadium14.jpg",
+      "fecha": "06.10.2014",
+      "atribucion": "© Mike Day",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 1062x1600px, 431 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium14m.jpg",
+      "archivo": "imagenes/arrowhead_stadium14m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium15.jpg",
+      "archivo": "imagenes/arrowhead_stadium15.jpg",
+      "fecha": "03.05.2015",
+      "atribucion": "© Brian Whitmarsh (cc: by)",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 901x1600px, 364 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium15m.jpg",
+      "archivo": "imagenes/arrowhead_stadium15m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium16.jpg",
+      "archivo": "imagenes/arrowhead_stadium16.jpg",
+      "fecha": "11.04.2015",
+      "atribucion": "© Alex G.",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 684x1024px, 123 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium16m.jpg",
+      "archivo": "imagenes/arrowhead_stadium16m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium17.jpg",
+      "archivo": "imagenes/arrowhead_stadium17.jpg",
+      "fecha": "11.04.2015",
+      "atribucion": "© Alex G.",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 684x1024px, 95 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium17m.jpg",
+      "archivo": "imagenes/arrowhead_stadium17m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium18.jpg",
+      "archivo": "imagenes/arrowhead_stadium18.jpg",
+      "fecha": "13.10.2013",
+      "atribucion": "© Kurt Ockelmann",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 900x1600px, 427 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium18m.jpg",
+      "archivo": "imagenes/arrowhead_stadium18m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium19.jpg",
+      "archivo": "imagenes/arrowhead_stadium19.jpg",
+      "fecha": "13.10.2013",
+      "atribucion": "© Kurt Ockelmann",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 1200x1600px, 520 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium19m.jpg",
+      "archivo": "imagenes/arrowhead_stadium19m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium20.jpg",
+      "archivo": "imagenes/arrowhead_stadium20.jpg",
+      "fecha": "28.08.2015",
+      "atribucion": "© Mike Day",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 1063x1600px, 797 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium20m.jpg",
+      "archivo": "imagenes/arrowhead_stadium20m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium21.jpg",
+      "archivo": "imagenes/arrowhead_stadium21.jpg",
+      "fecha": "14.09.2013",
+      "atribucion": "© Mike Day",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 1066x1600px, 635 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium21m.jpg",
+      "archivo": "imagenes/arrowhead_stadium21m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium22.jpg",
+      "archivo": "imagenes/arrowhead_stadium22.jpg",
+      "fecha": "10.08.2012",
+      "atribucion": "© Mike Day",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 1066x1600px, 449 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium22m.jpg",
+      "archivo": "imagenes/arrowhead_stadium22m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium23.jpg",
+      "archivo": "imagenes/arrowhead_stadium23.jpg",
+      "fecha": "12.05.2017",
+      "atribucion": "© jrotn",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 1200x1600px, 701 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium23m.jpg",
+      "archivo": "imagenes/arrowhead_stadium23m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium24.jpg",
+      "archivo": "imagenes/arrowhead_stadium24.jpg",
+      "fecha": "12.05.2017",
+      "atribucion": "© jrotn",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 1200x1600px, 574 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium24m.jpg",
+      "archivo": "imagenes/arrowhead_stadium24m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium25.jpg",
+      "archivo": "imagenes/arrowhead_stadium25.jpg",
+      "fecha": "13.10.2013",
+      "atribucion": "© Kurt Ockelmann",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 1200x1600px, 722 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium25m.jpg",
+      "archivo": "imagenes/arrowhead_stadium25m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium26.jpg",
+      "archivo": "imagenes/arrowhead_stadium26.jpg",
+      "fecha": "09.12.2013",
+      "atribucion": "© Matt Meier",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 1155x1600px, 586 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium26m.jpg",
+      "archivo": "imagenes/arrowhead_stadium26m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium27.jpg",
+      "archivo": "imagenes/arrowhead_stadium27.jpg",
+      "fecha": "09.12.2013",
+      "atribucion": "© Matt Meier",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 1066x1600px, 539 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium27m.jpg",
+      "archivo": "imagenes/arrowhead_stadium27m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium28.jpg",
+      "archivo": "imagenes/arrowhead_stadium28.jpg",
+      "fecha": "09.12.2013",
+      "atribucion": "© Matt Meier",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 1066x1600px, 642 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium28m.jpg",
+      "archivo": "imagenes/arrowhead_stadium28m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium29.jpg",
+      "archivo": "imagenes/arrowhead_stadium29.jpg",
+      "fecha": "11.09.2016",
+      "atribucion": "© Mike Day",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 933x1600px, 574 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium29m.jpg",
+      "archivo": "imagenes/arrowhead_stadium29m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium30.jpg",
+      "archivo": "imagenes/arrowhead_stadium30.jpg",
+      "fecha": "11.09.2016",
+      "atribucion": "© Mike Day",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 866x1599px, 398 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium30m.jpg",
+      "archivo": "imagenes/arrowhead_stadium30m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium31.jpg",
+      "archivo": "imagenes/arrowhead_stadium31.jpg",
+      "fecha": "23.08.2014",
+      "atribucion": "© Garrett Hoffmann",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 882x2048px, 574 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium31m.jpg",
+      "archivo": "imagenes/arrowhead_stadium31m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium32.jpg",
+      "archivo": "imagenes/arrowhead_stadium32.jpg",
+      "fecha": "27.10.2013",
+      "atribucion": "© Brandon Cale",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 680x1600px, 453 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium32m.jpg",
+      "archivo": "imagenes/arrowhead_stadium32m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium09.jpg",
+      "archivo": "imagenes/arrowhead_stadium09.jpg",
+      "fecha": "21.08.2011",
+      "atribucion": "© mtfrazier",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 1200x1600px, 542 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium09m.jpg",
+      "archivo": "imagenes/arrowhead_stadium09m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium10.jpg",
+      "archivo": "imagenes/arrowhead_stadium10.jpg",
+      "fecha": "21.08.2011",
+      "atribucion": "© mtfrazier",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 1200x1600px, 528 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium10m.jpg",
+      "archivo": "imagenes/arrowhead_stadium10m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium11.jpg",
+      "archivo": "imagenes/arrowhead_stadium11.jpg",
+      "fecha": "29.10.2010",
+      "atribucion": "© Kurt Ockelmann",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 1200x1600px, 345 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium11m.jpg",
+      "archivo": "imagenes/arrowhead_stadium11m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium12.jpg",
+      "archivo": "imagenes/arrowhead_stadium12.jpg",
+      "fecha": "14.12.2014",
+      "atribucion": "© elisfkc (cc: by-sa)",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 901x1600px, 295 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium12m.jpg",
+      "archivo": "imagenes/arrowhead_stadium12m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium13.jpg",
+      "archivo": "imagenes/arrowhead_stadium13.jpg",
+      "fecha": "29.10.2010",
+      "atribucion": "© Kurt Ockelmann",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 1200x1600px, 362 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium13m.jpg",
+      "archivo": "imagenes/arrowhead_stadium13m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium14.jpg",
+      "archivo": "imagenes/arrowhead_stadium14.jpg",
+      "fecha": "06.10.2014",
+      "atribucion": "© Mike Day",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 1062x1600px, 431 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium14m.jpg",
+      "archivo": "imagenes/arrowhead_stadium14m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium15.jpg",
+      "archivo": "imagenes/arrowhead_stadium15.jpg",
+      "fecha": "03.05.2015",
+      "atribucion": "© Brian Whitmarsh (cc: by)",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 901x1600px, 364 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium15m.jpg",
+      "archivo": "imagenes/arrowhead_stadium15m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium16.jpg",
+      "archivo": "imagenes/arrowhead_stadium16.jpg",
+      "fecha": "11.04.2015",
+      "atribucion": "© Alex G.",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 684x1024px, 123 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium16m.jpg",
+      "archivo": "imagenes/arrowhead_stadium16m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium17.jpg",
+      "archivo": "imagenes/arrowhead_stadium17.jpg",
+      "fecha": "11.04.2015",
+      "atribucion": "© Alex G.",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 684x1024px, 95 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium17m.jpg",
+      "archivo": "imagenes/arrowhead_stadium17m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium18.jpg",
+      "archivo": "imagenes/arrowhead_stadium18.jpg",
+      "fecha": "13.10.2013",
+      "atribucion": "© Kurt Ockelmann",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 900x1600px, 427 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium18m.jpg",
+      "archivo": "imagenes/arrowhead_stadium18m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium19.jpg",
+      "archivo": "imagenes/arrowhead_stadium19.jpg",
+      "fecha": "13.10.2013",
+      "atribucion": "© Kurt Ockelmann",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 1200x1600px, 520 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium19m.jpg",
+      "archivo": "imagenes/arrowhead_stadium19m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium20.jpg",
+      "archivo": "imagenes/arrowhead_stadium20.jpg",
+      "fecha": "28.08.2015",
+      "atribucion": "© Mike Day",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 1063x1600px, 797 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium20m.jpg",
+      "archivo": "imagenes/arrowhead_stadium20m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium21.jpg",
+      "archivo": "imagenes/arrowhead_stadium21.jpg",
+      "fecha": "14.09.2013",
+      "atribucion": "© Mike Day",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 1066x1600px, 635 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium21m.jpg",
+      "archivo": "imagenes/arrowhead_stadium21m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium22.jpg",
+      "archivo": "imagenes/arrowhead_stadium22.jpg",
+      "fecha": "10.08.2012",
+      "atribucion": "© Mike Day",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 1066x1600px, 449 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium22m.jpg",
+      "archivo": "imagenes/arrowhead_stadium22m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium23.jpg",
+      "archivo": "imagenes/arrowhead_stadium23.jpg",
+      "fecha": "12.05.2017",
+      "atribucion": "© jrotn",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 1200x1600px, 701 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium23m.jpg",
+      "archivo": "imagenes/arrowhead_stadium23m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium24.jpg",
+      "archivo": "imagenes/arrowhead_stadium24.jpg",
+      "fecha": "12.05.2017",
+      "atribucion": "© jrotn",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 1200x1600px, 574 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium24m.jpg",
+      "archivo": "imagenes/arrowhead_stadium24m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium25.jpg",
+      "archivo": "imagenes/arrowhead_stadium25.jpg",
+      "fecha": "13.10.2013",
+      "atribucion": "© Kurt Ockelmann",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 1200x1600px, 722 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium25m.jpg",
+      "archivo": "imagenes/arrowhead_stadium25m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium26.jpg",
+      "archivo": "imagenes/arrowhead_stadium26.jpg",
+      "fecha": "09.12.2013",
+      "atribucion": "© Matt Meier",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 1155x1600px, 586 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium26m.jpg",
+      "archivo": "imagenes/arrowhead_stadium26m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium27.jpg",
+      "archivo": "imagenes/arrowhead_stadium27.jpg",
+      "fecha": "09.12.2013",
+      "atribucion": "© Matt Meier",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 1066x1600px, 539 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium27m.jpg",
+      "archivo": "imagenes/arrowhead_stadium27m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium28.jpg",
+      "archivo": "imagenes/arrowhead_stadium28.jpg",
+      "fecha": "09.12.2013",
+      "atribucion": "© Matt Meier",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 1066x1600px, 642 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium28m.jpg",
+      "archivo": "imagenes/arrowhead_stadium28m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium29.jpg",
+      "archivo": "imagenes/arrowhead_stadium29.jpg",
+      "fecha": "11.09.2016",
+      "atribucion": "© Mike Day",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 933x1600px, 574 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium29m.jpg",
+      "archivo": "imagenes/arrowhead_stadium29m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium30.jpg",
+      "archivo": "imagenes/arrowhead_stadium30.jpg",
+      "fecha": "11.09.2016",
+      "atribucion": "© Mike Day",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 866x1599px, 398 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium30m.jpg",
+      "archivo": "imagenes/arrowhead_stadium30m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium31.jpg",
+      "archivo": "imagenes/arrowhead_stadium31.jpg",
+      "fecha": "23.08.2014",
+      "atribucion": "© Garrett Hoffmann",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 882x2048px, 574 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium31m.jpg",
+      "archivo": "imagenes/arrowhead_stadium31m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium32.jpg",
+      "archivo": "imagenes/arrowhead_stadium32.jpg",
+      "fecha": "27.10.2013",
+      "atribucion": "© Brandon Cale",
+      "alt": "GEHA Field at Arrowhead Stadium (Harry S Truman Sports Complex): 680x1600px, 453 kB",
+      "descargada": true
+    },
+    {
+      "url": "https://stadiumdb.com/pictures/stadiums/usa/arrowhead_stadium/arrowhead_stadium32m.jpg",
+      "archivo": "imagenes/arrowhead_stadium32m.jpg",
+      "fecha": "",
+      "atribucion": "",
+      "alt": "",
+      "descargada": true
+    }
+  ],
+  "total_imagenes": 96,
+  "noticias_relacionadas": [],
+  "notas_legales": "Textos e imágenes © sus autores / StadiumDB. Revisar licencias antes de publicar. Solo archivo de trabajo interno."
+}

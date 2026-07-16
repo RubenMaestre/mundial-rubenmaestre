@@ -1,0 +1,938 @@
+{
+  "Inicio": {
+    "titulo": "Mundial 2026 — sala de datos",
+    "subtitulo": "Centro de mando en construcción. Calendario, sedes, selecciones y mapas cuando haya datos.",
+    "enlace_admin": "Administración (Django)"
+  },
+  "Home": {
+    "hub": {
+      "etiqueta": "Centro de operaciones",
+      "titulo_linea1": "Mundial 2026",
+      "titulo_linea2": "Data Room",
+      "subtitulo": "Sistema táctico para seguir el torneo: calendario, sedes, selecciones y datos en un solo panel."
+    },
+    "modulos": {
+      "mas_enlaces": "También",
+      "bracket_aria": "Cuadro eliminatorio en vivo",
+      "calendario": {
+        "titulo": "Calendario",
+        "descripcion": "Partidos, horarios España y filtros por grupo o selección."
+      },
+      "mapa": {
+        "titulo": "Mapa y sedes",
+        "descripcion": "Explora estadios, ciudades y rutas del torneo en Norteamérica."
+      },
+      "selecciones": {
+        "titulo": "Selecciones",
+        "descripcion": "Las 48 clasificadas, grupos y rankings FIFA."
+      },
+      "espana": {
+        "titulo": "España",
+        "descripcion": "Hub editorial: próximo partido, cruces posibles y contexto de la Roja.",
+        "proximo": "Próximo partido",
+        "sin_proximo": "Sin partido próximo o en directo.",
+        "vs": "vs",
+        "ver_ficha": "Ficha del partido",
+        "ir_ficha_partido": "Ir a ficha del partido",
+        "en_directo": "En directo",
+        "goleadores": "Goleadores",
+        "disciplina": "Disciplina",
+        "disciplina_ayuda": "Amarillas y rojas a jugadores de España en el torneo (datos por partido).",
+        "col_num": "#",
+        "col_jugador": "Jugador",
+        "col_gol": "Gol",
+        "col_ayr": "A/R",
+        "enlace_hub": "Ficha de la selección",
+        "enlace_sede": "Sede y estadio",
+        "estadio_imagen_alt": "Vista del estadio"
+      },
+      "dataRoom": {
+        "titulo": "Data Room",
+        "kpi": {
+          "partidos": "Partidos",
+          "partidos_jugados": "Jugados",
+          "selecciones": "Selecciones",
+          "goles": "Goles"
+        },
+        "grupo_goles": "Grupo + goles",
+        "grupo_tarjetas": "Grupo + tarjetas",
+        "goleadores": "Goleadores",
+        "col_num": "#",
+        "col_jugador": "Jugador",
+        "col_seleccion": "Selección",
+        "col_gol": "Gol",
+        "enlace": "Data Room"
+      }
+    },
+    "scroll": {
+      "aria": "Navegación por secciones de la home",
+      "punto_0": "Inicio — panel táctico",
+      "punto_1": "España"
+    },
+    "secciones": {
+      "panel": {
+        "aria": "Panel táctico: calendario, mapa y selecciones",
+        "etiqueta": "Torneo en vivo",
+        "titulo": "Calendario · Mapa · Selecciones"
+      },
+      "mapa": {
+        "aria": "Mapa y sedes",
+        "etiqueta": "Norteamérica 2026",
+        "titulo": "Mapa y sedes",
+        "subtitulo": "Estadios, ciudades anfitrionas y rutas del torneo.",
+        "capacidad": "espectadores",
+        "vacio": "Aún no hay sedes cargadas. Añádelas en el administrador.",
+        "enlace": "Explorar todas las sedes",
+        "enlace_corto": "Todas las sedes",
+        "cerrar_panel": "Cerrar",
+        "ver_mas": "Ver más información"
+      },
+      "calendario": {
+        "aria": "Calendario",
+        "etiqueta": "Próximos encuentros",
+        "titulo": "Calendario táctico",
+        "titulo_corto": "Calendario",
+        "subtitulo": "Próximos partidos con horario España.",
+        "vacio_titulo": "Sin partidos programados",
+        "vacio_mensaje": "Cuando cargues el calendario en el administrador, los partidos aparecerán aquí.",
+        "vacio_hint": "Filtra por grupo, selección o fase en la página completa.",
+        "enlace": "Calendario completo",
+        "estadio": "Estadio"
+      },
+      "selecciones": {
+        "aria": "Selecciones",
+        "titulo_corto": "Selecciones",
+        "vacio_mensaje": "Cuando cargues las 48 selecciones, aparecerán aquí.",
+        "enlace": "Ver por grupos"
+      },
+      "espana": {
+        "aria": "Bloque destacado España",
+        "etiqueta": "La Roja",
+        "titulo": "España",
+        "subtitulo": "Próximo partido, contexto del grupo y acceso al hub editorial de la selección.",
+        "proximo_titulo": "Próximo partido",
+        "sin_partido": "Aún no hay partidos de España en el sistema. Configúralos en el administrador.",
+        "ver_partido": "Ver ficha del partido",
+        "en_directo": "En directo",
+        "vs": "vs",
+        "enlace_hub": "Ir a la ficha de España",
+        "enlace_calendario": "Todos los partidos de España"
+      },
+      "bracketEliminatorias": {
+        "etiqueta": "Eliminatorias",
+        "titulo": "Cuadro en vivo",
+        "subtitulo": "Equipos y cruces según la clasificación y los partidos ahora mismo. Se refresca cada minuto con la página abierta; en eliminatorias, los ganadores reales irán completando el árbol.",
+        "ultima_actualizacion": "Sincronizado {hora}",
+        "enlace_completo": "Ver cuadro completo y elegir otra selección",
+        "sincronizando": "Actualizando cuadro…"
+      }
+    }
+  },
+  "Cabecera": {
+    "marca_alt": "Mundial 2026",
+    "marca_texto": "",
+    "nav_aria": "Navegación principal",
+    "buscar": "Buscar",
+    "abrir_menu": "Abrir menú",
+    "cerrar_menu": "Cerrar menú",
+    "franja": {
+      "contexto": "Mundial 2026 · 11 Jun — 19 Jul · {selecciones} selecciones · {partidos} partidos · {sedes} sedes",
+      "contexto_corto": "Mundial 2026 · 11 jun — 19 jul",
+      "cuenta_atras": "Inicio en"
+    },
+    "nav": {
+      "inicio": "Inicio",
+      "calendario": "Calendario",
+      "sedes": "Sedes",
+      "selecciones": "Selecciones",
+      "grupos": "Grupos",
+      "eliminatorias": "Eliminatorias",
+      "data_room": "Data Room",
+      "espana": "España"
+    },
+    "ticker": {
+      "sin_comenzar": "Sin comenzar",
+      "live": "En directo",
+      "final": "Finalizado",
+      "estadio": "Estadio",
+      "rtve_logo_alt": "Retransmisión en abierto en RTVE"
+    }
+  },
+  "Pie": {
+    "marca": "Mundial 2026 Data Room",
+    "tagline": "The World Cup, visualized.",
+    "descripcion": "Un centro visual para seguir el Mundial 2026 a través de calendario, sedes, selecciones, datos y mapas.",
+    "autor": "Proyecto personal de Rubén Maestre —",
+    "columnas": {
+      "torneo": "Torneo",
+      "explorar": "Explorar",
+      "especial": "Especial"
+    },
+    "enlaces": {
+      "calendario": "Calendario",
+      "grupos": "Grupos",
+      "clasificaciones": "Clasificaciones",
+      "eliminatorias": "Eliminatorias",
+      "sedes": "Sedes",
+      "selecciones": "Selecciones",
+      "mapa": "Mapa",
+      "espana": "España",
+      "proximos": "Próximos partidos",
+      "data_room": "Data Room"
+    },
+    "disclaimer": "Proyecto independiente. No afiliado a FIFA ni a ninguna organización oficial del torneo.",
+    "legal": {
+      "aviso": "Aviso legal",
+      "privacidad": "Privacidad",
+      "cookies": "Cookies",
+      "contacto": "Contacto"
+    }
+  },
+  "Calendario": {
+    "etiqueta": "Torneo",
+    "titulo": "Calendario de partidos",
+    "subtitulo": "Todos los encuentros con hora en España, sede y filtros por grupo, selección o fase.",
+    "contador": "{count, plural, one {# partido} other {# partidos}}",
+    "filtros": {
+      "todos": "Todos",
+      "espana": "España",
+      "hoy": "Hoy",
+      "proximos": "Próximos",
+      "en_directo": "En directo",
+      "fecha": "Fecha",
+      "grupo": "Grupo",
+      "seleccion": "Selección",
+      "fase": "Fase",
+      "todos_grupos": "Todos los grupos",
+      "todas_selecciones": "Todas las selecciones",
+      "todas_fases": "Todas las fases",
+      "limpiar": "Limpiar filtros"
+    },
+    "fases": {
+      "grupos": "Fase de grupos",
+      "dieciseisavos": "Dieciseisavos",
+      "octavos": "Octavos",
+      "cuartos": "Cuartos",
+      "semifinal": "Semifinal",
+      "tercer_puesto": "Tercer puesto",
+      "final": "Final"
+    },
+    "tarjeta": {
+      "estadio": "Estadio",
+      "tv": "TV España",
+      "partido_abierto_tve": "Partido en abierto en TVE",
+      "prefijo_partido_numerado": "PARTIDO",
+      "cabecera_fase_grupos": "FASE GRUPOS",
+      "etiqueta_programado": "SIN COMENZAR",
+      "etiqueta_finalizado": "FINALIZADO",
+      "ver_partido": "Ver ficha del partido",
+      "en_directo": "En directo",
+      "rtve_logo_alt": "Retransmisión en abierto en RTVE",
+      "previa": "PREVIA",
+      "en_juego": "EN JUEGO",
+      "resultado_final": "Resultado final",
+      "minuto": "Min."
+    },
+    "lista": {
+      "sin_fecha": "Sin fecha asignada",
+      "contador_partidos_dia": "{count, plural, one {# partido} other {# partidos}}"
+    },
+    "vacio": {
+      "titulo": "Sin partidos cargados",
+      "mensaje": "Cuando añadas partidos en el administrador Django, aparecerán aquí agrupados por día con hora en España.",
+      "filtrado_titulo": "Ningún partido con estos filtros",
+      "filtrado_mensaje": "Prueba otro día, grupo o selección, o quita filtros para ver todo el calendario.",
+      "hint": "Admin: /admin/ → Partidos"
+    }
+  },
+  "Sedes": {
+    "etiqueta": "Mapa",
+    "titulo": "Sedes del Mundial",
+    "subtitulo": "Estadios y ciudades anfitrionas en Norteamérica. Selecciona una sede en el mapa o en la lista.",
+    "contador": "{count, plural, one {# estadio} other {# estadios}}",
+    "filtros": {
+      "todos": "Todos"
+    },
+    "paises": {
+      "US": "EE. UU.",
+      "MX": "México",
+      "CA": "Canadá"
+    },
+    "mapa": {
+      "cerrar_panel": "Cerrar panel",
+      "ver_mas": "Ver más información"
+    },
+    "tarjeta": {
+      "capacidad": "Capacidad",
+      "ver_detalle": "Ver ficha",
+      "estadio": "Estadio",
+      "badge_final": "Final del Mundial 2026",
+      "badge_inaugural": "Partido inaugural"
+    },
+    "vacio": {
+      "titulo": "Sin sedes cargadas",
+      "mensaje": "Cuando añadas estadios y ciudades en el administrador, aparecerán en el mapa y en esta lista.",
+      "filtrado_titulo": "Ninguna sede en este país",
+      "filtrado_mensaje": "Prueba otro filtro de país o muestra todas las sedes.",
+      "hint": "Admin: /admin/ → Estadios y Ciudades"
+    },
+    "detalle": {
+      "volver": "Volver a sedes",
+      "estadio": "Estadio del Mundial",
+      "capacidad": "Capacidad",
+      "coordenadas": "Coordenadas (sede)",
+      "coordenadas_recinto": "Coordenadas (recinto)",
+      "zona_horaria": "Zona horaria",
+      "descripcion": "La sede",
+      "contexto_mundialista": "En el Mundial 2026",
+      "clima": "Clima en el periodo del torneo",
+      "descripcion_estadio": "El estadio",
+      "curiosidades": "Curiosidades",
+      "sede_final": "Sede de la final",
+      "sede_inaugural": "Recinto con partidos inaugurales",
+      "selecciones_que_juegan": "Selecciones que juegan aquí",
+      "sedes_sugeridas_titulo": "¿Te apetece visitar otra sede?",
+      "sedes_sugeridas_subtitulo": "Te sugerimos otras ciudades anfitrionas para seguir explorando sin volver atrás.",
+      "direccion": "Dirección",
+      "anio_inauguracion": "Inauguración",
+      "superficie": "Superficie de juego",
+      "equipo_local": "Equipo local (club)",
+      "fase_maxima": "Fase máxima en este estadio",
+      "ficha_estadio": "Ficha del recinto",
+      "fases": {
+        "grupos": "Fase de grupos",
+        "dieciseisavos": "Dieciseisavos de final",
+        "octavos": "Octavos de final",
+        "cuartos": "Cuartos de final",
+        "semifinal": "Semifinales",
+        "final": "Final"
+      }
+    }
+  },
+  "Selecciones": {
+    "etiqueta": "48 equipos",
+    "titulo": "Selecciones",
+    "subtitulo": "Un solo objetivo. Explora los equipos clasificados para el Mundial 2026, descubre sus plantillas, calendario, resultados y el camino que deberán recorrer para alcanzar la final.",
+    "grilla": {
+      "etiqueta_grupo": "GRUPO",
+      "columna_equipo": "Equipo",
+      "columna_ranking": "Ranking FIFA",
+      "ver_grupo": "Grupo"
+    },
+    "grupo": {
+      "etiqueta": "Fase de grupos",
+      "titulo": "Grupo {letra}",
+      "subtitulo": "Clasificación y partidos del grupo — próximamente.",
+      "volver": "Volver a selecciones"
+    },
+    "vacio": {
+      "titulo": "Sin selecciones cargadas",
+      "mensaje": "Cuando añadas selecciones en el administrador, aparecerán aquí organizadas por grupo.",
+      "hint": "Admin: /admin/ → Selecciones"
+    },
+    "detalle": {
+      "volver": "Volver a selecciones",
+      "descripcion": "Sobre la selección",
+      "historial": "Historial mundialista",
+      "plantilla": {
+        "titulo": "Plantilla",
+        "vacio": "Aún no hay datos de plantilla para esta selección (importación desde API o administrador).",
+        "n_jugadores": "{count, plural, one {# jugador} other {# jugadores}}",
+        "dorsal": "#",
+        "nombre": "Jugador",
+        "posicion": "Posición",
+        "edad": "Edad",
+        "pj": "PJ",
+        "goles": "Goles",
+        "amarillas": "Amar.",
+        "rojas": "Rojas",
+        "minutos": "Min",
+        "titular": "Tit.·Supl.",
+        "ver_ficha": "Ficha"
+      },
+      "jugador": {
+        "meta_titulo": "{nombre} — {seleccion}",
+        "volver_seleccion": "Volver a la selección",
+        "volver_plantilla": "Volver a la plantilla",
+        "torneo_titulo": "En el torneo",
+        "partidos_titulo": "Partidos recientes",
+        "rival": "Rival",
+        "fecha": "Fecha",
+        "titular_si": "Titular",
+        "titular_no": "Suplente",
+        "rating": "Nota",
+        "sin_datos_torneo": "Aún no hay minutos registrados en partidos del torneo con datos importados.",
+        "goles_campo": "Goles",
+        "minutos_campo": "Minutos",
+        "disciplina": "Amarillas / rojas",
+        "fm": {
+          "nivel1_titulo": "Ficha",
+          "nivel1_sub": "Identidad y contexto de club",
+          "nivel2_titulo": "Mundial 2026",
+          "nivel2_sub": "Totales en partidos del torneo con datos importados (API-Football).",
+          "nivel3_titulo": "Ranking en el torneo",
+          "nivel3_sub": "Posición global entre jugadores con minutos en el Mundial (datos acumulados).",
+          "nivel3_sub_vacio": "Cuando haya estadísticas de partido aparecerán aquí.",
+          "rankings_vacio": "Sin datos suficientes para posiciones globales (aún no hay minutos en el torneo o no hay snapshots).",
+          "nivel4_titulo": "Actuación por partido",
+          "nivel4_sub": "Línea temporal de tus partidos en esta edición.",
+          "rk_goleador": "Goleador",
+          "rk_asistencias": "Asistencias",
+          "rk_minutos": "Minutos",
+          "rk_valoracion": "Valoración media",
+          "badge_gol": "Gol",
+          "badge_asistencia": "Asistencia",
+          "badge_mvp": "Partido destacado",
+          "sec_participacion": "Participación",
+          "sec_ataque": "Ataque",
+          "sec_creacion": "Creación",
+          "sec_defensa": "Defensa",
+          "sec_disciplina": "Disciplina",
+          "sec_portero": "Portero"
+        },
+        "st": {
+          "seleccion": "Selección",
+          "club": "Club",
+          "liga": "Liga (referencia)",
+          "posicion": "Posición",
+          "dorsal": "Dorsal",
+          "edad": "Edad",
+          "nacionalidad": "Nacionalidad",
+          "altura": "Altura",
+          "peso": "Peso",
+          "nacimiento": "Nacimiento",
+          "partidos": "Partidos",
+          "titularidades": "Titularidades",
+          "suplencias": "Suplencias",
+          "minutos": "Minutos",
+          "goles": "Goles",
+          "asistencias": "Asistencias",
+          "tiros": "Tiros",
+          "tiros_a_puerta": "Tiros a puerta",
+          "penaltis_marcados": "Penaltis marcados",
+          "pases": "Pases",
+          "pases_clave": "Pases clave",
+          "precision_pase": "Precisión de pase (aprox.)",
+          "regates": "Regates (éxito / intentos)",
+          "entradas": "Entradas",
+          "intercepciones": "Intercepciones",
+          "despejes": "Despejes",
+          "duelos": "Duelos (ganados / totales)",
+          "amarillas": "Amarillas",
+          "rojas": "Rojas",
+          "faltas_cometidas": "Faltas cometidas",
+          "faltas_recibidas": "Faltas recibidas",
+          "paradas": "Paradas",
+          "goles_encajados": "Goles encajados",
+          "porteria_cero": "Porterías a cero",
+          "penaltis_detenidos": "Penaltis detenidos",
+          "valoracion_media": "Valoración media"
+        }
+      },
+      "posiciones": {
+        "Goalkeeper": "Portero",
+        "Defender": "Defensa",
+        "Midfielder": "Centrocampista",
+        "Attacker": "Delantero",
+        "Forward": "Delantero"
+      },
+      "partidos": "Partidos",
+      "ver_calendario": "Calendario completo",
+      "sin_partidos": "Aún no hay partidos asignados a esta selección.",
+      "posicion_ranking_fifa": "Posición ranking FIFA",
+      "puntos_ranking_fifa": "Puntos ranking FIFA",
+      "valor_plantilla_millones": "Valor plantilla (est.)",
+      "confederacion_ficha": "Confederación",
+      "entrenador": "Entrenador",
+      "codigo_fifa": "Código",
+      "grupo": "Grupo",
+      "ir_hub_espana": "Hub España",
+      "ir_plantilla_hub_espana": "Plantilla (hub La Roja)",
+      "ir_datos_torneo": "Datos del torneo",
+      "clasificacion_del_grupo": "Clasificación del grupo",
+      "ver_hub_grupo": "Hub del grupo",
+      "camino": {
+        "titulo": "Camino hacia la final",
+        "subtitulo": "Camino hipotético si la selección gana todos sus cruces, según la clasificación actual y el esquema FIFA (M73–M104). No es una predicción.",
+        "sin_grupo": "Sin grupo asignado no podemos trazar el cruce de dieciseisavos.",
+        "sin_esquema": "Falta cargar el esquema eliminatorio en el sistema.",
+        "r32_pendiente": "Con la tabla actual no hay un cruce de dieciseisavos asignable (p. ej. plaza de terceros aún abierta).",
+        "intro_posicion": "{nombre}: puesto {pos} en {grupo}.",
+        "fase": {
+          "grupo": "Fase de grupos",
+          "dieciseisavos": "Dieciseisavos",
+          "octavos": "Octavos de final",
+          "cuartos": "Cuartos de final",
+          "semifinal": "Semifinal",
+          "tercer_puesto": "Tercer puesto",
+          "final": "Final",
+          "eliminatorias": "Eliminatorias"
+        }
+      },
+      "historial_stats": {
+        "titulo": "Historial en Mundiales",
+        "participaciones": "Participaciones",
+        "titulos": "Títulos",
+        "subcampeonatos": "Subcampeonatos",
+        "semifinales": "Semifinales",
+        "ultima_participacion": "Última participación",
+        "mejor_resultado": "Mejor resultado",
+        "ultimo_resultado": "Último Mundial (resultado)"
+      },
+      "ultimos_resultados": {
+        "titulo": "Últimos 5 partidos antes de llegar al Mundial",
+        "subtitulo": "Forma reciente (API-Football). Si no hay datos externos, mostramos los últimos partidos del torneo en la app.",
+        "vacio": "Sin resultados recientes disponibles.",
+        "solo_torneo": "Mundial 2026 (app)",
+        "linea_score": "{seleccion} {gf}–{gc} {rival}",
+        "tipo_amistoso": "Amistoso",
+        "tipo_competicion": "Competición oficial"
+      },
+      "destacados": {
+        "titulo": "Jugadores destacados",
+        "goleador": "Máximo goleador (torneo)",
+        "veterano": "Jugador más veterano",
+        "joven": "Jugador más joven",
+        "capitan": "Capitán",
+        "mas_caps": "Más internacionalidades",
+        "goles_torneo": "en el torneo",
+        "anios": "años",
+        "internacionalidades": "caps"
+      },
+      "stats_torneo": {
+        "titulo": "Estadísticas en el Mundial",
+        "subtitulo": "Totales oficiales y datos de partidos sincronizados (API). Irán creciendo conforme avance el torneo.",
+        "goles": "Goles",
+        "asistencias": "Asistencias",
+        "tarjetas": "Tarjetas (amarillas + rojas)",
+        "posesion_media": "Posesión media",
+        "tiros": "Tiros (total)",
+        "partidos_jugados": "Partidos jugados"
+      },
+      "eliminatorias": {
+        "titulo": "Eliminatorias",
+        "sin_partidos": "Cuando esta selección tenga cruces fuera de la fase de grupos, aparecerán aquí.",
+        "en_competicion": "La selección sigue viva en la fase eliminatoria.",
+        "eliminado": "Eliminada de la fase eliminatoria.",
+        "campeon": "Campeón del mundo.",
+        "subcampeon": "Subcampeón del mundo.",
+        "marcador_pendiente": "vs",
+        "vs_rival": "vs {rival}",
+        "ver": "Ficha"
+      }
+    },
+    "datos": {
+      "meta_titulo": "Datos — {seleccion}",
+      "titulo": "Datos del torneo",
+      "subtitulo": "Goleadores y calendario con enlaces a fichas. Los totales provienen de snapshots de partidos cuando están disponibles.",
+      "volver": "Volver a la selección",
+      "goleadores_titulo": "Goleadores en el torneo",
+      "goleadores_sub": "Partidos con estadísticas de jugadores importadas.",
+      "partidos_titulo": "Partidos",
+      "ver_calendario": "Ver todos en calendario",
+      "sin_partidos": "Sin partidos asignados.",
+      "tabla": {
+        "dorsal": "#",
+        "jugador": "Jugador",
+        "seleccion": "Selección",
+        "goles": "Goles",
+        "partidos": "PJ",
+        "minutos": "Min",
+        "vacio": "Aún no hay minutos registrados en el torneo para esta selección."
+      }
+    }
+  },
+  "Clasificaciones": {
+    "etiqueta": "Fase de grupos",
+    "titulo": "Clasificaciones",
+    "subtitulo": "Cada punto cuenta. Analiza las clasificaciones de los 12 grupos y sigue la batalla por las plazas que dan acceso a las rondas eliminatorias.",
+    "secciones": {
+      "partidos": "Partidos del grupo",
+      "partidos_desc": "Por jornada: calendario, marcador y enlace a la ficha del partido.",
+      "clasificacion": "Clasificación",
+      "clasificacion_desc": "Puntos, goles y desempates en una sola vista.",
+      "situacion": "Situación del grupo",
+      "situacion_desc": "Lectura automática a partir de la tabla y del calendario pendiente. Texto orientativo, no oficial.",
+      "rankings": "Goleadores, asistentes y disciplina",
+      "rankings_desc": "Datos agregados desde los partidos de este grupo (API-Football)."
+    },
+    "rankings_titulos": {
+      "goleadores": "Goleadores",
+      "asistentes": "Asistentes",
+      "disciplina": "Disciplina"
+    },
+    "situacion": {
+      "titulo_ficha": "Situación en el grupo",
+      "intro_ficha_seleccion": "{nombre} ocupa la posición {pos} de {grupo}.",
+      "grupo_sin_empezar": "El grupo aún no ha arrancado: las cuatro selecciones empatan a cero puntos; el orden se decidirá en el campo.",
+      "empate_cima": "{a} y {b} encabezan el grupo empatados a {puntos} puntos.",
+      "lider": "{nombre} lidera el grupo con {puntos} puntos tras {pj} partidos jugados.",
+      "ventaja_lider": "Lleva {gap, plural, one {# punto de ventaja} other {# puntos de ventaja}} sobre {segundo}.",
+      "jornadas_completas": "Todos los partidos de fase de grupos de este cuarteto están disputados: la tabla refleja el cierre de la primera ronda.",
+      "lider_fuga": "{nombre} marca distancia respecto al bloque perseguidor; la brecha con el tercero ({tercero}) es considerable.",
+      "lider_control": "{nombre} encadena buenos resultados y, salvo sorpresas, depende en gran medida de sí mismo para cerrar en la zona alta del grupo.",
+      "empate_segundo_tercero": "{a} y {b} empatan a {puntos} puntos en la pelea directa por la segunda plaza.",
+      "segundo_holgado_tercero": "{nombre} es segundo con {puntos} puntos y mantiene {gap} puntos de margen sobre {tercero}.",
+      "segundo_aprieta_tercero": "{nombre} es segundo, pero arrastra a {tercero}: la diferencia es de un solo punto.",
+      "segundo_solo": "{nombre} ocupa la segunda posición con {puntos} puntos.",
+      "tercero_deficit": "{nombre} es tercero y está a {deficit} puntos de {segundo}.",
+      "tercero_necesita_sumar": "{nombre} necesita sumar en lo que queda de fase de grupos para meterse en la pelea por las plazas que dan acceso a eliminatorias.",
+      "colista_complicado": "A {nombre} le queda mucha montaña por escalar: necesita ganar y esperar combinatorias favorables.",
+      "colista_vivo": "{nombre} sigue con opciones matemáticas, pero necesita ganar su próximo partido para reengancharse al grupo.",
+      "calendario_pendiente": "{count, plural, one {Queda # partido por disputar en este grupo.} other {Quedan # partidos por disputar en este grupo.}}"
+    },
+    "bloque_grupo_kicker": "Centro del grupo",
+    "jornada": "Jornada {n}",
+    "partidos_en_jornada": "{count, plural, one {# partido} other {# partidos}}",
+    "vacio_jornada": "Sin partidos en esta jornada.",
+    "vacio_partidos": "No hay partidos de fase de grupos cargados para este grupo.",
+    "vacio_rankings": "Cuando haya estadísticas de jugadores sincronizadas, verás aquí goleadores, asistentes y tarjetas del grupo.",
+    "clasificados_momento": {
+      "titulo": "Clasificadas de momento (provisional)",
+      "vacio": "Sin tabla de grupo no podemos mostrar las dos primeras plazas.",
+      "nota": "Se listan las dos primeras posiciones según la tabla actual. Las plazas definitivas dependen del reglamento FIFA y del cierre del grupo.",
+      "cta_eliminatorias": "Ir a eliminatorias"
+    },
+    "partido_numero": "Partido {n}",
+    "tabla_mini": {
+      "jugador": "Jugador",
+      "seleccion": "Sel.",
+      "goles": "Gol",
+      "asistencias": "Ast",
+      "pj": "PJ",
+      "min": "Min",
+      "amarillas": "Amar.",
+      "rojas": "Rojas"
+    },
+    "tabla": {
+      "pos": "Pos",
+      "seleccion": "Selección",
+      "pj": "PJ",
+      "g": "G",
+      "e": "E",
+      "p": "P",
+      "gf": "GF",
+      "gc": "GC",
+      "dg": "DG",
+      "pts": "Pts"
+    },
+    "vacio": {
+      "grupos_titulo": "Sin grupos definidos",
+      "grupos_mensaje": "Crea los 12 grupos del torneo en el administrador antes de cargar clasificaciones.",
+      "tabla_mensaje": "No hay filas de clasificación para este grupo.",
+      "situacion_tabla": "Cuando exista clasificación para este grupo, aquí verás la lectura automática de la situación.",
+      "hint": "Admin: /admin/ → Clasificaciones de grupo"
+    }
+  },
+  "Espana": {
+    "etiqueta": "La Roja",
+    "titulo": "España",
+    "subtitulo": "Centro de mando de la selección española: próximo partido, calendario y clasificación del grupo.",
+    "enlaces": {
+      "calendario": "Calendario España",
+      "ficha": "Ficha completa",
+      "grupo": "Clasificación del grupo",
+      "plantilla": "Plantilla"
+    },
+    "proximo": {
+      "titulo": "Próximo partido",
+      "sin_partido": "No hay partidos de España programados todavía.",
+      "vs": "vs"
+    },
+    "clasificacion_grupo": "Grupo {grupo}",
+    "editorial": {
+      "titulo": "Contexto",
+      "placeholder": "El contenido editorial (cruces, análisis, notas) se publicará aquí cuando esté listo."
+    },
+    "partidos": {
+      "titulo": "Más partidos de España"
+    },
+    "plantilla_pagina": {
+      "volver_hub": "Volver a la ficha de España",
+      "titulo": "Plantilla",
+      "subtitulo": "Convocatoria y dorsales (datos importados para el Mundial 2026). También disponible en la ficha general de la selección."
+    },
+    "vacio": {
+      "mensaje": "Crea la selección España (código ISO ES) y sus partidos en el administrador para activar este hub.",
+      "hint": "Admin: /admin/ → Selecciones · Partidos"
+    }
+  },
+  "DataRoom": {
+    "etiqueta": "Analítica",
+    "titulo": "Data Room",
+    "stats": {
+      "partidos": "Partidos",
+      "selecciones": "Selecciones",
+      "estadios": "Estadios",
+      "partidos_jugados": "Jugados"
+    },
+    "disponible": {
+      "titulo": "Ya disponible",
+      "clasificaciones": "Clasificaciones",
+      "calendario": "Calendario",
+      "selecciones": "Selecciones"
+    },
+    "goleadores": {
+      "titulo_seccion": "Goleadores, asistencias y disciplina",
+      "columnas": {
+        "goles": "Goles",
+        "asistencias": "Asistencias",
+        "tarjetas": "Disciplina"
+      },
+      "tabla": {
+        "dorsal": "#",
+        "jugador": "Jugador",
+        "seleccion": "Selección",
+        "goles": "Goles",
+        "asistencias": "Asist.",
+        "amarillas": "Amarillas",
+        "rojas": "Rojas",
+        "partidos": "PJ",
+        "minutos": "Min",
+        "vacio": "Sin datos",
+        "vacio_columna": "Sin datos en esta categoría"
+      }
+    },
+    "insights": {
+      "seccion_titulo": "Laboratorio de datos",
+      "sin_dato": "Sin datos",
+      "bloque_jugadores": "Jugadores",
+      "bloque_selecciones": "Selecciones",
+      "bloque_partidos": "Partidos",
+      "bloque_grupos": "Grupos",
+      "j_mas_minutos": "Más minutos en el torneo",
+      "j_menos_minutos": "Menos minutos",
+      "j_mas_goles": "Más goles",
+      "j_mas_veterano": "Jugador más veterano en campo",
+      "j_mas_joven": "Jugador más joven en campo",
+      "s_mas_gf": "Más goles a favor",
+      "s_menos_gf": "Menos goles a favor",
+      "s_mas_gc": "Más goles encajados",
+      "s_menos_gc": "Menos goles encajados",
+      "s_mas_tarjetas": "Más tarjetas",
+      "s_menos_tarjetas": "Menos tarjetas",
+      "s_mas_posesion": "Mayor posesión media",
+      "s_menos_posesion": "Menor posesión media",
+      "s_mas_corners": "Más córners",
+      "s_mas_tiros_puerta": "Más tiros a puerta",
+      "s_mas_tiros": "Más tiros totales",
+      "s_mas_faltas": "Más faltas",
+      "s_mas_fueras": "Más fueras de juego",
+      "s_mas_ataques": "Más ataques",
+      "s_mas_ataques_pel": "Más ataques peligrosos",
+      "p_mas_goles": "Partido con más goles",
+      "p_mas_tarjetas": "Partido con más tarjetas",
+      "g_mas_goles": "Grupo más goleador"
+    },
+    "insights_eliminatorias": {
+      "seccion_titulo": "Eliminatorias",
+      "seccion_subtitulo": "Métricas solo de dieciseisavos a final (el laboratorio superior sigue siendo torneo completo).",
+      "bloque_resumen": "Resumen KO",
+      "bloque_jugadores": "Jugadores en eliminatorias",
+      "bloque_selecciones": "Selecciones en eliminatorias",
+      "bloque_partidos": "Partidos KO",
+      "r_partidos_finalizados": "Partidos jugados",
+      "r_partidos_programados": "Partidos en el cuadro",
+      "r_goles_totales": "Goles en eliminatorias",
+      "r_media_goles": "Media de goles por partido",
+      "r_prorroga": "Con prórroga",
+      "r_penaltis": "Decididos en penaltis",
+      "j_mas_minutos": "Más minutos en KO",
+      "j_mas_goles": "Más goles en KO",
+      "s_mas_gf": "Más goles a favor en KO",
+      "s_menos_gf": "Menos goles a favor en KO",
+      "s_mas_posesion": "Mayor posesión media en KO",
+      "p_mas_goles": "Partido KO más goleador",
+      "p_mas_tarjetas": "Partido KO con más tarjetas",
+      "p_ultimo_penaltis": "Último partido decidido en penaltis"
+    }
+  },
+  "Eliminatorias": {
+    "etiqueta": "Fase final",
+    "titulo": "Eliminatorias",
+    "subtitulo": "Cuadro interactivo (árbol completo) y partidos por ronda. El camino resaltado asume victorias encadenadas; los huecos de 3º dependen de la matriz FIFA.",
+    "bracket": {
+      "titulo": "Cuadro eliminatorio",
+      "mensaje": "Usa el árbol superior para explorar caminos; aquí filtras partidos por fase."
+    },
+    "bracketCommand": {
+      "etiqueta": "Command center",
+      "titulo": "Árbol eliminatorio completo",
+      "subtitulo": "Estilo sala de mando: elige una selección y se resalta su camino potencial hasta la final (si gana cada eliminatoria). Los cruces con mejores terceros siguen condicionados a la matriz FIFA.",
+      "selector_titulo": "Resaltar camino",
+      "limpiar": "Nadie",
+      "cargando": "Cargando cuadro…",
+      "error": "No se pudo cargar el esquema de cruces desde la API.",
+      "sin_camino": "Con los datos actuales no aparece esta selección en dieciseisavos (clasificación o huecos T:).",
+      "vs": "vs",
+      "hueco": "Por definir",
+      "centro_titulo": "Fase final",
+      "centro_tercer": "3.er y 4.º puesto",
+      "centro_final": "Final",
+      "columnas": {
+        "r32": "16VOS",
+        "r16": "OCTAVOS",
+        "cuartos": "CUARTOS",
+        "semis": "SEMIFINALES",
+        "medallas": "3º / Final"
+      }
+    },
+    "fases": {
+      "dieciseisavos": "Dieciseisavos",
+      "octavos": "Octavos",
+      "cuartos": "Cuartos",
+      "semifinal": "Semifinal",
+      "tercer_puesto": "3.er puesto",
+      "final": "Final"
+    },
+    "partidos": {
+      "titulo": "Partidos — {fase}"
+    },
+    "cargando": "Cargando partidos…",
+    "vacio": {
+      "titulo": "Sin partidos en esta ronda",
+      "mensaje": "Cuando cargues partidos de eliminatorias en el administrador, aparecerán aquí filtrados por fase.",
+      "hint": "Admin: /admin/ → Partidos (fase = octavos, cuartos, etc.)"
+    }
+  },
+  "Partido": {
+    "etiqueta": "Partido",
+    "volver_calendario": "Volver al calendario",
+    "notas": "Notas",
+    "meta_titulo": "{local} vs {visitante}",
+    "meta_og_titulo": "{local} vs {visitante} · n.º {numero} · Mundial 2026",
+    "meta_og_descripcion": "Partido n.º {numero} · {fase}. {local} vs {visitante}. {estadio} ({sede}). {cuando}. {estado}. Ficha completa en Mundial 2026 Data Room.",
+    "ficha": {
+      "hero": {
+        "hora_espana": "Hora (España, península y Baleares)",
+        "hora_local_en_sede": "Hora en {sede}",
+        "hora_local_sin_dato": "Sin dato de zona horaria en la sede",
+        "delta_igual": "Misma referencia horaria que en España (península y Baleares).",
+        "delta_menos": "{t} por detrás de la hora de España (península y Baleares).",
+        "delta_mas": "{t} por delante de la hora de España (península y Baleares).",
+        "zona_iana": "Zona horaria IANA: {tz}",
+        "ver_grupo": "Ver grupo",
+        "ver_sede": "Ver sede",
+        "jornada_grupo_sep": "·",
+        "anadir_calendario": "Añadir a calendario",
+        "compartir": "Compartir",
+        "compartir_en": "Compartir en",
+        "compartir_copiar_enlace": "Copiar enlace",
+        "compartir_x": "X (Twitter)",
+        "compartir_whatsapp": "WhatsApp",
+        "compartir_facebook": "Facebook",
+        "compartir_linkedin": "LinkedIn",
+        "compartir_nativo": "Compartir desde el dispositivo…",
+        "copiado": "Enlace copiado",
+        "compartir_no": "No se pudo copiar el enlace",
+        "rtve_logo_alt": "Retransmisión en abierto en RTVE"
+      },
+      "resultado": {
+        "titulo": "Marcador y estado",
+        "cuenta_atras": "Cuenta atrás",
+        "esperando_inicio": "Esperando el pitido inicial…",
+        "actualizacion_auto": "Los datos se actualizan solos al acercarse el partido y en directo.",
+        "en_directo": "En directo",
+        "final": "Final",
+        "minuto_placeholder": "Aquí verás el desarrollo del partido en esta misma página.",
+        "sin_marcador": "Aún sin goles en el marcador",
+        "minuto_desde_api": "Tiempo de juego"
+      },
+      "api_snapshot": {
+        "timeline_titulo": "Timeline del partido",
+        "timeline_partido_sin_comenzar": "Partido sin comenzar.",
+        "timeline_sin_eventos": "Sin eventos en el acta.",
+        "plantillas_titulo": "Plantillas y jugadores",
+        "plantilla_convocatoria": "Plantilla",
+        "stats_titulo": "Estadísticas del partido",
+        "stats_col_local": "Local",
+        "stats_col_visitante": "Visitante",
+        "stats_col_metrica": "Métrica",
+        "titulares": "Titulares",
+        "suplentes": "Suplentes",
+        "sistema": "Sistema",
+        "jugadores_titulo": "Datos de jugadores",
+        "tabla_jugador": "Jugador",
+        "tabla_rating": "Val.",
+        "min": "Min",
+        "ev_goal": "Gol",
+        "ev_own_goal": "Gol en propia",
+        "ev_penalty": "Gol de penalti",
+        "ev_free_kick": "Gol de falta",
+        "ev_corner": "Gol de córner",
+        "ev_card_generic": "Tarjeta",
+        "ev_yellow": "Tarjeta amarilla",
+        "ev_red": "Tarjeta roja",
+        "ev_second_yellow": "Segunda amarilla / roja",
+        "ev_var": "VAR",
+        "ev_assist_prefix": "Asist.",
+        "stat_ball_possession": "Posesión",
+        "stat_total_shots": "Tiros totales",
+        "stat_shots_on_goal": "Tiros a puerta",
+        "stat_shots_off_goal": "Tiros fuera",
+        "stat_blocked_shots": "Tiros bloqueados",
+        "stat_shots_inside": "Tiros dentro del área",
+        "stat_shots_outside": "Tiros fuera del área",
+        "stat_fouls": "Faltas",
+        "stat_corners": "Córners",
+        "stat_offsides": "Fueras de juego",
+        "stat_yellow_cards": "Amarillas",
+        "stat_red_cards": "Rojas",
+        "stat_saves": "Paradas del portero",
+        "stat_passes_total": "Pases totales",
+        "stat_passes_accurate": "Pases completados",
+        "stat_passes_pct": "Precisión en pases",
+        "stat_xg": "Goles esperados (xG)",
+        "stat_goals_prevented": "Goles evitados (portero)",
+        "stat_attacks": "Ataques",
+        "stat_dangerous_attacks": "Ataques peligrosos"
+      },
+      "info": {
+        "titulo": "Información rápida",
+        "ranking_fifa": "Ranking FIFA",
+        "entrenador": "Entrenador",
+        "posicion_grupo": "Posición en el grupo",
+        "sin_posicion": "—",
+        "ultimos_5": "Últimos 5 partidos",
+        "ver_seleccion": "Ficha de la selección"
+      },
+      "clasificacion": {
+        "titulo": "Clasificación del grupo",
+        "ver_completa": "Ver clasificación completa",
+        "pos": "#",
+        "equipo": "Equipo",
+        "pts": "Pts"
+      },
+      "sede": {
+        "titulo": "Sede y recinto",
+        "capacidad": "Capacidad",
+        "espectadores": "espectadores",
+        "ver_ficha": "Ver ficha completa de la sede"
+      },
+      "mismo_grupo": {
+        "titulo": "Otros partidos del grupo",
+        "vacio": "No hay más partidos en este grupo."
+      },
+      "camino": {
+        "titulo": "Camino hacia el título"
+      }
+    }
+  },
+  "EnConstruccion": {
+    "etiqueta": "En construcción",
+    "mensaje": "Esta sección se activará en las próximas iteraciones del roadmap. Los datos se cargarán cuando estén listos.",
+    "secciones": {
+      "calendario": "Calendario",
+      "sedes": "Sedes",
+      "selecciones": "Selecciones",
+      "grupos": "Grupos",
+      "clasificaciones": "Clasificaciones",
+      "eliminatorias": "Eliminatorias",
+      "espana": "España",
+      "data_room": "Data Room",
+      "partido": "Partido",
+      "legal": "Legal",
+      "contacto": "Contacto"
+    }
+  }
+}
